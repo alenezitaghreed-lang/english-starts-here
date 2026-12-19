@@ -52,6 +52,8 @@ const blank=p=>({v:1,profile:p,created:todayStr(),xp:0,stars:0,awards:{},badges:
  lessons:{},words:{},mistakes:[],mastered:[],skill:{},challenge:{},readDone:{},listenDone:{},speakDone:{},writeDone:{},
  games:{},queue:[],sent:[],handed:[],fbQueue:[],time:0,last:null,feedback:false,certName:''});
 const key=c=>'esh_learner_'+c;
+/* student name: Arabic/English letters, digits, spaces; diacritics and tatweel removed so the same name always matches */
+const cleanName=v=>String(v||'').normalize('NFC').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[^\u0621-\u064A\u0660-\u0669\u06A9\u06AF\u06CC0-9A-Za-z' -]/g,' ').replace(/\s+/g,' ').trim().slice(0,40);
 function save(){if(S)LS.set(key(S.profile.code),S)}
 function login(p){S=Object.assign(blank(p),LS.get(key(p.code),{}));S.profile=p;LS.set('esh_current',p.code);touchDay();save()}
 function logout(){S=null;LS.set('esh_current',null);go('login')}
@@ -123,14 +125,14 @@ async function flush(manual){
  try{
   for(let g=0;g<40&&S.queue.length;g++){
    const batch=S.queue.slice(0,40);const j=await api({action:'save',rows:batch});
-   const saved=j.saved||[],done=new Set([...saved,...(j.dup||[]),...(j.bad||[])]);
-   if(!done.size)throw Object.assign(new Error('not_saved'),{code:'not_saved'});
+   const saved=j.saved||[],done=new Set([...saved,...(j.dup||[])]);
+   if(!done.size)throw Object.assign(new Error((j.bad||[]).length?'rejected':'not_saved'),{code:(j.bad||[]).length?'rejected':'not_saved'});
    S.queue=S.queue.filter(r=>!done.has(r.Attempt_ID));S.sent.push(...saved);if(S.sent.length>2000)S.sent=S.sent.slice(-2000);ok+=saved.length;save()}
   while(S.fbQueue.length){await api({action:'feedback',row:S.fbQueue[0]});S.fbQueue.shift();S.feedback=true;save()}
  }catch(e){fail=e}
  flushing=false;renderStats();refreshSend();
  if(ok&&!fail)toast(`تم حفظ ${ok>1?ok+' نتائج':'النتيجة'} لدى المعلمة بنجاح ✓`,'ok');
- if(fail&&(manual||ok||fail.code!=='network'))toast(fail.code==='network'?'تعذّر الاتصال الآن. نتائجكِ محفوظة على جهازكِ وستُرسل تلقائيًا عند عودة الاتصال.':fail.code==='busy'?'سجل المعلمة مشغول الآن؛ سنعيد المحاولة لاحقًا. نتائجكِ محفوظة على جهازكِ.':'تعذّر الحفظ في سجل المعلمة ('+fail.code+'). نتائجكِ محفوظة على جهازكِ ويمكنكِ إرسال «رمز نتائجي».','bad',7000);
+ if(fail&&(manual||ok||fail.code!=='network'))toast(fail.code==='network'?'تعذّر الاتصال الآن. نتائجكِ محفوظة على جهازكِ وستُرسل تلقائيًا عند عودة الاتصال.':fail.code==='rejected'?'سجل المعلمة لم يقبل النتيجة بعد (يحتاج تحديثًا من المعلمة). نتائجكِ محفوظة على جهازكِ وستُرسل لاحقًا.':fail.code==='busy'?'سجل المعلمة مشغول الآن؛ سنعيد المحاولة لاحقًا. نتائجكِ محفوظة على جهازكِ.':'تعذّر الحفظ في سجل المعلمة ('+fail.code+'). نتائجكِ محفوظة على جهازكِ ويمكنكِ إرسال «رمز نتائجي».','bad',7000);
  if(fail&&!flush._t)flush._t=setTimeout(()=>{flush._t=null;flush()},60000);
 }
 window.addEventListener('online',()=>flush());
@@ -295,7 +297,7 @@ function renderStats(){
  const el=$('#stats');if(!el)return;if(!S){el.innerHTML='';return}
  const nl=nextLesson();const q=S.queue.length;
  const sync=DBstate==='ready'?(q?`<span class="st">⏳ <i>${q}</i> نتيجة بانتظار الإرسال</span>`:`<span class="st">✓ متصلة بسجل المعلمة</span>`):DBstate==='checking'?'<span class="st">… جارٍ الاتصال</span>':(q||S.fbQueue.length?`<button class="st next" data-go="settings" style="background:#C5A46D">📨 أرسلي نتائجكِ للمعلمة · <i style="color:#172B4D">${q}</i></button>`:`<span class="st" title="النتائج محفوظة على الجهاز">◌ حفظ على الجهاز</span>`);
- el.innerHTML=`<span class="st">رمز الطالبة <i class="en">${esc(S.profile.code)}</i></span><span class="st">المستوى <i class="en">${curLevel()}</i></span><span class="st">النقاط <i class="en">${S.xp}</i></span><span class="st">النجوم <i class="en">${S.stars}</i></span><span class="st">أيام متتالية <i class="en">${S.streak}</i></span><span class="st">الإنجاز <i class="en">${progressPct()}%</i></span>${nl?`<button class="st next" data-go="lesson" data-arg="${nl.id}">التالي: <span class="en">${esc(nl.title)}</span></button>`:''}${sync}`;
+ el.innerHTML=`<span class="st">الطالبة <i>${esc(S.profile.code)}</i></span><span class="st">المستوى <i class="en">${curLevel()}</i></span><span class="st">النقاط <i class="en">${S.xp}</i></span><span class="st">النجوم <i class="en">${S.stars}</i></span><span class="st">أيام متتالية <i class="en">${S.streak}</i></span><span class="st">الإنجاز <i class="en">${progressPct()}%</i></span>${nl?`<button class="st next" data-go="lesson" data-arg="${nl.id}">التالي: <span class="en">${esc(nl.title)}</span></button>`:''}${sync}`;
 }
 /* ---------- header buttons ---------- */
 $('#homeBtn').onclick=()=>go(S?'home':'login');
@@ -307,16 +309,16 @@ $('#setBtn').onclick=()=>go(S?'settings':'login');
 /* ---------- login ---------- */
 VIEWS.login=m=>{
  m.innerHTML=`<div style="max-width:520px;margin:20px auto">
- <div class="card pop"><h1 style="font-size:1.9rem">مرحبًا بكِ 👋</h1><p class="mute">ادخلي برمز الطالبة الذي أعطتكِ إياه المعلمة. لا نطلب اسمكِ أو بريدكِ أو أي معلومات شخصية.</p>
+ <div class="card pop"><h1 style="font-size:1.9rem">مرحبًا بكِ 👋</h1><p class="mute">اكتبي اسمكِ الثلاثي وصفكِ وشعبتكِ. لا نطلب رقم الهوية أو الجوال أو البريد أو أي معلومات شخصية.</p>
  <form id="lf" style="display:grid;gap:12px">
-  <label>رمز الطالبة<input class="inp en" id="lc" required placeholder="S001" maxlength="12" autocomplete="off" style="text-align:left;text-transform:uppercase"></label>
+  <label>اسمكِ الثلاثي<input class="inp" id="lc" required placeholder="مثال: نورة محمد العنزي" maxlength="40" autocomplete="off"></label><small class="mute" style="margin-top:-6px">اكتبيه بالطريقة نفسها في كل مرة ليرتبط تقدمكِ ونتائجكِ.</small>
   <label>الصف الدراسي<select class="inp" id="lg" required><option value="">اختاري</option><option>أول ثانوي</option><option>ثاني ثانوي</option><option>ثالث ثانوي</option></select></label>
   <label>الشعبة<select class="inp" id="ls" required><option value="">اختاري</option>${[1,2,3,4,5,6,7,8].map(n=>`<option>${n}</option>`).join('')}</select></label>
   <button class="btn">دخول · Start</button>
  </form>
- <p class="note-box" style="margin-top:16px">يُحفظ تقدمكِ على هذا الجهاز وهذا المتصفح. استخدمي الرمز نفسه دائمًا ليرتبط تقدمكِ ونتائجكِ. تُرسَل نتائج الأنشطة المكتملة فقط (الرمز والصف والشعبة والدرجات) إلى سجل المعلمة.</p></div></div>`;
+ <p class="note-box" style="margin-top:16px">يُحفظ تقدمكِ على هذا الجهاز وهذا المتصفح. تُرسَل نتائج الأنشطة المكتملة فقط (الاسم والصف والشعبة والدرجات) إلى سجل المعلمة الخاص، ولا تظهر لأي طالبة أخرى.</p></div></div>`;
  const c=LS.get('esh_current',null);if(c){const st=LS.get(key(c),null);if(st){$('#lc').value=c;$('#lg').value=st.profile.grade;$('#ls').value=st.profile.cls}}
- $('#lf').onsubmit=e=>{e.preventDefault();const code=$('#lc').value.trim().toUpperCase().replace(/[^A-Z0-9-]/g,'');if(!code){toast('أدخلي رمزًا صحيحًا مثل S001','bad');return}
+ $('#lf').onsubmit=e=>{e.preventDefault();const code=cleanName($('#lc').value);if(code.split(' ').length<2||code.length<5){toast('اكتبي اسمكِ واسم العائلة على الأقل، مثل: نورة العنزي','bad');return}
   login({code,grade:$('#lg').value,cls:$('#ls').value});go('home')};
 };
 /* ---------- settings ---------- */
@@ -336,7 +338,7 @@ VIEWS.settings=m=>{
   <label class="row" style="margin-top:12px"><input type="checkbox" id="tmr" style="width:22px;height:22px"> تفعيل المؤقت في الألعاب (الافتراضي: بدون مؤقت)</label>
   <p class="mute" style="font-size:.88rem">${TTS_OK?`أصوات إنجليزية متاحة في جهازكِ: ${VOICES.length||'جارٍ التحميل'}`:'المتصفح لا يدعم النطق الصوتي.'}</p>
  </div>
- <div class="card"><h3>حسابي</h3><p>رمز الطالبة: <b class="en">${esc(S.profile.code)}</b> · ${esc(S.profile.grade)} · الشعبة ${esc(S.profile.cls)}</p>
+ <div class="card"><h3>حسابي</h3><p>الاسم: <b>${esc(S.profile.code)}</b> · ${esc(S.profile.grade)} · الشعبة ${esc(S.profile.cls)}</p>
   <button class="btn ghost" id="out">تسجيل الخروج</button>
   <p class="mute" style="font-size:.88rem">تسجيل الخروج لا يحذف تقدمكِ من هذا الجهاز.</p></div>
  </div>`;

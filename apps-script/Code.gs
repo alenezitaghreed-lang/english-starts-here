@@ -17,13 +17,13 @@ var SHEET_ATTEMPTS = 'English Learning Progress';
 var SHEET_FEEDBACK = 'Student Feedback';
 var SHEET_ROSTER = 'Roster';
 
-var COLS = ['Attempt_ID', 'Student_Code', 'Grade', 'Class', 'Date', 'Time', 'Assessment_Type',
+var COLS = ['Attempt_ID', 'Student_Name', 'Grade', 'Class', 'Date', 'Time', 'Assessment_Type',
   'Current_Level', 'Lesson_ID', 'Lesson_Name', 'Skill', 'Score', 'Maximum_Score', 'Percentage',
   'Correct_Answers', 'Incorrect_Answers', 'Attempt_Number', 'Completion_Status', 'Mastery_Status',
   'Learning_Duration', 'XP_Points', 'Skill_Breakdown', 'Wrong_Items', 'Saved_At', 'Source'];
 var NUM_COLS = ['Current_Level', 'Score', 'Maximum_Score', 'Percentage', 'Correct_Answers',
   'Incorrect_Answers', 'Attempt_Number', 'Learning_Duration', 'XP_Points'];
-var FB_COLS = ['Feedback_ID', 'Student_Code', 'Grade', 'Class', 'Date', 'Time',
+var FB_COLS = ['Feedback_ID', 'Student_Name', 'Grade', 'Class', 'Date', 'Time',
   'Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6', 'Q7', 'Q8', 'Q9', 'Q10', 'Most_Liked', 'Suggestions', 'Saved_At', 'Source'];
 
 var MAX_ROWS_PER_CALL = 40;
@@ -39,9 +39,9 @@ function onOpen() {
 
 function setupSheets() {
   var ss = SpreadsheetApp.getActive();
-  prepSheet_(ss, SHEET_ATTEMPTS, COLS, ['Attempt_ID', 'Student_Code', 'Grade', 'Class', 'Date', 'Time', 'Lesson_ID']);
-  prepSheet_(ss, SHEET_FEEDBACK, FB_COLS, ['Feedback_ID', 'Student_Code', 'Grade', 'Class', 'Date', 'Time']);
-  prepSheet_(ss, SHEET_ROSTER, ['Student_Code'], ['Student_Code']);
+  prepSheet_(ss, SHEET_ATTEMPTS, COLS, ['Attempt_ID', 'Student_Name', 'Grade', 'Class', 'Date', 'Time', 'Lesson_ID']);
+  prepSheet_(ss, SHEET_FEEDBACK, FB_COLS, ['Feedback_ID', 'Student_Name', 'Grade', 'Class', 'Date', 'Time']);
+  prepSheet_(ss, SHEET_ROSTER, ['Student_Name'], ['Student_Name']);
   try { SpreadsheetApp.getUi().alert('تم تجهيز الجداول ✓\nالخطوة التالية: تعيين كلمة سر المعلمة.'); } catch (e) {}
 }
 
@@ -124,7 +124,8 @@ function out_(o) {
 }
 
 /* ---------------- validation ---------------- */
-var RE_CODE = /^[A-Z0-9-]{1,12}$/;
+var RE_NAME = /^[\u0621-\u064A\u0660-\u0669\u06A9\u06AF\u06CC0-9A-Za-z' -]{2,40}$/;
+function name_(v) { return String(v == null ? '' : v).replace(/[\u064B-\u0652\u0640]/g, '').replace(/\s+/g, ' ').trim(); }
 var RE_ID = /^[A-Za-z0-9]{6,40}$/;
 var RE_DATE = /^\d{4}-\d{2}-\d{2}$/;
 var RE_TIME = /^\d{2}:\d{2}(:\d{2})?$/;
@@ -142,14 +143,14 @@ function num_(v, lo, hi) {
 
 function cleanRow_(r, source) {
   if (!r || typeof r !== 'object') return null;
-  var code = String(r.Student_Code || '').toUpperCase();
+  var code = name_(r.Student_Name || r.Student_Code);
   var id = String(r.Attempt_ID || '');
-  if (!RE_CODE.test(code) || !RE_ID.test(id)) return null;
+  if (!RE_NAME.test(code) || !RE_ID.test(id)) return null;
   var date = String(r.Date || ''), time = String(r.Time || '');
   if (!RE_DATE.test(date) || !RE_TIME.test(time)) return null;
   var max = num_(r.Maximum_Score, 0, 1000), score = num_(r.Score, 0, max);
   var o = {
-    Attempt_ID: id, Student_Code: code, Grade: txt_(r.Grade, 20), Class: txt_(r.Class, 4),
+    Attempt_ID: id, Student_Name: code, Grade: txt_(r.Grade, 20), Class: txt_(r.Class, 4),
     Date: date, Time: time, Assessment_Type: txt_(r.Assessment_Type, 40), Current_Level: num_(r.Current_Level, 0, 5),
     Lesson_ID: txt_(r.Lesson_ID, 20), Lesson_Name: txt_(r.Lesson_Name, 120), Skill: txt_(r.Skill, 30),
     Score: score, Maximum_Score: max, Percentage: max ? Math.round(score / max * 100) : 0,
@@ -206,9 +207,9 @@ function saveFeedback_(list, source) {
   var clean = [];
   (list || []).slice(0, MAX_ROWS_PER_CALL).forEach(function (f) {
     if (!f || typeof f !== 'object') return;
-    var code = String(f.Student_Code || '').toUpperCase(), id = String(f.Feedback_ID || '');
-    if (!RE_CODE.test(code) || !RE_ID.test(id)) return;
-    var o = { Feedback_ID: id, Student_Code: code, Grade: txt_(f.Grade, 20), Class: txt_(f.Class, 4),
+    var code = name_(f.Student_Name || f.Student_Code), id = String(f.Feedback_ID || '');
+    if (!RE_NAME.test(code) || !RE_ID.test(id)) return;
+    var o = { Feedback_ID: id, Student_Name: code, Grade: txt_(f.Grade, 20), Class: txt_(f.Class, 4),
       Date: RE_DATE.test(f.Date) ? f.Date : '', Time: RE_TIME.test(f.Time) ? f.Time : '',
       Most_Liked: txt_(f.Most_Liked, 500), Suggestions: txt_(f.Suggestions, 500),
       Saved_At: new Date().toISOString(), Source: source };
@@ -237,8 +238,8 @@ function saveRoster_(codes) {
   if (!Array.isArray(codes)) throw new Error('bad_codes');
   var list = [], seen = {};
   codes.slice(0, 2000).forEach(function (c) {
-    c = String(c || '').toUpperCase();
-    if (RE_CODE.test(c) && !seen[c]) { seen[c] = true; list.push([c]); }
+    c = name_(c);
+    if (RE_NAME.test(c) && !seen[c]) { seen[c] = true; list.push([c]); }
   });
   return withLock_(function () {
     var sh = SpreadsheetApp.getActive().getSheetByName(SHEET_ROSTER);
@@ -257,6 +258,7 @@ function readSheet_(name) {
   return v.slice(1).filter(function (r) { return r[0]; }).map(function (r) {
     var o = {};
     head.forEach(function (h, i) { o[h] = NUM_COLS.indexOf(h) >= 0 || /^Q\d+$/.test(h) ? Number(r[i]) || 0 : String(r[i]).replace(/^'/, ''); });
+    o.Student_Code = o.Student_Name || o.Student_Code || '';
     return o;
   });
 }

@@ -269,11 +269,11 @@ VIEWS.certificates=m=>{
 function showCert(el,which){
  const L=which==='program'?null:LEVELS[+which-1];
  const body=L?`For successfully completing <b>Level ${L.n} – ${esc(L.en)}</b> of the English Starts Here learning program and demonstrating commitment to developing her English language skills.`:'For successfully completing the English Starts Here learning program and demonstrating commitment to developing her English language skills.';
- el.innerHTML=`<div class="card noprint"><label>اكتبي اسمكِ كما تريدينه على الشهادة (يُحفظ على جهازكِ فقط ولا يُرسل لأي قاعدة بيانات)<input class="inp" id="cn" value="${esc(S.certName||'')}" maxlength="60"></label>
+ el.innerHTML=`<div class="card noprint"><label>اكتبي اسمكِ كما تريدينه على الشهادة (يُحفظ على جهازكِ فقط ولا يُرسل لأي قاعدة بيانات)<input class="inp" id="cn" value="${esc(S.certName||S.profile.code||'')}" maxlength="60"></label>
   <div class="row" style="margin-top:10px"><button class="btn" id="cp">حفظ PDF</button><button class="btn ghost" id="ci">حفظ كصورة</button><button class="btn ghost" id="cpr">طباعة</button></div><p class="mute" id="cmsg" style="font-size:.88rem"></p></div>
  <div class="cert sec" id="cert"><svg viewBox="0 0 40 40" style="width:3.6em;margin:0 auto"><rect width="40" height="40" rx="12" fill="#172B4D"/><path d="M9 27l11-14 11 14" fill="none" stroke="#D9A6AE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="11" r="3.4" fill="#C5A46D"/></svg>
   <h2>Certificate of Achievement</h2><div style="font:600 1.3em Poppins,sans-serif;color:#9A7A3F">English Starts Here</div><div style="font-family:Poppins,sans-serif">This certificate is proudly presented to</div>
-  <div><span class="nm" id="cnm">${esc(S.certName||' ')}</span></div><p style="font-family:Poppins,sans-serif;max-width:80%;margin:0 auto">${body}</p>
+  <div><span class="nm" id="cnm">${esc(S.certName||S.profile.code||' ')}</span></div><p style="font-family:Poppins,sans-serif;max-width:80%;margin:0 auto">${body}</p>
   <div style="font-family:Poppins,sans-serif;font-size:.9em">Date: ${new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}</div>
   <div class="sig"><div><div style="font-family:Poppins,sans-serif;font-size:.85em">English Teacher</div><b style="font-family:Poppins,sans-serif">Taghreed Hadi Al-Muflih</b></div><div><div style="font-family:Poppins,sans-serif;font-size:.85em">School Principal</div><b>نوف رواف العنزي</b></div></div>
   <div style="font-size:.8em;margin-top:.6em">الثانوية العاشرة للبنات بعرعر · الإدارة العامة للتعليم بمنطقة الحدود الشمالية</div></div><div id="cimg" class="sec"></div>`;
@@ -308,7 +308,7 @@ VIEWS.portfolio=m=>{
  const nl=nextLesson();
  m.innerHTML=`<div class="row noprint"><h2 style="margin:0">ملف الإنجاز الفردي</h2><span class="sp"></span><button class="btn" id="pp">حفظ PDF (A4)</button><button class="btn ghost" id="ppr">طباعة</button></div><p class="mute noprint" id="pmsg"></p>
  <div class="report sec" id="rep"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:3px solid #C5A46D;padding-bottom:10px"><div><h2 style="margin:0">ملف الإنجاز الفردي</h2><div style="font-family:Poppins,sans-serif;color:#9A7A3F">English Starts Here — Student Portfolio</div></div><div style="text-align:left;font-size:.9rem">الثانوية العاشرة للبنات بعرعر<br>المعلمة: أ. تغريد هادي المفلح<br>التاريخ: <span class="en">${todayStr()}</span></div></div>
- <table style="margin-top:14px"><tbody><tr><th>رمز الطالبة</th><td class="en">${esc(S.profile.code)}</td><th>الصف / الشعبة</th><td>${esc(S.profile.grade)} / ${esc(S.profile.cls)}</td></tr>
+ <table style="margin-top:14px"><tbody><tr><th>اسم الطالبة</th><td>${esc(S.profile.code)}</td><th>الصف / الشعبة</th><td>${esc(S.profile.grade)} / ${esc(S.profile.cls)}</td></tr>
  <tr><th>المستوى عند البداية</th><td>${S.pre?`${band(S.pre.pct).ar} (${S.pre.pct}%)`:'—'}</td><th>المستوى الحالي</th><td>المستوى ${curLevel()}: <span class="en">${LEVELS[curLevel()-1].en}</span></td></tr>
  <tr><th>الدروس المكتملة</th><td>${done}/60 (متقن: ${mast})</td><th>الكلمات المتقنة</th><td>${Object.values(S.words).filter(w=>w.box>=3).length}</td></tr>
  <tr><th>أيام التعلم</th><td>${S.days.length}</td><th>النقاط / النجوم</th><td>${S.xp} / ${S.stars}</td></tr></tbody></table>
@@ -321,7 +321,7 @@ VIEWS.portfolio=m=>{
  <h3>التوصيات التعليمية</h3><ul>${need.slice(0,3).map(k=>`<li>${SKILLS[k]}: ${catOf(sp[k])[0]} — ${catOf(sp[k])[2]}.</li>`).join('')||'<li>الاستمرار في الأنشطة الإثرائية والقراءة الحرة.</li>'}</ul>
  <h3>الشارات المكتسبة</h3><p>${Object.keys(S.badges).map(k=>{const b=BADGES.find(x=>x[0]===k);return b?b[1]:k.replace('ch','')+'-Day Challenge'}).map(esc).join(' · ')||'—'}</p>
  <h3>الخطة القادمة</h3><p>${nl?`الدرس التالي: <span class="en">${esc(nl.id)} ${esc(nl.title)}</span>.`:'أتممتِ جميع الدروس.'} ${S.post?'':'أداء الاختبار البعدي بعد إكمال الدروس.'}</p></div>`;
- $('#pp').onclick=()=>exportPDF($('#rep'),`portfolio-${S.profile.code}.pdf`,'p',$('#pmsg'));$('#ppr').onclick=()=>tryPrint($('#pmsg'));
+ $('#pp').onclick=()=>exportPDF($('#rep'),`portfolio-${S.profile.code.replace(/\s+/g,'-')}.pdf`,'p',$('#pmsg'));$('#ppr').onclick=()=>tryPrint($('#pmsg'));
 };
 /* ---------- student feedback survey ---------- */
 const FB_ITEMS=['كانت المنصة سهلة الاستخدام.','ساعدتني الأنشطة على تعلم كلمات جديدة.','أصبحت أفهم القواعد بصورة أفضل.','تحسنت قدرتي على قراءة النصوص.','تحسنت قدرتي على الاستماع.','أصبحت أكثر ثقة عند التحدث.','تحسنت قدرتي على كتابة الجمل.','ساعدتني الألعاب على التعلم.','شجعتني المكافآت على الاستمرار.','أرغب في الاستمرار باستخدام المنصة.'];
