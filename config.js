@@ -5,5 +5,5 @@
    لا تضعي هنا أي كلمة سر — كلمة سر المعلمة محفوظة داخل جدول Google فقط.
    ============================================================ */
 window.ESH_CONFIG = {
-  sheetsUrl: ''
+  sheetsUrl: 'https://script.google.com/macros/s/AKfycby_2i01p1YnXtz9yaEJ1FY-Rb-MO08IxU-XiwCAmz4hkSpCvlu8i3aKboHANHutm6a1dw/exec'
 };
