@@ -276,7 +276,7 @@ function showCert(el,which){
   <div><span class="nm" id="cnm">${esc(S.certName||S.profile.code||' ')}</span></div><p style="font-family:Poppins,sans-serif;max-width:80%;margin:0 auto">${body}</p>
   <div style="font-family:Poppins,sans-serif;font-size:.9em">Date: ${new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})}</div>
   <div class="sig"><div><div style="font-family:Poppins,sans-serif;font-size:.85em">English Teacher</div><b style="font-family:Poppins,sans-serif">Taghreed Hadi Al-Muflih</b></div><div><div style="font-family:Poppins,sans-serif;font-size:.85em">School Principal</div><b>نوف رواف العنزي</b></div></div>
-  <div style="font-size:.8em;margin-top:.6em">الثانوية العاشرة للبنات بعرعر · الإدارة العامة للتعليم بمنطقة الحدود الشمالية</div></div><div id="cimg" class="sec"></div>`;
+  <div style="font-size:.8em;margin-top:.6em">الثانوية العاشرة للبنات بعرعر</div></div><div id="cimg" class="sec"></div>`;
  $('#cn').oninput=e=>{S.certName=e.target.value;save();$('#cnm').textContent=e.target.value||' '};
  $('#cp').onclick=()=>exportPDF($('#cert'),'certificate-english-starts-here.pdf','l',$('#cmsg'));
  $('#ci').onclick=()=>exportImage($('#cert'),$('#cimg'),$('#cmsg'));
