@@ -1,0 +1,4936 @@
+{
+ "letters": [
+  {
+   "L": "A",
+   "name": "ay",
+   "ipa": "/æ/",
+   "sound": "صوت قصير بين الفتحة والكسرة كما في apple",
+   "say": "ant",
+   "write": "A الكبير: خطان مائلان يلتقيان في الأعلى ثم خط أفقي في الوسط. a الصغير: دائرة صغيرة ثم خط قصير على يمينها.",
+   "words": [
+    {
+     "w": "apple",
+     "pic": "🍎"
+    },
+    {
+     "w": "ant",
+     "pic": "🐜"
+    },
+    {
+     "w": "arm",
+     "pic": "💪"
+    }
+   ]
+  },
+  {
+   "L": "B",
+   "name": "bee",
+   "ipa": "/b/",
+   "sound": "مثل حرف الباء العربي تمامًا كما في ball",
+   "say": "bus",
+   "write": "B الكبير: خط عمودي ثم نصفا دائرة على يمينه. b الصغير: خط طويل ثم دائرة صغيرة في الأسفل على يمينه.",
+   "words": [
+    {
+     "w": "ball",
+     "pic": "⚽"
+    },
+    {
+     "w": "book",
+     "pic": "📖"
+    },
+    {
+     "w": "bag",
+     "pic": "👜"
+    }
+   ]
+  },
+  {
+   "L": "C",
+   "name": "see",
+   "ipa": "/k/",
+   "sound": "غالبًا مثل صوت الكاف كما في cat، وينطق سينًا قبل e و i كما في city",
+   "say": "cup",
+   "write": "C الكبير والصغير: نصف دائرة مفتوحة من اليمين، والصغير أقصر.",
+   "words": [
+    {
+     "w": "cat",
+     "pic": "🐱"
+    },
+    {
+     "w": "car",
+     "pic": "🚗"
+    },
+    {
+     "w": "cup",
+     "pic": "🥤"
+    }
+   ]
+  },
+  {
+   "L": "D",
+   "name": "dee",
+   "ipa": "/d/",
+   "sound": "مثل حرف الدال العربي كما في dog",
+   "say": "duck",
+   "write": "D الكبير: خط عمودي ثم قوس كبير على يمينه. d الصغير: دائرة صغيرة ثم خط طويل على يمينها.",
+   "words": [
+    {
+     "w": "dog",
+     "pic": "🐶"
+    },
+    {
+     "w": "door",
+     "pic": "🚪"
+    },
+    {
+     "w": "duck",
+     "pic": "🦆"
+    }
+   ]
+  },
+  {
+   "L": "E",
+   "name": "ee",
+   "ipa": "/e/",
+   "sound": "صوت قصير يشبه الكسرة المفتوحة قليلًا كما في egg",
+   "say": "egg",
+   "write": "E الكبير: خط عمودي وثلاثة خطوط أفقية إلى اليمين. e الصغير: خط أفقي قصير ثم قوس يلتف حوله.",
+   "words": [
+    {
+     "w": "egg",
+     "pic": "🥚"
+    },
+    {
+     "w": "elephant",
+     "pic": "🐘"
+    },
+    {
+     "w": "envelope",
+     "pic": "✉️"
+    }
+   ]
+  },
+  {
+   "L": "F",
+   "name": "ef",
+   "ipa": "/f/",
+   "sound": "مثل حرف الفاء العربي كما في fish",
+   "say": "fish",
+   "write": "F الكبير: خط عمودي وخطان أفقيان في الأعلى والوسط. f الصغير: خط طويل ينحني في أعلاه مع خط أفقي قصير.",
+   "words": [
+    {
+     "w": "fish",
+     "pic": "🐟"
+    },
+    {
+     "w": "flower",
+     "pic": "🌸"
+    },
+    {
+     "w": "foot",
+     "pic": "🦶"
+    }
+   ]
+  },
+  {
+   "L": "G",
+   "name": "jee",
+   "ipa": "/g/",
+   "sound": "مثل الجيم القاهرية (غير معطشة) كما في girl",
+   "say": "go",
+   "write": "G الكبير: مثل C مع خط أفقي صغير في الداخل. g الصغير: دائرة صغيرة ثم خط ينزل تحت السطر وينحني.",
+   "words": [
+    {
+     "w": "girl",
+     "pic": "👧"
+    },
+    {
+     "w": "goat",
+     "pic": "🐐"
+    },
+    {
+     "w": "gift",
+     "pic": "🎁"
+    }
+   ]
+  },
+  {
+   "L": "H",
+   "name": "aych",
+   "ipa": "/h/",
+   "sound": "مثل حرف الهاء العربي كما في hat",
+   "say": "hat",
+   "write": "H الكبير: خطان عموديان بينهما خط أفقي. h الصغير: خط طويل ثم قوس صغير على يمينه.",
+   "words": [
+    {
+     "w": "hat",
+     "pic": "👒"
+    },
+    {
+     "w": "house",
+     "pic": "🏠"
+    },
+    {
+     "w": "horse",
+     "pic": "🐎"
+    }
+   ]
+  },
+  {
+   "L": "I",
+   "name": "eye",
+   "ipa": "/ɪ/",
+   "sound": "صوت قصير مثل الكسرة كما في insect",
+   "say": "in",
+   "write": "I الكبير: خط عمودي مع خط قصير في الأعلى وآخر في الأسفل. i الصغير: خط قصير فوقه نقطة.",
+   "words": [
+    {
+     "w": "insect",
+     "pic": "🐛"
+    },
+    {
+     "w": "ink",
+     "pic": "🖋️"
+    },
+    {
+     "w": "inch",
+     "pic": "📏"
+    }
+   ]
+  },
+  {
+   "L": "J",
+   "name": "jay",
+   "ipa": "/dʒ/",
+   "sound": "مثل الجيم العربية المعطشة كما في juice",
+   "say": "jam",
+   "write": "J الكبير: خط عمودي ينحني إلى اليسار في الأسفل. j الصغير: خط ينزل تحت السطر وينحني، وفوقه نقطة.",
+   "words": [
+    {
+     "w": "juice",
+     "pic": "🧃"
+    },
+    {
+     "w": "jacket",
+     "pic": "🧥"
+    },
+    {
+     "w": "jar",
+     "pic": "🫙"
+    }
+   ]
+  },
+  {
+   "L": "K",
+   "name": "kay",
+   "ipa": "/k/",
+   "sound": "مثل حرف الكاف العربي كما في key",
+   "say": "kite",
+   "write": "K الكبير: خط عمودي وخطان مائلان يلتقيان في وسطه. k الصغير: خط طويل وخطان مائلان أصغر.",
+   "words": [
+    {
+     "w": "key",
+     "pic": "🔑"
+    },
+    {
+     "w": "kite",
+     "pic": "🪁"
+    },
+    {
+     "w": "kitchen",
+     "pic": "🍳"
+    }
+   ]
+  },
+  {
+   "L": "L",
+   "name": "el",
+   "ipa": "/l/",
+   "sound": "مثل حرف اللام العربي كما في lemon",
+   "say": "leg",
+   "write": "L الكبير: خط عمودي ثم خط أفقي في الأسفل إلى اليمين. l الصغير: خط عمودي طويل فقط.",
+   "words": [
+    {
+     "w": "lemon",
+     "pic": "🍋"
+    },
+    {
+     "w": "lion",
+     "pic": "🦁"
+    },
+    {
+     "w": "leaf",
+     "pic": "🍃"
+    }
+   ]
+  },
+  {
+   "L": "M",
+   "name": "em",
+   "ipa": "/m/",
+   "sound": "مثل حرف الميم العربي كما في moon",
+   "say": "map",
+   "write": "M الكبير: خطان عموديان بينهما خطان مائلان يلتقيان في الوسط. m الصغير: خط قصير وقوسان صغيران.",
+   "words": [
+    {
+     "w": "moon",
+     "pic": "🌙"
+    },
+    {
+     "w": "milk",
+     "pic": "🥛"
+    },
+    {
+     "w": "mango",
+     "pic": "🥭"
+    }
+   ]
+  },
+  {
+   "L": "N",
+   "name": "en",
+   "ipa": "/n/",
+   "sound": "مثل حرف النون العربي كما في nose",
+   "say": "net",
+   "write": "N الكبير: خطان عموديان بينهما خط مائل. n الصغير: خط قصير وقوس واحد.",
+   "words": [
+    {
+     "w": "nose",
+     "pic": "👃"
+    },
+    {
+     "w": "nest",
+     "pic": "🪺"
+    },
+    {
+     "w": "nine",
+     "pic": "9️⃣"
+    }
+   ]
+  },
+  {
+   "L": "O",
+   "name": "oh",
+   "ipa": "/ɒ/",
+   "sound": "صوت قصير مفتوح بين الفتحة والضمة كما في orange",
+   "say": "on",
+   "write": "O الكبير والصغير: دائرة كاملة، والصغير أصغر حجمًا.",
+   "words": [
+    {
+     "w": "orange",
+     "pic": "🍊"
+    },
+    {
+     "w": "octopus",
+     "pic": "🐙"
+    },
+    {
+     "w": "ox",
+     "pic": "🐂"
+    }
+   ]
+  },
+  {
+   "L": "P",
+   "name": "pee",
+   "ipa": "/p/",
+   "sound": "لا يوجد في العربية؛ يشبه الباء لكن دون اهتزاز الصوت ومع نفخة هواء من الشفتين كما في pen",
+   "say": "pen",
+   "write": "P الكبير: خط عمودي ونصف دائرة صغيرة في الأعلى. p الصغير: خط ينزل تحت السطر ودائرة صغيرة في أعلاه.",
+   "words": [
+    {
+     "w": "pen",
+     "pic": "🖊️"
+    },
+    {
+     "w": "pizza",
+     "pic": "🍕"
+    },
+    {
+     "w": "pencil",
+     "pic": "✏️"
+    }
+   ]
+  },
+  {
+   "L": "Q",
+   "name": "kyoo",
+   "ipa": "/kw/",
+   "sound": "يأتي غالبًا مع u ويُنطق كاف ثم واو (كو) كما في queen",
+   "say": "quick",
+   "write": "Q الكبير: دائرة مع خط صغير مائل في أسفلها. q الصغير: دائرة صغيرة وخط ينزل تحت السطر على يمينها.",
+   "words": [
+    {
+     "w": "queen",
+     "pic": "👸"
+    },
+    {
+     "w": "question",
+     "pic": "❓"
+    },
+    {
+     "w": "quilt",
+     "pic": "🛏️"
+    }
+   ]
+  },
+  {
+   "L": "R",
+   "name": "ar",
+   "ipa": "/r/",
+   "sound": "يشبه الراء العربية لكنه خفيف وغير مكرر، واللسان لا يلمس سقف الفم، كما في rose",
+   "say": "red",
+   "write": "R الكبير: مثل P مع خط مائل من الوسط إلى الأسفل. r الصغير: خط قصير وقوس صغير جدًا في أعلاه.",
+   "words": [
+    {
+     "w": "rose",
+     "pic": "🌹"
+    },
+    {
+     "w": "rain",
+     "pic": "🌧️"
+    },
+    {
+     "w": "ring",
+     "pic": "💍"
+    }
+   ]
+  },
+  {
+   "L": "S",
+   "name": "es",
+   "ipa": "/s/",
+   "sound": "مثل حرف السين العربي كما في sun",
+   "say": "sun",
+   "write": "S الكبير والصغير: خط متعرج يشبه الثعبان من الأعلى إلى الأسفل، والصغير أقصر.",
+   "words": [
+    {
+     "w": "sun",
+     "pic": "☀️"
+    },
+    {
+     "w": "star",
+     "pic": "⭐"
+    },
+    {
+     "w": "socks",
+     "pic": "🧦"
+    }
+   ]
+  },
+  {
+   "L": "T",
+   "name": "tee",
+   "ipa": "/t/",
+   "sound": "مثل حرف التاء العربي كما في tree",
+   "say": "ten",
+   "write": "T الكبير: خط أفقي في الأعلى وخط عمودي من وسطه. t الصغير: خط عمودي يعبره خط أفقي قصير.",
+   "words": [
+    {
+     "w": "tree",
+     "pic": "🌳"
+    },
+    {
+     "w": "tea",
+     "pic": "🍵"
+    },
+    {
+     "w": "tent",
+     "pic": "⛺"
+    }
+   ]
+  },
+  {
+   "L": "U",
+   "name": "yoo",
+   "ipa": "/ʌ/",
+   "sound": "صوت قصير قريب من الفتحة كما في umbrella",
+   "say": "up",
+   "write": "U الكبير والصغير: قوس مفتوح من الأعلى، والصغير له خط قصير على اليمين.",
+   "words": [
+    {
+     "w": "umbrella",
+     "pic": "☂️"
+    },
+    {
+     "w": "up",
+     "pic": "⬆️"
+    },
+    {
+     "w": "uncle",
+     "pic": "👨"
+    }
+   ]
+  },
+  {
+   "L": "V",
+   "name": "vee",
+   "ipa": "/v/",
+   "sound": "لا يوجد في العربية؛ مثل الفاء مع اهتزاز الصوت: الأسنان العليا على الشفة السفلى كما في van",
+   "say": "van",
+   "write": "V الكبير والصغير: خطان مائلان يلتقيان في الأسفل، والصغير أقصر.",
+   "words": [
+    {
+     "w": "van",
+     "pic": "🚐"
+    },
+    {
+     "w": "vase",
+     "pic": "🏺"
+    },
+    {
+     "w": "vegetables",
+     "pic": "🥦"
+    }
+   ]
+  },
+  {
+   "L": "W",
+   "name": "double-yoo",
+   "ipa": "/w/",
+   "sound": "مثل حرف الواو العربي في أول الكلمة كما في water",
+   "say": "wet",
+   "write": "W الكبير والصغير: أربعة خطوط مائلة تشبه حرفي V متلاصقين.",
+   "words": [
+    {
+     "w": "water",
+     "pic": "💧"
+    },
+    {
+     "w": "watch",
+     "pic": "⌚"
+    },
+    {
+     "w": "window",
+     "pic": "🪟"
+    }
+   ]
+  },
+  {
+   "L": "X",
+   "name": "eks",
+   "ipa": "/ks/",
+   "sound": "صوت كاف وسين معًا (كس)، ويأتي غالبًا في آخر الكلمة كما في box وfox وsix",
+   "say": "box",
+   "write": "X الكبير والصغير: خطان مائلان يتقاطعان في الوسط.",
+   "words": [
+    {
+     "w": "box",
+     "pic": "📦"
+    },
+    {
+     "w": "fox",
+     "pic": "🦊"
+    },
+    {
+     "w": "six",
+     "pic": "6️⃣"
+    }
+   ]
+  },
+  {
+   "L": "Y",
+   "name": "why",
+   "ipa": "/j/",
+   "sound": "في أول الكلمة مثل حرف الياء العربي كما في yellow",
+   "say": "yes",
+   "write": "Y الكبير: خطان مائلان يلتقيان ثم خط عمودي. y الصغير: خطان مائلان والأيمن ينزل تحت السطر.",
+   "words": [
+    {
+     "w": "yellow",
+     "pic": "💛"
+    },
+    {
+     "w": "yo-yo",
+     "pic": "🪀"
+    },
+    {
+     "w": "yacht",
+     "pic": "⛵"
+    }
+   ]
+  },
+  {
+   "L": "Z",
+   "name": "zee",
+   "ipa": "/z/",
+   "sound": "مثل حرف الزاي العربي كما في zebra",
+   "say": "zoo",
+   "write": "Z الكبير والصغير: خط أفقي في الأعلى ثم خط مائل ثم خط أفقي في الأسفل.",
+   "words": [
+    {
+     "w": "zebra",
+     "pic": "🦓"
+    },
+    {
+     "w": "zero",
+     "pic": "0️⃣"
+    },
+    {
+     "w": "zip",
+     "pic": "🤐"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "id": "P/B",
+   "tip": "الصوتان يخرجان من الشفتين، لكن P بلا اهتزاز في الحنجرة ومعه نفخة هواء قوية. ضعي ورقة أمام فمكِ: يجب أن تتحرك مع P ولا تتحرك مع B.",
+   "items": [
+    [
+     "pin",
+     "bin"
+    ],
+    [
+     "pear",
+     "bear"
+    ],
+    [
+     "pig",
+     "big"
+    ],
+    [
+     "pack",
+     "back"
+    ],
+    [
+     "pull",
+     "bull"
+    ],
+    [
+     "cup",
+     "cub"
+    ]
+   ]
+  },
+  {
+   "id": "F/V",
+   "tip": "في الصوتين تلمس الأسنان العليا الشفة السفلى. F هواء فقط مثل الفاء، أما V فيهتز معه الصوت؛ ضعي يدكِ على حلقكِ لتشعري بالاهتزاز.",
+   "items": [
+    [
+     "fan",
+     "van"
+    ],
+    [
+     "fine",
+     "vine"
+    ],
+    [
+     "fast",
+     "vast"
+    ],
+    [
+     "ferry",
+     "very"
+    ],
+    [
+     "leaf",
+     "leave"
+    ],
+    [
+     "safe",
+     "save"
+    ]
+   ]
+  },
+  {
+   "id": "G/J",
+   "tip": "G صوت يخرج من أقصى الفم مثل الجيم القاهرية، ويرتفع مؤخر اللسان. أما J فيخرج من مقدمة الفم مثل الجيم العربية المعطشة.",
+   "items": [
+    [
+     "got",
+     "jot"
+    ],
+    [
+     "gust",
+     "just"
+    ],
+    [
+     "game",
+     "jail"
+    ],
+    [
+     "goose",
+     "juice"
+    ],
+    [
+     "bag",
+     "badge"
+    ],
+    [
+     "gum",
+     "jump"
+    ]
+   ]
+  },
+  {
+   "id": "I/E",
+   "tip": "I القصير يشبه الكسرة، والفم شبه مغلق والشفتان مسترخيتان. E القصير يفتح الفم أكثر قليلًا وينخفض الفك.",
+   "items": [
+    [
+     "pin",
+     "pen"
+    ],
+    [
+     "sit",
+     "set"
+    ],
+    [
+     "bit",
+     "bet"
+    ],
+    [
+     "tin",
+     "ten"
+    ],
+    [
+     "fill",
+     "fell"
+    ],
+    [
+     "big",
+     "beg"
+    ]
+   ]
+  },
+  {
+   "id": "CH/SH",
+   "tip": "CH صوت مفاجئ يبدأ بلمس اللسان لسقف الفم ثم انفجار قصير (تش). SH صوت مستمر بلا توقف مثل صوت الطلب بالسكوت (ش).",
+   "items": [
+    [
+     "chip",
+     "ship"
+    ],
+    [
+     "chop",
+     "shop"
+    ],
+    [
+     "cheap",
+     "sheep"
+    ],
+    [
+     "chair",
+     "share"
+    ],
+    [
+     "watch",
+     "wash"
+    ],
+    [
+     "catch",
+     "cash"
+    ]
+   ]
+  },
+  {
+   "id": "TH/S",
+   "tip": "في TH المهموسة يخرج طرف اللسان قليلًا بين الأسنان مثل حرف الثاء. في S يبقى اللسان خلف الأسنان مثل السين.",
+   "items": [
+    [
+     "thin",
+     "sin"
+    ],
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "thank",
+     "sank"
+    ],
+    [
+     "mouth",
+     "mouse"
+    ],
+    [
+     "path",
+     "pass"
+    ],
+    [
+     "thick",
+     "sick"
+    ]
+   ]
+  },
+  {
+   "id": "TH/Z",
+   "tip": "TH المجهورة مثل حرف الذال: طرف اللسان بين الأسنان مع اهتزاز الصوت. Z مثل الزاي: اللسان خلف الأسنان والصوت يهتز.",
+   "items": [
+    [
+     "then",
+     "zen"
+    ],
+    [
+     "breathe",
+     "breeze"
+    ],
+    [
+     "clothing",
+     "closing"
+    ],
+    [
+     "bathe",
+     "bays"
+    ],
+    [
+     "teethe",
+     "tease"
+    ],
+    [
+     "though",
+     "zone"
+    ]
+   ]
+  }
+ ],
+ "cvc": {
+  "a": [
+   "cat",
+   "bat",
+   "hat",
+   "map",
+   "bag",
+   "pan",
+   "jam",
+   "van"
+  ],
+  "e": [
+   "bed",
+   "pen",
+   "ten",
+   "red",
+   "hen",
+   "net",
+   "leg",
+   "wet"
+  ],
+  "i": [
+   "pig",
+   "sit",
+   "pin",
+   "big",
+   "fix",
+   "lip",
+   "hit",
+   "six"
+  ],
+  "o": [
+   "dog",
+   "hot",
+   "pot",
+   "box",
+   "top",
+   "mop",
+   "fox",
+   "log"
+  ],
+  "u": [
+   "sun",
+   "cup",
+   "bus",
+   "run",
+   "hut",
+   "mud",
+   "bug",
+   "nut"
+  ]
+ },
+ "digraphs": [
+  {
+   "d": "sh",
+   "words": [
+    "ship",
+    "fish",
+    "shop"
+   ]
+  },
+  {
+   "d": "ch",
+   "words": [
+    "chair",
+    "lunch",
+    "cheese"
+   ]
+  },
+  {
+   "d": "th",
+   "words": [
+    "think",
+    "bath",
+    "three"
+   ]
+  },
+  {
+   "d": "wh",
+   "words": [
+    "whale",
+    "white",
+    "when"
+   ]
+  },
+  {
+   "d": "ph",
+   "words": [
+    "phone",
+    "photo",
+    "elephant"
+   ]
+  },
+  {
+   "d": "ck",
+   "words": [
+    "duck",
+    "clock",
+    "black"
+   ]
+  },
+  {
+   "d": "ng",
+   "words": [
+    "ring",
+    "sing",
+    "long"
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "LS01",
+   "lvl": 1,
+   "type": "sounds",
+   "title": "Sounds: B and P",
+   "titleAr": "صوتا B و P",
+   "task": "استمعي إلى الكلمات جيدًا ثم أجيبي عن الأسئلة.",
+   "script": "b... b... ball. p... p... pen. b... b... bag.",
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the first word you heard?",
+     "opts": [
+      "⚽",
+      "🖊️",
+      "🍎",
+      "🐟"
+     ],
+     "a": "⚽",
+     "why": "الكلمة الأولى كانت ball وتعني كرة، وتبدأ بصوت b.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which word did you hear second?",
+     "opts": [
+      "ball",
+      "pen",
+      "bag",
+      "pin"
+     ],
+     "a": "pen",
+     "why": "الكلمة الثانية كانت pen وتبدأ بصوت p مع نفخة هواء.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the last word you heard.",
+     "a": "bag",
+     "why": "الكلمة الأخيرة كانت bag وتعني حقيبة، وتُكتب b-a-g.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS02",
+   "lvl": 1,
+   "type": "sounds",
+   "title": "First Sounds: S, M, T",
+   "titleAr": "الأصوات الأولى: S و M و T",
+   "task": "استمعي إلى الكلمات ثم انتبهي إلى الصوت الأول في كل كلمة.",
+   "script": "sun... moon... tree... milk.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How many words started with the sound m?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": "2",
+     "why": "سمعتِ كلمتين تبدآن بصوت m وهما moon و milk.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the first word?",
+     "opts": [
+      "☀️",
+      "🌙",
+      "🌳",
+      "🥛"
+     ],
+     "a": "☀️",
+     "why": "الكلمة الأولى كانت sun وتعني شمس.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the third word you heard.",
+     "a": "tree",
+     "why": "الكلمة الثالثة كانت tree وتعني شجرة، وتبدأ بصوت t.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS03",
+   "lvl": 1,
+   "type": "sounds",
+   "title": "Short Vowel Sounds",
+   "titleAr": "أصوات الحروف المتحركة القصيرة",
+   "task": "استمعي إلى الكلمات القصيرة وركزي على الصوت في وسط كل كلمة.",
+   "script": "cat... bed... pig... dog... sun.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which word had the short e sound, as in egg?",
+     "opts": [
+      "cat",
+      "bed",
+      "pig",
+      "sun"
+     ],
+     "a": "bed",
+     "why": "كلمة bed فيها صوت e القصير مثل egg.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the fourth word?",
+     "opts": [
+      "🐱",
+      "🛏️",
+      "🐷",
+      "🐶"
+     ],
+     "a": "🐶",
+     "why": "الكلمة الرابعة كانت dog وتعني كلب.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put the words in the order you heard them.",
+     "a": [
+      "cat",
+      "bed",
+      "pig",
+      "dog",
+      "sun"
+     ],
+     "why": "الترتيب الذي سمعتِه هو: cat ثم bed ثم pig ثم dog ثم sun.",
+     "rule": "ترتيب الأحداث"
+    }
+   ]
+  },
+  {
+   "id": "LS04",
+   "lvl": 2,
+   "type": "sounds",
+   "title": "Two Letters, One Sound",
+   "titleAr": "حرفان بصوت واحد",
+   "task": "استمعي إلى الكلمات وانتبهي إلى الأصوات sh و ch و th.",
+   "script": "ship... chip... fish... chair... think.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which of these words starts with the sound ch?",
+     "opts": [
+      "ship",
+      "chip",
+      "fish",
+      "think"
+     ],
+     "a": "chip",
+     "why": "كلمة chip تبدأ بصوت ch المفاجئ (تش)، أما ship فتبدأ بصوت sh المستمر.",
+     "rule": "الفرق بين ch و sh"
+    },
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the third word?",
+     "opts": [
+      "🚢",
+      "🍟",
+      "🐟",
+      "🪑"
+     ],
+     "a": "🐟",
+     "why": "الكلمة الثالثة كانت fish وتعني سمكة، وتنتهي بصوت sh.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the last word you heard.",
+     "a": "think",
+     "why": "الكلمة الأخيرة كانت think وتعني يفكر، وتبدأ بـ th وطرف اللسان بين الأسنان.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS05",
+   "lvl": 2,
+   "type": "sounds",
+   "title": "Sounds: F and V",
+   "titleAr": "صوتا F و V",
+   "task": "استمعي جيدًا وفرّقي بين صوت f وصوت v.",
+   "script": "fan... van... five... very... fish.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What was the second word?",
+     "opts": [
+      "fan",
+      "van",
+      "fine",
+      "vine"
+     ],
+     "a": "van",
+     "why": "الكلمة الثانية كانت van وتعني شاحنة صغيرة، وتبدأ بصوت v المجهور.",
+     "rule": "الفرق بين f و v"
+    },
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the last word?",
+     "opts": [
+      "🐟",
+      "🚐",
+      "🖐️",
+      "🍎"
+     ],
+     "a": "🐟",
+     "why": "الكلمة الأخيرة كانت fish وتعني سمكة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "The number you heard was ___.",
+     "a": [
+      "five",
+      "5"
+     ],
+     "why": "الرقم الذي سمعتِه هو five أي خمسة.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS06",
+   "lvl": 1,
+   "type": "words",
+   "title": "Colours",
+   "titleAr": "الألوان",
+   "task": "استمعي إلى أسماء الألوان ثم أجيبي.",
+   "script": "red... blue... green... yellow... black... white.",
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which colour did you hear first?",
+     "opts": [
+      "🔴",
+      "🔵",
+      "🟢",
+      "🟡"
+     ],
+     "a": "🔴",
+     "why": "اللون الأول كان red أي الأحمر.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which colour did you hear after green?",
+     "opts": [
+      "yellow",
+      "blue",
+      "black",
+      "red"
+     ],
+     "a": "yellow",
+     "why": "بعد green مباشرة سمعتِ yellow أي الأصفر.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the last colour you heard.",
+     "a": "white",
+     "why": "اللون الأخير كان white أي الأبيض، وفيه حرف h صامت لا يُنطق.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS07",
+   "lvl": 1,
+   "type": "words",
+   "title": "Numbers",
+   "titleAr": "الأرقام",
+   "task": "استمعي إلى الأرقام ثم أجيبي عن الأسئلة.",
+   "script": "three... seven... ten... twelve... twenty.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What was the second number?",
+     "opts": [
+      "3",
+      "7",
+      "10",
+      "12"
+     ],
+     "a": "7",
+     "why": "الرقم الثاني كان seven أي سبعة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the first number as a word.",
+     "a": [
+      "three",
+      "3"
+     ],
+     "why": "الرقم الأول كان three أي ثلاثة، ويُكتب t-h-r-e-e.",
+     "rule": "الاستماع والكتابة"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "The last number was ___.",
+     "a": [
+      "twenty",
+      "20"
+     ],
+     "why": "الرقم الأخير كان twenty أي عشرون.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS08",
+   "lvl": 1,
+   "type": "words",
+   "title": "My Family",
+   "titleAr": "عائلتي",
+   "task": "استمعي إلى كلمات أفراد العائلة ثم أجيبي.",
+   "script": "mother... father... sister... brother... grandmother... uncle.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which family word did you hear third?",
+     "opts": [
+      "sister",
+      "brother",
+      "mother",
+      "aunt"
+     ],
+     "a": "sister",
+     "why": "الكلمة الثالثة كانت sister أي أخت.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which word did you NOT hear?",
+     "opts": [
+      "aunt",
+      "uncle",
+      "father",
+      "brother"
+     ],
+     "a": "aunt",
+     "why": "كلمة aunt (عمة أو خالة) لم تُذكر، أما الكلمات الأخرى فقد سمعتِها.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the last word you heard.",
+     "a": "uncle",
+     "why": "الكلمة الأخيرة كانت uncle أي عم أو خال.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS09",
+   "lvl": 1,
+   "type": "words",
+   "title": "Food and Drinks",
+   "titleAr": "الطعام والمشروبات",
+   "task": "استمعي إلى أسماء الأطعمة ثم أجيبي.",
+   "script": "bread... rice... dates... milk... apple... chicken.",
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the second word?",
+     "opts": [
+      "🍚",
+      "🍞",
+      "🥛",
+      "🍎"
+     ],
+     "a": "🍚",
+     "why": "الكلمة الثانية كانت rice أي أرز.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which drink did you hear?",
+     "opts": [
+      "milk",
+      "juice",
+      "tea",
+      "water"
+     ],
+     "a": "milk",
+     "why": "المشروب الوحيد الذي سمعتِه هو milk أي حليب.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the last word you heard.",
+     "a": "chicken",
+     "why": "الكلمة الأخيرة كانت chicken أي دجاج، وتبدأ بـ ch.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS10",
+   "lvl": 1,
+   "type": "words",
+   "title": "School Things",
+   "titleAr": "أدوات المدرسة",
+   "task": "استمعي إلى أسماء الأدوات المدرسية ثم أجيبي.",
+   "script": "pen... book... bag... ruler... eraser... desk.",
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the fourth word?",
+     "opts": [
+      "📏",
+      "🖊️",
+      "📖",
+      "🎒"
+     ],
+     "a": "📏",
+     "why": "الكلمة الرابعة كانت ruler أي مسطرة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How many words did you hear?",
+     "opts": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": "6",
+     "why": "سمعتِ ست كلمات: pen, book, bag, ruler, eraser, desk.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the first word you heard.",
+     "a": "pen",
+     "why": "الكلمة الأولى كانت pen أي قلم حبر.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS11",
+   "lvl": 2,
+   "type": "phrases",
+   "title": "Classroom Instructions",
+   "titleAr": "تعليمات الفصل",
+   "task": "استمعي إلى تعليمات المعلمة ثم أجيبي.",
+   "script": "Open your book. Close the door. Listen carefully. Raise your hand. Work in pairs.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What should you open?",
+     "opts": [
+      "your book",
+      "the door",
+      "the window",
+      "your bag"
+     ],
+     "a": "your book",
+     "why": "قالت المعلمة: Open your book أي افتحي كتابكِ.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "___ your hand.",
+     "a": [
+      "Raise",
+      "Put up"
+     ],
+     "why": "التعليمة كانت Raise your hand أي ارفعي يدكِ.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How should you listen?",
+     "opts": [
+      "carefully",
+      "quickly",
+      "loudly",
+      "slowly"
+     ],
+     "a": "carefully",
+     "why": "قالت المعلمة: Listen carefully أي استمعي بانتباه.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put the words in order to make the last instruction.",
+     "a": [
+      "Work",
+      "in",
+      "pairs."
+     ],
+     "why": "التعليمة الأخيرة هي Work in pairs أي اعملن في أزواج.",
+     "rule": "تعليمات الفصل"
+    }
+   ]
+  },
+  {
+   "id": "LS12",
+   "lvl": 2,
+   "type": "phrases",
+   "title": "Time Phrases",
+   "titleAr": "عبارات الوقت",
+   "task": "استمعي إلى عبارات الوقت ثم أجيبي.",
+   "script": "in the morning... at night... on Friday... after school... every day.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which day did you hear?",
+     "opts": [
+      "Friday",
+      "Monday",
+      "Sunday",
+      "Thursday"
+     ],
+     "a": "Friday",
+     "why": "سمعتِ on Friday أي يوم الجمعة.",
+     "rule": "حروف الجر مع الوقت"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "after ___",
+     "a": [
+      "school"
+     ],
+     "why": "العبارة كانت after school أي بعد المدرسة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which phrase did you hear second?",
+     "opts": [
+      "at night",
+      "in the morning",
+      "every day",
+      "on Friday"
+     ],
+     "a": "at night",
+     "why": "العبارة الثانية كانت at night أي في الليل.",
+     "rule": "حروف الجر مع الوقت"
+    }
+   ]
+  },
+  {
+   "id": "LS13",
+   "lvl": 2,
+   "type": "phrases",
+   "title": "Places in Town",
+   "titleAr": "أماكن في المدينة",
+   "task": "استمعي إلى العبارات التي تصف الأماكن ثم أجيبي.",
+   "script": "at the mall... in the park... next to the mosque... near the hospital... behind the bank.",
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the third place?",
+     "opts": [
+      "🕌",
+      "🏥",
+      "🏦",
+      "🌳"
+     ],
+     "a": "🕌",
+     "why": "المكان الثالث كان next to the mosque أي بجانب المسجد.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "near the ___",
+     "a": [
+      "hospital"
+     ],
+     "why": "العبارة كانت near the hospital أي قرب المستشفى.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which word came after 'behind the'?",
+     "opts": [
+      "bank",
+      "school",
+      "mall",
+      "park"
+     ],
+     "a": "bank",
+     "why": "سمعتِ behind the bank أي خلف البنك.",
+     "rule": "حروف الجر للمكان"
+    }
+   ]
+  },
+  {
+   "id": "LS14",
+   "lvl": 2,
+   "type": "phrases",
+   "title": "Describing People",
+   "titleAr": "وصف الأشخاص",
+   "task": "استمعي إلى عبارات الوصف ثم أجيبي.",
+   "script": "a tall girl... long black hair... a kind teacher... a friendly neighbour... a happy baby.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Who is kind?",
+     "opts": [
+      "the teacher",
+      "the girl",
+      "the neighbour",
+      "the baby"
+     ],
+     "a": "the teacher",
+     "why": "سمعتِ a kind teacher أي معلمة لطيفة.",
+     "rule": "الصفة قبل الاسم"
+    },
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture matches the last phrase?",
+     "opts": [
+      "👶",
+      "👩‍🏫",
+      "👧",
+      "🏠"
+     ],
+     "a": "👶",
+     "why": "العبارة الأخيرة كانت a happy baby أي طفل سعيد.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the colour you heard.",
+     "a": "black",
+     "why": "اللون الذي سمعتِه هو black في عبارة long black hair.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS15",
+   "lvl": 2,
+   "type": "phrases",
+   "title": "More Classroom Instructions",
+   "titleAr": "تعليمات أخرى في الفصل",
+   "task": "استمعي إلى التعليمات ثم أجيبي.",
+   "script": "Look at the board. Write your name. Answer the questions. Check your answers. Please don't talk.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where should you look?",
+     "opts": [
+      "at the board",
+      "at the book",
+      "at the window",
+      "at the door"
+     ],
+     "a": "at the board",
+     "why": "قالت المعلمة: Look at the board أي انظري إلى السبورة.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "Write your ___.",
+     "a": [
+      "name"
+     ],
+     "why": "التعليمة كانت Write your name أي اكتبي اسمكِ.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What should you NOT do?",
+     "opts": [
+      "talk",
+      "write",
+      "read",
+      "listen"
+     ],
+     "a": "talk",
+     "why": "قالت المعلمة: Please don't talk أي من فضلكِ لا تتحدثي.",
+     "rule": "النهي بـ don't"
+    }
+   ]
+  },
+  {
+   "id": "LS16",
+   "lvl": 2,
+   "type": "sentences",
+   "title": "About Me",
+   "titleAr": "تعريف بنفسي",
+   "task": "استمعي إلى الطالبة وهي تعرّف بنفسها ثم أجيبي.",
+   "script": "Hello. My name is Reem. I am sixteen years old. I live in Arar. I like reading and drawing.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is her name?",
+     "opts": [
+      "Reem",
+      "Sara",
+      "Noura",
+      "Huda"
+     ],
+     "a": "Reem",
+     "why": "قالت: My name is Reem.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "I am ___ years old.",
+     "a": [
+      "sixteen",
+      "16"
+     ],
+     "why": "قالت إن عمرها sixteen أي ست عشرة سنة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where does she live?",
+     "opts": [
+      "in Arar",
+      "in Riyadh",
+      "in Jeddah",
+      "in Dammam"
+     ],
+     "a": "in Arar",
+     "why": "قالت: I live in Arar.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What does she like?",
+     "opts": [
+      "reading and drawing",
+      "cooking and sewing",
+      "swimming and running",
+      "writing and singing"
+     ],
+     "a": "reading and drawing",
+     "why": "قالت: I like reading and drawing أي القراءة والرسم.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS17",
+   "lvl": 3,
+   "type": "sentences",
+   "title": "My Daily Routine",
+   "titleAr": "روتيني اليومي",
+   "task": "استمعي إلى وصف اليوم ثم أجيبي.",
+   "script": "I get up at six o'clock. I have breakfast with my family. I go to school by bus. I come home at half past one.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What time does she get up?",
+     "opts": [
+      "at six o'clock",
+      "at seven o'clock",
+      "at half past six",
+      "at five o'clock"
+     ],
+     "a": "at six o'clock",
+     "why": "قالت: I get up at six o'clock أي الساعة السادسة.",
+     "rule": "التعبير عن الوقت"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How does she go to school?",
+     "opts": [
+      "by bus",
+      "by car",
+      "on foot",
+      "by taxi"
+     ],
+     "a": "by bus",
+     "why": "قالت: I go to school by bus أي بالحافلة.",
+     "rule": "وسائل النقل بـ by"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "I have ___ with my family.",
+     "a": [
+      "breakfast"
+     ],
+     "why": "قالت إنها تتناول breakfast أي الإفطار مع عائلتها.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put her day in order.",
+     "a": [
+      "get up",
+      "have breakfast",
+      "go to school",
+      "come home"
+     ],
+     "why": "الترتيب: تستيقظ، ثم تفطر، ثم تذهب إلى المدرسة، ثم تعود إلى البيت.",
+     "rule": "ترتيب الأحداث"
+    }
+   ]
+  },
+  {
+   "id": "LS18",
+   "lvl": 3,
+   "type": "sentences",
+   "title": "Test Instructions",
+   "titleAr": "تعليمات الاختبار",
+   "task": "استمعي إلى تعليمات الاختبار ثم أجيبي.",
+   "script": "Please sit down. Take out a pencil. Read each question carefully. You have twenty minutes. Hand in your paper when you finish.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What do you need?",
+     "opts": [
+      "a pencil",
+      "a pen",
+      "a ruler",
+      "a dictionary"
+     ],
+     "a": "a pencil",
+     "why": "قالت المعلمة: Take out a pencil أي أخرجي قلم رصاص.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "You have ___ minutes.",
+     "a": [
+      "twenty",
+      "20"
+     ],
+     "why": "مدة الاختبار twenty minutes أي عشرون دقيقة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What do you do when you finish?",
+     "opts": [
+      "hand in your paper",
+      "go home",
+      "start again",
+      "close your book"
+     ],
+     "a": "hand in your paper",
+     "why": "قالت: Hand in your paper when you finish أي سلّمي ورقتكِ عندما تنتهين.",
+     "rule": "تعليمات الفصل"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put the words in order to make the first instruction.",
+     "a": [
+      "Please",
+      "sit",
+      "down."
+     ],
+     "why": "التعليمة الأولى هي Please sit down أي اجلسي من فضلكِ.",
+     "rule": "تعليمات الفصل"
+    }
+   ]
+  },
+  {
+   "id": "LS19",
+   "lvl": 3,
+   "type": "sentences",
+   "title": "The Weather",
+   "titleAr": "الطقس",
+   "task": "استمعي إلى نشرة الطقس ثم أجيبي.",
+   "script": "Today it is hot and sunny in Riyadh. Tomorrow it will be windy. On Saturday it will rain in the north.",
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture shows today's weather?",
+     "opts": [
+      "☀️",
+      "🌧️",
+      "🌬️",
+      "❄️"
+     ],
+     "a": "☀️",
+     "why": "الطقس اليوم hot and sunny أي حار ومشمس.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What will the weather be like tomorrow?",
+     "opts": [
+      "windy",
+      "rainy",
+      "cold",
+      "snowy"
+     ],
+     "a": "windy",
+     "why": "قالت النشرة: Tomorrow it will be windy أي سيكون عاصفًا.",
+     "rule": "المستقبل بـ will"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "On Saturday it will ___ in the north.",
+     "a": [
+      "rain"
+     ],
+     "why": "يوم السبت سيهطل المطر rain في الشمال.",
+     "rule": "المستقبل بـ will"
+    }
+   ]
+  },
+  {
+   "id": "LS20",
+   "lvl": 3,
+   "type": "sentences",
+   "title": "My Favourite Things",
+   "titleAr": "أشيائي المفضلة",
+   "task": "استمعي إلى الطالبة وهي تتحدث عن أشيائها المفضلة ثم أجيبي.",
+   "script": "My favourite colour is purple. My favourite food is kabsa. My favourite subject is science. My favourite season is spring.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is her favourite colour?",
+     "opts": [
+      "purple",
+      "pink",
+      "blue",
+      "green"
+     ],
+     "a": "purple",
+     "why": "قالت: My favourite colour is purple أي البنفسجي.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is her favourite food?",
+     "opts": [
+      "kabsa",
+      "pizza",
+      "fish",
+      "salad"
+     ],
+     "a": "kabsa",
+     "why": "قالت إن طعامها المفضل هو الكبسة kabsa.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write her favourite subject.",
+     "a": "science",
+     "why": "مادتها المفضلة هي science أي العلوم، وفيها sc تُنطق سينًا.",
+     "rule": "الاستماع والكتابة"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is her favourite season?",
+     "opts": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+     ],
+     "a": "spring",
+     "why": "قالت إن فصلها المفضل spring أي الربيع.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS21",
+   "lvl": 3,
+   "type": "dialogues",
+   "title": "A New Classmate",
+   "titleAr": "زميلة جديدة",
+   "task": "استمعي إلى الحوار بين طالبتين ثم أجيبي.",
+   "script": [
+    {
+     "sp": "A",
+     "t": "Hi! Are you new here?"
+    },
+    {
+     "sp": "B",
+     "t": "Yes, I am. My name is Lama."
+    },
+    {
+     "sp": "A",
+     "t": "Nice to meet you, Lama. I'm Joud. Where are you from?"
+    },
+    {
+     "sp": "B",
+     "t": "I'm from Tabuk. We moved to Arar last month."
+    },
+    {
+     "sp": "A",
+     "t": "Welcome to our school!"
+    }
+   ],
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is the new student's name?",
+     "opts": [
+      "Lama",
+      "Joud",
+      "Lina",
+      "Jana"
+     ],
+     "a": "Lama",
+     "why": "الطالبة الجديدة قالت: My name is Lama.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where is she from?",
+     "opts": [
+      "Tabuk",
+      "Arar",
+      "Abha",
+      "Makkah"
+     ],
+     "a": "Tabuk",
+     "why": "قالت: I'm from Tabuk أي إنها من تبوك.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "We moved to Arar last ___.",
+     "a": [
+      "month"
+     ],
+     "why": "قالت إنهم انتقلوا إلى عرعر last month أي الشهر الماضي.",
+     "rule": "الماضي البسيط"
+    }
+   ]
+  },
+  {
+   "id": "LS22",
+   "lvl": 3,
+   "type": "dialogues",
+   "title": "At the Café",
+   "titleAr": "في المقهى",
+   "task": "استمعي إلى الحوار في المقهى ثم أجيبي.",
+   "script": [
+    {
+     "sp": "A",
+     "t": "Good evening. What would you like?"
+    },
+    {
+     "sp": "B",
+     "t": "A cup of tea and a cheese sandwich, please."
+    },
+    {
+     "sp": "A",
+     "t": "Small or large tea?"
+    },
+    {
+     "sp": "B",
+     "t": "Small, please. How much is that?"
+    },
+    {
+     "sp": "A",
+     "t": "Fourteen riyals, please."
+    }
+   ],
+   "qs": [
+    {
+     "type": "pic",
+     "skill": "listening",
+     "q": "Which picture shows the drink she ordered?",
+     "opts": [
+      "🍵",
+      "🧃",
+      "🥛",
+      "🥤"
+     ],
+     "a": "🍵",
+     "why": "طلبت a cup of tea أي كوب شاي.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What kind of sandwich did she order?",
+     "opts": [
+      "cheese",
+      "chicken",
+      "egg",
+      "tuna"
+     ],
+     "a": "cheese",
+     "why": "طلبت a cheese sandwich أي شطيرة جبن.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What size is her tea?",
+     "opts": [
+      "small",
+      "large",
+      "medium"
+     ],
+     "a": "small",
+     "why": "قالت: Small, please أي صغير.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "It costs ___ riyals.",
+     "a": [
+      "fourteen",
+      "14"
+     ],
+     "why": "السعر fourteen riyals أي أربعة عشر ريالًا.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS23",
+   "lvl": 4,
+   "type": "dialogues",
+   "title": "Asking for Directions",
+   "titleAr": "السؤال عن الطريق",
+   "task": "استمعي إلى الحوار ثم أجيبي.",
+   "script": [
+    {
+     "sp": "A",
+     "t": "Excuse me, where is the library?"
+    },
+    {
+     "sp": "B",
+     "t": "Go straight and turn left at the bank."
+    },
+    {
+     "sp": "A",
+     "t": "Is it far?"
+    },
+    {
+     "sp": "B",
+     "t": "No, it's about five minutes on foot. It's next to the post office."
+    },
+    {
+     "sp": "A",
+     "t": "Thank you very much!"
+    }
+   ],
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where does she want to go?",
+     "opts": [
+      "the library",
+      "the bank",
+      "the post office",
+      "the hospital"
+     ],
+     "a": "the library",
+     "why": "سألت: Where is the library? أي أين المكتبة؟",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where should she turn left?",
+     "opts": [
+      "at the bank",
+      "at the mosque",
+      "at the school",
+      "at the park"
+     ],
+     "a": "at the bank",
+     "why": "قيل لها: turn left at the bank أي انعطفي يسارًا عند البنك.",
+     "rule": "إعطاء الاتجاهات"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How far is it?",
+     "opts": [
+      "five minutes on foot",
+      "ten minutes by car",
+      "five minutes by bus",
+      "fifteen minutes on foot"
+     ],
+     "a": "five minutes on foot",
+     "why": "قيل لها: about five minutes on foot أي خمس دقائق مشيًا.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "It's next to the ___ office.",
+     "a": [
+      "post"
+     ],
+     "why": "المكتبة بجانب the post office أي مكتب البريد.",
+     "rule": "حروف الجر للمكان"
+    }
+   ]
+  },
+  {
+   "id": "LS24",
+   "lvl": 4,
+   "type": "dialogues",
+   "title": "At the Doctor's",
+   "titleAr": "عند الطبيبة",
+   "task": "استمعي إلى الحوار بين الطبيبة والمريضة ثم أجيبي.",
+   "script": [
+    {
+     "sp": "A",
+     "t": "Good morning. What's the matter?"
+    },
+    {
+     "sp": "B",
+     "t": "I have a headache and a sore throat."
+    },
+    {
+     "sp": "A",
+     "t": "How long have you been ill?"
+    },
+    {
+     "sp": "B",
+     "t": "Since yesterday."
+    },
+    {
+     "sp": "A",
+     "t": "Drink warm water, get some rest, and take this medicine twice a day."
+    }
+   ],
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is the problem?",
+     "opts": [
+      "a headache and a sore throat",
+      "a stomachache",
+      "a toothache",
+      "a broken arm"
+     ],
+     "a": "a headache and a sore throat",
+     "why": "قالت المريضة: I have a headache and a sore throat أي صداع والتهاب في الحلق.",
+     "rule": "التعبير عن المرض"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "When did she become ill?",
+     "opts": [
+      "yesterday",
+      "last week",
+      "this morning",
+      "three days ago"
+     ],
+     "a": "yesterday",
+     "why": "قالت: Since yesterday أي منذ أمس.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "Take this medicine ___ a day.",
+     "a": [
+      "twice",
+      "two times"
+     ],
+     "why": "قالت الطبيبة: twice a day أي مرتين في اليوم.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which drink does the doctor suggest?",
+     "opts": [
+      "warm water",
+      "cold juice",
+      "coffee",
+      "milk"
+     ],
+     "a": "warm water",
+     "why": "نصحت الطبيبة: Drink warm water أي اشربي ماءً دافئًا.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS25",
+   "lvl": 4,
+   "type": "dialogues",
+   "title": "A Phone Call",
+   "titleAr": "مكالمة هاتفية",
+   "task": "استمعي إلى المكالمة بين صديقتين ثم أجيبي.",
+   "script": [
+    {
+     "sp": "A",
+     "t": "Hi Sara, it's Maha. Are you free on Friday?"
+    },
+    {
+     "sp": "B",
+     "t": "Yes, I am. Why?"
+    },
+    {
+     "sp": "A",
+     "t": "We're having a family picnic in the desert. Would you like to come?"
+    },
+    {
+     "sp": "B",
+     "t": "I'd love to! What time?"
+    },
+    {
+     "sp": "A",
+     "t": "At four in the afternoon. Bring your camera!"
+    }
+   ],
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Who is calling?",
+     "opts": [
+      "Maha",
+      "Sara",
+      "Maha's mother",
+      "Sara's sister"
+     ],
+     "a": "Maha",
+     "why": "بدأت المتصلة بقولها: it's Maha أي أنا مها.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where is the picnic?",
+     "opts": [
+      "in the desert",
+      "at the beach",
+      "in the park",
+      "at the mall"
+     ],
+     "a": "in the desert",
+     "why": "قالت: a family picnic in the desert أي نزهة عائلية في البر.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "At ___ in the afternoon.",
+     "a": [
+      "four",
+      "4"
+     ],
+     "why": "موعد النزهة at four أي الساعة الرابعة عصرًا.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "What should Sara bring? Write the word.",
+     "a": "camera",
+     "why": "قالت مها: Bring your camera! أي أحضري كاميرتكِ.",
+     "rule": "الاستماع والكتابة"
+    }
+   ]
+  },
+  {
+   "id": "LS26",
+   "lvl": 4,
+   "type": "stories",
+   "title": "Noura's First Day",
+   "titleAr": "اليوم الأول لنورة",
+   "task": "استمعي إلى القصة كاملة ثم أجيبي عن الأسئلة.",
+   "script": "It was Noura's first day at her new school in Arar. She felt nervous, so she arrived early. At the gate, a girl with a big smile said, \"Hello! I'm Dana. Are you in class two?\" Noura said yes, and they walked to the classroom together. The English teacher asked the students to talk about their hobbies. Noura said she loved drawing. At break time, Dana shared her dates and juice with Noura. When Noura got home, she told her mother, \"I have a new friend!\"",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How did Noura feel in the morning?",
+     "opts": [
+      "nervous",
+      "angry",
+      "tired",
+      "bored"
+     ],
+     "a": "nervous",
+     "why": "تقول القصة: She felt nervous أي شعرت بالتوتر.",
+     "rule": "الصفات والمشاعر"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What is Noura's hobby?",
+     "opts": [
+      "drawing",
+      "reading",
+      "cooking",
+      "swimming"
+     ],
+     "a": "drawing",
+     "why": "قالت نورة إنها تحب drawing أي الرسم.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "At break time, Dana shared her ___ and juice.",
+     "a": [
+      "dates"
+     ],
+     "why": "شاركت دانة نورة التمر dates والعصير.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put the events in order.",
+     "a": [
+      "Noura arrived early.",
+      "Dana said hello.",
+      "The teacher asked about hobbies.",
+      "Noura told her mother."
+     ],
+     "why": "وصلت نورة مبكرًا، ثم حيّتها دانة، ثم سألت المعلمة عن الهوايات، وأخيرًا أخبرت نورة أمها.",
+     "rule": "ترتيب الأحداث"
+    }
+   ]
+  },
+  {
+   "id": "LS27",
+   "lvl": 4,
+   "type": "stories",
+   "title": "The Lost Cat",
+   "titleAr": "القطة الضائعة",
+   "task": "استمعي إلى القصة ثم أجيبي.",
+   "script": "Huda has a small white cat called Snow. One evening, Snow was not in the house. Huda looked under the beds and in the kitchen, but she could not find her. She was very worried. Her brother Fahad said, \"Let's ask the neighbours.\" They knocked on three doors. At the last house, an old woman smiled and said, \"Is this your cat? She was sleeping in my garden.\" Huda hugged Snow and thanked the woman. Now Huda always closes the door.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What colour is the cat?",
+     "opts": [
+      "white",
+      "black",
+      "grey",
+      "brown"
+     ],
+     "a": "white",
+     "why": "تقول القصة: a small white cat أي قطة صغيرة بيضاء.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Where was the cat?",
+     "opts": [
+      "in the neighbour's garden",
+      "under the bed",
+      "in the kitchen",
+      "at school"
+     ],
+     "a": "in the neighbour's garden",
+     "why": "قالت الجارة: She was sleeping in my garden أي كانت نائمة في حديقتي.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "write",
+     "skill": "listening",
+     "q": "Write the cat's name.",
+     "a": "Snow",
+     "why": "اسم القطة Snow أي ثلج.",
+     "rule": "الاستماع والكتابة"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "They knocked on ___ doors.",
+     "a": [
+      "three",
+      "3"
+     ],
+     "why": "طرقوا three doors أي ثلاثة أبواب.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS28",
+   "lvl": 5,
+   "type": "stories",
+   "title": "A Trip to AlUla",
+   "titleAr": "رحلة إلى العلا",
+   "task": "استمعي إلى القصة ثم أجيبي.",
+   "script": "Last winter, Sara's family went on a trip to AlUla. They drove for many hours across the desert. On the first day, they visited Hegra and saw old tombs cut into the rocks. Sara took a lot of photos. On the second day, they rode bicycles near Elephant Rock and watched the sunset. The sky turned orange and pink. In the evening, they ate grilled chicken and drank Arabic coffee. Sara said it was the best holiday of her life, and she wants to go again next year.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "When did the family go to AlUla?",
+     "opts": [
+      "last winter",
+      "last summer",
+      "last week",
+      "next year"
+     ],
+     "a": "last winter",
+     "why": "تقول القصة: Last winter أي الشتاء الماضي.",
+     "rule": "الماضي البسيط"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "How did they travel to AlUla?",
+     "opts": [
+      "by car",
+      "by plane",
+      "by train",
+      "by bus"
+     ],
+     "a": "by car",
+     "why": "تقول القصة: They drove أي قادوا السيارة عبر الصحراء.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put the events in order.",
+     "a": [
+      "They visited Hegra.",
+      "They rode bicycles.",
+      "They watched the sunset.",
+      "They ate grilled chicken."
+     ],
+     "why": "زاروا الحِجر أولًا، ثم ركبوا الدراجات، ثم شاهدوا الغروب، ثم تناولوا الدجاج المشوي.",
+     "rule": "ترتيب الأحداث"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "The sky turned orange and ___.",
+     "a": [
+      "pink"
+     ],
+     "why": "أصبحت السماء orange and pink أي برتقالية ووردية.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS29",
+   "lvl": 5,
+   "type": "stories",
+   "title": "Grandmother's Kitchen",
+   "titleAr": "مطبخ الجدة",
+   "task": "استمعي إلى القصة ثم أجيبي.",
+   "script": "Every Ramadan, Lina visits her grandmother's house before sunset. Her grandmother is a wonderful cook. This year, she taught Lina how to make samosas. First, they cut the onions and cooked the meat. Then they put the filling inside thin pastry and folded it into triangles. Lina's samosas were not perfect, but her grandmother said, \"Practice makes perfect.\" When they heard the call to prayer, the whole family broke their fast with dates and water. Everyone said Lina's samosas were delicious.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "When does Lina visit her grandmother?",
+     "opts": [
+      "before sunset in Ramadan",
+      "in the morning",
+      "on Eid only",
+      "after school"
+     ],
+     "a": "before sunset in Ramadan",
+     "why": "تقول القصة: Every Ramadan... before sunset أي قبل المغرب في رمضان.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What did they make?",
+     "opts": [
+      "samosas",
+      "kabsa",
+      "cake",
+      "soup"
+     ],
+     "a": "samosas",
+     "why": "علّمت الجدة لينا صنع samosas أي السمبوسة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "order",
+     "skill": "listening",
+     "q": "Put the cooking steps in order.",
+     "a": [
+      "They cut the onions.",
+      "They cooked the meat.",
+      "They put the filling inside the pastry.",
+      "They folded it into triangles."
+     ],
+     "why": "الخطوات: قطعتا البصل، ثم طبختا اللحم، ثم وضعتا الحشوة، ثم طوتاها على شكل مثلثات.",
+     "rule": "أدوات الترتيب first / then"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "\"Practice makes ___.\"",
+     "a": [
+      "perfect"
+     ],
+     "why": "قالت الجدة: Practice makes perfect أي الممارسة تصنع الإتقان.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  },
+  {
+   "id": "LS30",
+   "lvl": 5,
+   "type": "stories",
+   "title": "The Science Fair",
+   "titleAr": "معرض العلوم",
+   "task": "استمعي إلى القصة ثم أجيبي.",
+   "script": "Jana and her friend Ruba wanted to win the school science fair. They decided to build a small solar oven. They used a pizza box, black paper, foil, and plastic. On a sunny afternoon, they put a piece of chocolate inside the box. After thirty minutes, the chocolate melted! On the day of the fair, the judges asked many questions. Jana was shy, but Ruba helped her explain. They did not win first place, but they won second place. Their teacher was very proud of them.",
+   "qs": [
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "What did the girls build?",
+     "opts": [
+      "a solar oven",
+      "a robot",
+      "a small car",
+      "a clock"
+     ],
+     "a": "a solar oven",
+     "why": "قررت الفتاتان بناء a solar oven أي فرن شمسي.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "fill",
+     "skill": "listening",
+     "q": "After ___ minutes, the chocolate melted.",
+     "a": [
+      "thirty",
+      "30"
+     ],
+     "why": "بعد thirty minutes أي ثلاثين دقيقة ذابت الشوكولاتة.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Which place did they win?",
+     "opts": [
+      "second place",
+      "first place",
+      "third place",
+      "no place"
+     ],
+     "a": "second place",
+     "why": "تقول القصة: they won second place أي حصلتا على المركز الثاني.",
+     "rule": "فهم المسموع"
+    },
+    {
+     "type": "mc",
+     "skill": "listening",
+     "q": "Who helped Jana explain?",
+     "opts": [
+      "Ruba",
+      "the teacher",
+      "the judges",
+      "her mother"
+     ],
+     "a": "Ruba",
+     "why": "كانت جنى خجولة، فساعدتها Ruba في الشرح.",
+     "rule": "فهم المسموع"
+    }
+   ]
+  }
+ ],
+ "speaking": [
+  {
+   "id": "SP01",
+   "title": "Introducing Myself",
+   "titleAr": "التعريف بنفسي",
+   "pic": "🙋‍♀️",
+   "task": "عرّفي بنفسكِ في خمس جمل: اسمكِ، عمركِ، مدينتكِ، صفّكِ، وشيء تحبينه.",
+   "lines": [
+    {
+     "en": "Hello, my name is Sara.",
+     "ar": "مرحبًا، اسمي سارة."
+    },
+    {
+     "en": "I am sixteen years old.",
+     "ar": "عمري ست عشرة سنة."
+    },
+    {
+     "en": "I live in Arar with my family.",
+     "ar": "أعيش في عرعر مع عائلتي."
+    },
+    {
+     "en": "I am in the second year of secondary school.",
+     "ar": "أنا في الصف الثاني الثانوي."
+    },
+    {
+     "en": "I love reading stories.",
+     "ar": "أحب قراءة القصص."
+    }
+   ],
+   "frames": [
+    "My name is ___.",
+    "I am ___ years old.",
+    "I live in ___.",
+    "I love ___."
+   ]
+  },
+  {
+   "id": "SP02",
+   "title": "My Family",
+   "titleAr": "عائلتي",
+   "pic": "👨‍👩‍👧‍👦",
+   "task": "تحدثي عن أفراد عائلتكِ: عددهم، وأسماؤهم أو أعمالهم، وما تحبين فعله معهم.",
+   "lines": [
+    {
+     "en": "There are six people in my family.",
+     "ar": "يوجد ستة أشخاص في عائلتي."
+    },
+    {
+     "en": "My father is a teacher.",
+     "ar": "أبي معلم."
+    },
+    {
+     "en": "My mother is very kind.",
+     "ar": "أمي لطيفة جدًا."
+    },
+    {
+     "en": "I have two brothers and one sister.",
+     "ar": "لدي أخوان وأخت واحدة."
+    },
+    {
+     "en": "We have dinner together every evening.",
+     "ar": "نتناول العشاء معًا كل مساء."
+    }
+   ],
+   "frames": [
+    "There are ___ people in my family.",
+    "My father is ___.",
+    "I have ___ brothers and ___ sisters.",
+    "We ___ together."
+   ]
+  },
+  {
+   "id": "SP03",
+   "title": "Describing My Friend",
+   "titleAr": "وصف صديقتي",
+   "pic": "👭",
+   "task": "صفي صديقتكِ المقربة: شكلها، وشخصيتها، وما تفعلانه معًا.",
+   "lines": [
+    {
+     "en": "My best friend is Reem.",
+     "ar": "صديقتي المقربة هي ريم."
+    },
+    {
+     "en": "She is tall and has long brown hair.",
+     "ar": "هي طويلة ولها شعر بني طويل."
+    },
+    {
+     "en": "She is funny and helpful.",
+     "ar": "هي مرحة ومتعاونة."
+    },
+    {
+     "en": "We study together after school.",
+     "ar": "نذاكر معًا بعد المدرسة."
+    },
+    {
+     "en": "I am happy to have a friend like her.",
+     "ar": "أنا سعيدة بأن لدي صديقة مثلها."
+    }
+   ],
+   "frames": [
+    "My best friend is ___.",
+    "She is ___ and ___.",
+    "She has ___ hair.",
+    "We ___ together."
+   ]
+  },
+  {
+   "id": "SP04",
+   "title": "My School",
+   "titleAr": "مدرستي",
+   "pic": "🏫",
+   "task": "صفي مدرستكِ: مكانها، وفصولها، ومعلماتها، ومكانكِ المفضل فيها.",
+   "lines": [
+    {
+     "en": "My school is in Arar.",
+     "ar": "مدرستي في عرعر."
+    },
+    {
+     "en": "It is big and clean.",
+     "ar": "إنها كبيرة ونظيفة."
+    },
+    {
+     "en": "There is a library and a science lab.",
+     "ar": "يوجد مكتبة ومختبر علوم."
+    },
+    {
+     "en": "My teachers are kind and helpful.",
+     "ar": "معلماتي لطيفات ومتعاونات."
+    },
+    {
+     "en": "My favourite place is the library.",
+     "ar": "مكاني المفضل هو المكتبة."
+    }
+   ],
+   "frames": [
+    "My school is in ___.",
+    "It is ___ and ___.",
+    "There is a ___.",
+    "My favourite place is ___."
+   ]
+  },
+  {
+   "id": "SP05",
+   "title": "Describing a Picture",
+   "titleAr": "وصف صورة",
+   "pic": "🖼️",
+   "task": "انظري إلى صورة لعائلة في حديقة، وصفي ما ترينه مستخدمة There is / There are والمضارع المستمر.",
+   "lines": [
+    {
+     "en": "In this picture, I can see a family in a park.",
+     "ar": "في هذه الصورة أرى عائلة في حديقة."
+    },
+    {
+     "en": "There are two children and their parents.",
+     "ar": "يوجد طفلان ووالداهما."
+    },
+    {
+     "en": "The girl is riding a bicycle.",
+     "ar": "البنت تركب دراجة."
+    },
+    {
+     "en": "The mother is sitting under a tree.",
+     "ar": "الأم تجلس تحت شجرة."
+    },
+    {
+     "en": "The weather is sunny and everyone looks happy.",
+     "ar": "الجو مشمس والجميع يبدو سعيدًا."
+    }
+   ],
+   "frames": [
+    "In this picture, I can see ___.",
+    "There is ___.",
+    "There are ___.",
+    "The ___ is ___ing."
+   ]
+  },
+  {
+   "id": "SP06",
+   "title": "Shopping",
+   "titleAr": "التسوق",
+   "pic": "🛍️",
+   "task": "مثّلي حوارًا مع بائعة في محل ملابس: اسألي عن المقاس واللون والسعر.",
+   "lines": [
+    {
+     "en": "Excuse me, do you have this dress in blue?",
+     "ar": "عفوًا، هل لديكم هذا الفستان باللون الأزرق؟"
+    },
+    {
+     "en": "What size do you need?",
+     "ar": "ما المقاس الذي تحتاجينه؟"
+    },
+    {
+     "en": "Medium, please.",
+     "ar": "متوسط، من فضلكِ."
+    },
+    {
+     "en": "How much is it?",
+     "ar": "كم سعره؟"
+    },
+    {
+     "en": "It's one hundred and twenty riyals.",
+     "ar": "سعره مئة وعشرون ريالًا."
+    }
+   ],
+   "frames": [
+    "Do you have this ___ in ___?",
+    "How much is ___?",
+    "Can I try it ___?",
+    "I'll take ___."
+   ]
+  },
+  {
+   "id": "SP07",
+   "title": "Ordering Food at a Café",
+   "titleAr": "طلب الطعام في المقهى",
+   "pic": "☕",
+   "task": "اطلبي مشروبًا وطعامًا من المقهى بأسلوب مهذب، واسألي عن السعر.",
+   "lines": [
+    {
+     "en": "Good afternoon. Can I see the menu, please?",
+     "ar": "مساء الخير، هل يمكنني رؤية قائمة الطعام من فضلك؟"
+    },
+    {
+     "en": "I'd like a hot chocolate, please.",
+     "ar": "أريد كوب شوكولاتة ساخنة من فضلك."
+    },
+    {
+     "en": "Could I have a piece of cake too?",
+     "ar": "هل يمكنني الحصول على قطعة كعك أيضًا؟"
+    },
+    {
+     "en": "How much is that altogether?",
+     "ar": "كم المجموع؟"
+    },
+    {
+     "en": "Thank you. Have a nice day!",
+     "ar": "شكرًا، أتمنى لكِ يومًا سعيدًا!"
+    }
+   ],
+   "frames": [
+    "I'd like ___, please.",
+    "Could I have ___?",
+    "How much is ___?",
+    "Thank you, ___."
+   ]
+  },
+  {
+   "id": "SP08",
+   "title": "Asking for Directions",
+   "titleAr": "السؤال عن الطريق",
+   "pic": "🧭",
+   "task": "تخيلي أنكِ في مركز تجاري، واسألي عن مكان محل الكتب، ثم أعيدي الاتجاهات.",
+   "lines": [
+    {
+     "en": "Excuse me, where is the bookshop?",
+     "ar": "عفوًا، أين محل الكتب؟"
+    },
+    {
+     "en": "Go straight and turn right.",
+     "ar": "امشي مباشرة ثم انعطفي يمينًا."
+    },
+    {
+     "en": "It's next to the shoe shop.",
+     "ar": "إنه بجانب محل الأحذية."
+    },
+    {
+     "en": "Is it on the first floor?",
+     "ar": "هل هو في الطابق الأول؟"
+    },
+    {
+     "en": "Thank you for your help.",
+     "ar": "شكرًا على مساعدتكِ."
+    }
+   ],
+   "frames": [
+    "Excuse me, where is ___?",
+    "Go straight and turn ___.",
+    "It's next to ___.",
+    "Is it ___?"
+   ]
+  },
+  {
+   "id": "SP09",
+   "title": "My Hobbies",
+   "titleAr": "هواياتي",
+   "pic": "🎨",
+   "task": "تحدثي عن هواياتكِ: ماذا تحبين أن تفعلي في وقت فراغكِ، ومتى، ولماذا.",
+   "lines": [
+    {
+     "en": "In my free time, I like drawing.",
+     "ar": "في وقت فراغي أحب الرسم."
+    },
+    {
+     "en": "I usually draw flowers and nature.",
+     "ar": "عادة أرسم الزهور والطبيعة."
+    },
+    {
+     "en": "I also enjoy baking cakes with my sister.",
+     "ar": "أستمتع أيضًا بخَبز الكعك مع أختي."
+    },
+    {
+     "en": "I practise my hobbies at the weekend.",
+     "ar": "أمارس هواياتي في عطلة نهاية الأسبوع."
+    },
+    {
+     "en": "My hobbies help me relax.",
+     "ar": "هواياتي تساعدني على الاسترخاء."
+    }
+   ],
+   "frames": [
+    "In my free time, I like ___.",
+    "I also enjoy ___.",
+    "I usually ___ at ___.",
+    "My hobby helps me ___."
+   ]
+  },
+  {
+   "id": "SP10",
+   "title": "Future Plans",
+   "titleAr": "خططي المستقبلية",
+   "pic": "🎯",
+   "task": "تحدثي عن خططكِ بعد التخرج مستخدمة going to و want to.",
+   "lines": [
+    {
+     "en": "After secondary school, I am going to study at university.",
+     "ar": "بعد المرحلة الثانوية سأدرس في الجامعة."
+    },
+    {
+     "en": "I want to study computer science.",
+     "ar": "أريد أن أدرس علوم الحاسب."
+    },
+    {
+     "en": "I am going to work hard to get good grades.",
+     "ar": "سأجتهد لأحصل على درجات جيدة."
+    },
+    {
+     "en": "I would like to travel and learn about other cultures.",
+     "ar": "أود أن أسافر وأتعرف على ثقافات أخرى."
+    },
+    {
+     "en": "I hope to help my community in the future.",
+     "ar": "أتمنى أن أساعد مجتمعي في المستقبل."
+    }
+   ],
+   "frames": [
+    "After school, I am going to ___.",
+    "I want to study ___.",
+    "I would like to ___.",
+    "I hope to ___."
+   ]
+  },
+  {
+   "id": "SP11",
+   "title": "My Daily Routine",
+   "titleAr": "روتيني اليومي",
+   "pic": "⏰",
+   "task": "صفي يومكِ من الاستيقاظ حتى النوم مستخدمة المضارع البسيط والوقت.",
+   "lines": [
+    {
+     "en": "I wake up at half past five.",
+     "ar": "أستيقظ الساعة الخامسة والنصف."
+    },
+    {
+     "en": "I pray and have breakfast.",
+     "ar": "أصلي ثم أتناول الإفطار."
+    },
+    {
+     "en": "I go to school at seven o'clock.",
+     "ar": "أذهب إلى المدرسة الساعة السابعة."
+    },
+    {
+     "en": "In the afternoon, I do my homework.",
+     "ar": "في العصر أحل واجباتي."
+    },
+    {
+     "en": "I go to bed at ten o'clock.",
+     "ar": "أنام الساعة العاشرة."
+    }
+   ],
+   "frames": [
+    "I wake up at ___.",
+    "I go to school at ___.",
+    "In the afternoon, I ___.",
+    "I go to bed at ___."
+   ]
+  },
+  {
+   "id": "SP12",
+   "title": "At the Doctor's",
+   "titleAr": "عند الطبيبة",
+   "pic": "🩺",
+   "task": "مثّلي حوارًا مع الطبيبة: صفي ما تشعرين به، ومنذ متى، واسمعي النصيحة.",
+   "lines": [
+    {
+     "en": "Good morning, doctor.",
+     "ar": "صباح الخير يا دكتورة."
+    },
+    {
+     "en": "I have a bad cough and a fever.",
+     "ar": "عندي سعال شديد وحمّى."
+    },
+    {
+     "en": "It started two days ago.",
+     "ar": "بدأ ذلك قبل يومين."
+    },
+    {
+     "en": "You should drink a lot of water and rest.",
+     "ar": "يجب أن تشربي الكثير من الماء وترتاحي."
+    },
+    {
+     "en": "Thank you, doctor. I feel better already.",
+     "ar": "شكرًا يا دكتورة، أشعر بتحسن بالفعل."
+    }
+   ],
+   "frames": [
+    "I have a ___.",
+    "It started ___.",
+    "You should ___.",
+    "Thank you, ___."
+   ]
+  },
+  {
+   "id": "SP13",
+   "title": "A Phone Call to a Friend",
+   "titleAr": "مكالمة هاتفية مع صديقة",
+   "pic": "📱",
+   "task": "اتصلي بصديقتكِ لتسألي عن واجب الإنجليزي وتتفقا على موعد للمذاكرة.",
+   "lines": [
+    {
+     "en": "Hello, Noura? It's Asma.",
+     "ar": "ألو، نورة؟ أنا أسماء."
+    },
+    {
+     "en": "How are you today?",
+     "ar": "كيف حالكِ اليوم؟"
+    },
+    {
+     "en": "What is the English homework for tomorrow?",
+     "ar": "ما واجب الإنجليزي لغد؟"
+    },
+    {
+     "en": "Can we study together this evening?",
+     "ar": "هل يمكننا أن نذاكر معًا هذا المساء؟"
+    },
+    {
+     "en": "Great! See you at seven. Bye!",
+     "ar": "رائع! أراكِ الساعة السابعة. مع السلامة!"
+    }
+   ],
+   "frames": [
+    "Hello, ___? It's ___.",
+    "What is the ___ for tomorrow?",
+    "Can we ___ together?",
+    "See you at ___."
+   ]
+  },
+  {
+   "id": "SP14",
+   "title": "My Favourite Place in Saudi Arabia",
+   "titleAr": "مكاني المفضل في السعودية",
+   "pic": "🏜️",
+   "task": "تحدثي عن مكان تحبينه في المملكة: أين يقع، وكيف يبدو، وماذا تفعلين هناك.",
+   "lines": [
+    {
+     "en": "My favourite place in Saudi Arabia is Abha.",
+     "ar": "مكاني المفضل في السعودية هو أبها."
+    },
+    {
+     "en": "It is in the south of the Kingdom.",
+     "ar": "تقع في جنوب المملكة."
+    },
+    {
+     "en": "It has green mountains and cool weather.",
+     "ar": "فيها جبال خضراء وجو بارد لطيف."
+    },
+    {
+     "en": "We visit it every summer with my family.",
+     "ar": "نزورها كل صيف مع عائلتي."
+    },
+    {
+     "en": "I love walking in the fresh air there.",
+     "ar": "أحب المشي في الهواء النقي هناك."
+    }
+   ],
+   "frames": [
+    "My favourite place is ___.",
+    "It is in the ___ of the Kingdom.",
+    "It has ___.",
+    "I love ___ there."
+   ]
+  },
+  {
+   "id": "SP15",
+   "title": "The Weather Today",
+   "titleAr": "الطقس اليوم",
+   "pic": "🌤️",
+   "task": "صفي الطقس اليوم في مدينتكِ، وما الملابس المناسبة، وما النشاط المناسب له.",
+   "lines": [
+    {
+     "en": "Today the weather is cold and windy in Arar.",
+     "ar": "الطقس اليوم بارد وعاصف في عرعر."
+    },
+    {
+     "en": "The temperature is about eight degrees.",
+     "ar": "درجة الحرارة حوالي ثماني درجات."
+    },
+    {
+     "en": "I am wearing a warm jacket.",
+     "ar": "أرتدي سترة دافئة."
+    },
+    {
+     "en": "It is a good day to drink hot tea at home.",
+     "ar": "إنه يوم مناسب لشرب الشاي الساخن في البيت."
+    },
+    {
+     "en": "I think it will rain tomorrow.",
+     "ar": "أظن أنها ستمطر غدًا."
+    }
+   ],
+   "frames": [
+    "Today the weather is ___.",
+    "The temperature is ___.",
+    "I am wearing ___.",
+    "I think it will ___ tomorrow."
+   ]
+  },
+  {
+   "id": "SP16",
+   "title": "My Weekend",
+   "titleAr": "عطلة نهاية الأسبوع",
+   "pic": "📅",
+   "task": "تحدثي عن عطلتكِ الماضية مستخدمة الماضي البسيط.",
+   "lines": [
+    {
+     "en": "Last weekend was very nice.",
+     "ar": "كانت عطلة نهاية الأسبوع الماضية جميلة جدًا."
+    },
+    {
+     "en": "On Friday, I visited my grandparents.",
+     "ar": "يوم الجمعة زرت جدي وجدتي."
+    },
+    {
+     "en": "We had lunch together and talked a lot.",
+     "ar": "تناولنا الغداء معًا وتحدثنا كثيرًا."
+    },
+    {
+     "en": "On Saturday, I cleaned my room and read a book.",
+     "ar": "يوم السبت نظفت غرفتي وقرأت كتابًا."
+    },
+    {
+     "en": "I felt relaxed and ready for school.",
+     "ar": "شعرت بالراحة والاستعداد للمدرسة."
+    }
+   ],
+   "frames": [
+    "Last weekend, I ___.",
+    "On Friday, I ___.",
+    "On Saturday, I ___.",
+    "I felt ___."
+   ]
+  },
+  {
+   "id": "SP17",
+   "title": "Inviting a Friend",
+   "titleAr": "دعوة صديقة",
+   "pic": "💌",
+   "task": "ادعي صديقتكِ إلى مناسبة في بيتكِ وحددي اليوم والوقت، ثم ردّي على قبولها أو اعتذارها.",
+   "lines": [
+    {
+     "en": "Would you like to come to my house on Thursday?",
+     "ar": "هل تودين المجيء إلى بيتي يوم الخميس؟"
+    },
+    {
+     "en": "We are having a small party for my sister's graduation.",
+     "ar": "سنقيم حفلة صغيرة بمناسبة تخرج أختي."
+    },
+    {
+     "en": "It starts at eight in the evening.",
+     "ar": "تبدأ الساعة الثامنة مساءً."
+    },
+    {
+     "en": "Yes, I'd love to come. Thank you!",
+     "ar": "نعم، يسعدني الحضور. شكرًا لكِ!"
+    },
+    {
+     "en": "Sorry, I can't. I have an exam the next day.",
+     "ar": "آسفة، لا أستطيع. لدي اختبار في اليوم التالي."
+    }
+   ],
+   "frames": [
+    "Would you like to ___?",
+    "It starts at ___.",
+    "Yes, I'd love to ___.",
+    "Sorry, I can't. I have ___."
+   ]
+  },
+  {
+   "id": "SP18",
+   "title": "At the Library",
+   "titleAr": "في المكتبة",
+   "pic": "📚",
+   "task": "مثّلي حوارًا مع أمينة المكتبة لاستعارة كتاب ومعرفة موعد إرجاعه.",
+   "lines": [
+    {
+     "en": "Excuse me, I'm looking for a book about space.",
+     "ar": "عفوًا، أبحث عن كتاب عن الفضاء."
+    },
+    {
+     "en": "The science books are on the second shelf.",
+     "ar": "كتب العلوم على الرف الثاني."
+    },
+    {
+     "en": "Can I borrow this book, please?",
+     "ar": "هل يمكنني استعارة هذا الكتاب من فضلك؟"
+    },
+    {
+     "en": "Yes, you can keep it for two weeks.",
+     "ar": "نعم، يمكنكِ الاحتفاظ به لمدة أسبوعين."
+    },
+    {
+     "en": "Please return it on time.",
+     "ar": "من فضلكِ أعيديه في موعده."
+    }
+   ],
+   "frames": [
+    "I'm looking for a book about ___.",
+    "Can I borrow ___?",
+    "How long can I ___?",
+    "Please ___."
+   ]
+  },
+  {
+   "id": "SP19",
+   "title": "Talking about a Book or Film",
+   "titleAr": "الحديث عن كتاب أو فيلم",
+   "pic": "🎬",
+   "task": "تحدثي عن كتاب قرأتِه أو فيلم مناسب شاهدتِه: عنوانه، وقصته باختصار، ورأيكِ فيه.",
+   "lines": [
+    {
+     "en": "I recently read a book called 'The Little Prince'.",
+     "ar": "قرأت مؤخرًا كتابًا بعنوان الأمير الصغير."
+    },
+    {
+     "en": "It is about a boy who travels to different planets.",
+     "ar": "يدور حول فتى يسافر إلى كواكب مختلفة."
+    },
+    {
+     "en": "My favourite character is the fox.",
+     "ar": "شخصيتي المفضلة هي الثعلب."
+    },
+    {
+     "en": "The story teaches us about friendship.",
+     "ar": "القصة تعلمنا عن الصداقة."
+    },
+    {
+     "en": "I recommend it to all my friends.",
+     "ar": "أنصح به جميع صديقاتي."
+    }
+   ],
+   "frames": [
+    "I recently read / watched ___.",
+    "It is about ___.",
+    "My favourite character is ___.",
+    "I recommend it because ___."
+   ]
+  },
+  {
+   "id": "SP20",
+   "title": "My Dream Job",
+   "titleAr": "وظيفة أحلامي",
+   "pic": "👩‍⚕️",
+   "task": "تحدثي عن الوظيفة التي تحلمين بها، ولماذا اخترتِها، وماذا تحتاجين لتحقيقها.",
+   "lines": [
+    {
+     "en": "My dream job is to be a doctor.",
+     "ar": "وظيفة أحلامي أن أكون طبيبة."
+    },
+    {
+     "en": "I want to help sick people.",
+     "ar": "أريد أن أساعد المرضى."
+    },
+    {
+     "en": "Doctors need to be patient and careful.",
+     "ar": "تحتاج الطبيبات إلى الصبر والدقة."
+    },
+    {
+     "en": "I need to study biology and chemistry.",
+     "ar": "أحتاج إلى دراسة الأحياء والكيمياء."
+    },
+    {
+     "en": "I will work hard to make my dream come true.",
+     "ar": "سأجتهد لأحقق حلمي."
+    }
+   ],
+   "frames": [
+    "My dream job is to be a ___.",
+    "I want to ___.",
+    "I need to study ___.",
+    "I will ___."
+   ]
+  }
+ ],
+ "writing": {
+  "ladder": [
+   {
+    "pic": "📖",
+    "word": "book",
+    "phrase": "an interesting book",
+    "sentence": "I read an interesting book.",
+    "paragraph": "I read an interesting book last night. It is about a girl who travels to the moon. I want to read it again.",
+    "ar": "قرأت كتابًا ممتعًا."
+   },
+   {
+    "pic": "🌴",
+    "word": "dates",
+    "phrase": "fresh dates",
+    "sentence": "My grandmother gives us fresh dates.",
+    "paragraph": "My grandmother has a big farm. She gives us fresh dates every autumn. We eat them with Arabic coffee.",
+    "ar": "جدتي تعطينا تمرًا طازجًا."
+   },
+   {
+    "pic": "🏠",
+    "word": "house",
+    "phrase": "a beautiful house",
+    "sentence": "We live in a beautiful house.",
+    "paragraph": "We live in a beautiful house in Arar. It has a small garden with roses. I love sitting there in the evening.",
+    "ar": "نعيش في بيت جميل."
+   },
+   {
+    "pic": "🎒",
+    "word": "bag",
+    "phrase": "a heavy bag",
+    "sentence": "My school bag is very heavy.",
+    "paragraph": "My school bag is very heavy. It has six books and two notebooks inside. I carry it to school every day.",
+    "ar": "حقيبتي المدرسية ثقيلة جدًا."
+   },
+   {
+    "pic": "☕",
+    "word": "coffee",
+    "phrase": "hot Arabic coffee",
+    "sentence": "My father drinks hot Arabic coffee.",
+    "paragraph": "My father drinks hot Arabic coffee every morning. He makes it with cardamom. Guests always love his coffee.",
+    "ar": "أبي يشرب القهوة العربية الساخنة."
+   },
+   {
+    "pic": "🌧️",
+    "word": "rain",
+    "phrase": "heavy rain",
+    "sentence": "There was heavy rain yesterday.",
+    "paragraph": "There was heavy rain yesterday. The streets were wet and the air was fresh. My little brother played in the garden.",
+    "ar": "هطل مطر غزير أمس."
+   },
+   {
+    "pic": "🐪",
+    "word": "camel",
+    "phrase": "a strong camel",
+    "sentence": "A strong camel can walk in the desert.",
+    "paragraph": "A strong camel can walk in the desert for many days. It can live without water for a long time. Camels are very important in our culture.",
+    "ar": "يستطيع الجمل القوي المشي في الصحراء."
+   },
+   {
+    "pic": "🍰",
+    "word": "cake",
+    "phrase": "a chocolate cake",
+    "sentence": "My sister made a chocolate cake.",
+    "paragraph": "My sister made a chocolate cake for Eid. It was soft and sweet. Everyone in the family wanted another piece.",
+    "ar": "صنعت أختي كعكة شوكولاتة."
+   },
+   {
+    "pic": "👩‍🏫",
+    "word": "teacher",
+    "phrase": "a kind teacher",
+    "sentence": "Our English teacher is very kind.",
+    "paragraph": "Our English teacher is very kind. She explains the lessons clearly. She always encourages us to try again.",
+    "ar": "معلمة اللغة الإنجليزية لدينا لطيفة جدًا."
+   },
+   {
+    "pic": "🌙",
+    "word": "moon",
+    "phrase": "a full moon",
+    "sentence": "We saw a full moon last night.",
+    "paragraph": "We saw a full moon last night. It was big, bright and beautiful. We sat outside and talked for an hour.",
+    "ar": "رأينا بدرًا كاملًا الليلة الماضية."
+   }
+  ],
+  "templates": [
+   "My name is _____.",
+   "I am _____ years old.",
+   "I live in _____.",
+   "I like _____ because _____.",
+   "My favourite food is _____.",
+   "I have _____ brothers and _____ sisters.",
+   "Every morning, I _____.",
+   "My best friend is _____. She is _____.",
+   "At the weekend, I usually _____.",
+   "Yesterday, I _____.",
+   "In the future, I want to be _____ because _____.",
+   "I can _____, but I can't _____."
+  ],
+  "tasks": [
+   {
+    "id": "W01",
+    "stage": "letters",
+    "title": "Capital and Small Letters",
+    "titleAr": "الحروف الكبيرة والصغيرة",
+    "prompt": "اكتبي الحرف المطلوب بالشكل الصحيح.",
+    "items": [
+     {
+      "type": "write",
+      "skill": "spelling",
+      "q": "Write the small letter for: B",
+      "a": "b",
+      "why": "الحرف الصغير لـ B هو b، وبطنه إلى اليمين بعكس d.",
+      "rule": "الحروف الكبيرة والصغيرة"
+     },
+     {
+      "type": "write",
+      "skill": "spelling",
+      "q": "Write the capital letter for: g",
+      "a": "G",
+      "why": "الحرف الكبير لـ g هو G.",
+      "rule": "الحروف الكبيرة والصغيرة"
+     },
+     {
+      "type": "mc",
+      "skill": "spelling",
+      "q": "Which letter comes after M in the alphabet?",
+      "opts": [
+       "N",
+       "L",
+       "O",
+       "W"
+      ],
+      "a": "N",
+      "why": "ترتيب الحروف: L, M, N، فالحرف بعد M هو N.",
+      "rule": "ترتيب الحروف الأبجدية"
+     },
+     {
+      "type": "fill",
+      "skill": "spelling",
+      "q": "Complete the alphabet: a, b, c, ___, e",
+      "a": [
+       "d"
+      ],
+      "why": "الحرف الرابع في الأبجدية هو d.",
+      "rule": "ترتيب الحروف الأبجدية"
+     },
+     {
+      "type": "mc",
+      "skill": "spelling",
+      "q": "Which is the small letter for Q?",
+      "opts": [
+       "q",
+       "p",
+       "g",
+       "d"
+      ],
+      "a": "q",
+      "why": "الحرف الصغير لـ Q هو q، وذيله إلى اليمين بعكس p.",
+      "rule": "الحروف المتشابهة"
+     }
+    ]
+   },
+   {
+    "id": "W02",
+    "stage": "copy",
+    "title": "Copy Correctly",
+    "titleAr": "النسخ الصحيح",
+    "prompt": "انسخي الكلمة أو الجملة كما هي تمامًا مع الانتباه للحروف الكبيرة والنقطة.",
+    "items": [
+     {
+      "type": "write",
+      "skill": "spelling",
+      "q": "Copy this word: school",
+      "a": "school",
+      "why": "تُكتب school بحروف s-c-h-o-o-l.",
+      "rule": "النسخ الدقيق"
+     },
+     {
+      "type": "write",
+      "skill": "spelling",
+      "q": "Copy this word: Saturday",
+      "a": "Saturday",
+      "why": "أيام الأسبوع تبدأ دائمًا بحرف كبير: Saturday.",
+      "rule": "الحرف الكبير مع أيام الأسبوع"
+     },
+     {
+      "type": "write",
+      "skill": "sentence",
+      "q": "Copy this sentence: I like apples.",
+      "a": "I like apples.",
+      "why": "انسخي الجملة كما هي: حرف I كبير في البداية ونقطة في النهاية.",
+      "rule": "النسخ الدقيق"
+     },
+     {
+      "type": "write",
+      "skill": "sentence",
+      "q": "Copy this sentence: This is my pen.",
+      "a": "This is my pen.",
+      "why": "الجملة تبدأ بحرف كبير T وتنتهي بنقطة.",
+      "rule": "النسخ الدقيق"
+     },
+     {
+      "type": "write",
+      "skill": "sentence",
+      "q": "Copy this sentence: We live in Arar.",
+      "a": "We live in Arar.",
+      "why": "أسماء المدن مثل Arar تبدأ بحرف كبير.",
+      "rule": "الحرف الكبير مع أسماء الأماكن"
+     }
+    ]
+   },
+   {
+    "id": "W03",
+    "stage": "complete",
+    "title": "Complete the Word",
+    "titleAr": "أكملي الكلمة",
+    "prompt": "اكتبي الحرف أو الحروف الناقصة لتكملي الكلمة.",
+    "items": [
+     {
+      "type": "fill",
+      "skill": "spelling",
+      "q": "Complete the word: b__k (📖)",
+      "a": [
+       "oo"
+      ],
+      "why": "الكلمة book وفيها حرفا oo.",
+      "rule": "الحرفان oo"
+     },
+     {
+      "type": "fill",
+      "skill": "spelling",
+      "q": "Complete the word: fr__nd (👭)",
+      "a": [
+       "ie"
+      ],
+      "why": "الكلمة friend وتُكتب بـ ie رغم أنها تُنطق e.",
+      "rule": "كلمات صعبة الإملاء"
+     },
+     {
+      "type": "fill",
+      "skill": "spelling",
+      "q": "Complete the word: sch__l (🏫)",
+      "a": [
+       "oo"
+      ],
+      "why": "الكلمة school وفيها oo.",
+      "rule": "الحرفان oo"
+     },
+     {
+      "type": "fill",
+      "skill": "spelling",
+      "q": "Complete the word: wa__er (💧)",
+      "a": [
+       "t"
+      ],
+      "why": "الكلمة water وفيها حرف t.",
+      "rule": "الإملاء"
+     },
+     {
+      "type": "fill",
+      "skill": "spelling",
+      "q": "Complete the word: __air (🪑)",
+      "a": [
+       "ch"
+      ],
+      "why": "الكلمة chair وتبدأ بـ ch.",
+      "rule": "الحرفان ch"
+     }
+    ]
+   },
+   {
+    "id": "W04",
+    "stage": "unscramble",
+    "title": "Unscramble the Letters",
+    "titleAr": "رتبي الحروف",
+    "prompt": "رتبي الحروف لتكوّني كلمة صحيحة.",
+    "items": [
+     {
+      "type": "order",
+      "skill": "spelling",
+      "q": "Put the letters in order to make a fruit: 🍎",
+      "a": [
+       "a",
+       "p",
+       "p",
+       "l",
+       "e"
+      ],
+      "why": "الكلمة هي apple أي تفاحة.",
+      "rule": "ترتيب الحروف"
+     },
+     {
+      "type": "order",
+      "skill": "spelling",
+      "q": "Put the letters in order to make an animal: 🐱",
+      "a": [
+       "c",
+       "a",
+       "t"
+      ],
+      "why": "الكلمة هي cat أي قطة.",
+      "rule": "ترتيب الحروف"
+     },
+     {
+      "type": "order",
+      "skill": "spelling",
+      "q": "Put the letters in order to make a colour: 🟢",
+      "a": [
+       "g",
+       "r",
+       "e",
+       "e",
+       "n"
+      ],
+      "why": "الكلمة هي green أي أخضر.",
+      "rule": "ترتيب الحروف"
+     },
+     {
+      "type": "order",
+      "skill": "spelling",
+      "q": "Put the letters in order to make a family word: 👩",
+      "a": [
+       "m",
+       "o",
+       "t",
+       "h",
+       "e",
+       "r"
+      ],
+      "why": "الكلمة هي mother أي أم.",
+      "rule": "ترتيب الحروف"
+     },
+     {
+      "type": "order",
+      "skill": "spelling",
+      "q": "Put the letters in order to make a place: 🏠",
+      "a": [
+       "h",
+       "o",
+       "u",
+       "s",
+       "e"
+      ],
+      "why": "الكلمة هي house أي بيت.",
+      "rule": "ترتيب الحروف"
+     }
+    ]
+   },
+   {
+    "id": "W05",
+    "stage": "order",
+    "title": "Order the Words",
+    "titleAr": "رتبي الكلمات",
+    "prompt": "رتبي الكلمات لتكوّني جملة صحيحة.",
+    "items": [
+     {
+      "type": "order",
+      "skill": "sentence",
+      "q": "Make a sentence.",
+      "a": [
+       "I",
+       "am",
+       "a",
+       "student."
+      ],
+      "why": "ترتيب الجملة: الفاعل I ثم الفعل am ثم بقية الجملة.",
+      "rule": "ترتيب الجملة الإنجليزية"
+     },
+     {
+      "type": "order",
+      "skill": "sentence",
+      "q": "Make a sentence.",
+      "a": [
+       "She",
+       "likes",
+       "green",
+       "tea."
+      ],
+      "why": "الفاعل She ثم الفعل likes ثم المفعول green tea، والصفة قبل الاسم.",
+      "rule": "الصفة قبل الاسم"
+     },
+     {
+      "type": "order",
+      "skill": "sentence",
+      "q": "Make a sentence.",
+      "a": [
+       "My",
+       "sister",
+       "is",
+       "very",
+       "kind."
+      ],
+      "why": "الفاعل My sister ثم is ثم الصفة.",
+      "rule": "ترتيب الجملة الإنجليزية"
+     },
+     {
+      "type": "order",
+      "skill": "sentence",
+      "q": "Make a question.",
+      "a": [
+       "Where",
+       "do",
+       "you",
+       "live?"
+      ],
+      "why": "السؤال يبدأ بأداة الاستفهام Where ثم do ثم الفاعل ثم الفعل.",
+      "rule": "ترتيب السؤال"
+     },
+     {
+      "type": "order",
+      "skill": "sentence",
+      "q": "Make a sentence.",
+      "a": [
+       "We",
+       "go",
+       "to",
+       "school",
+       "by",
+       "bus."
+      ],
+      "why": "الفاعل We ثم الفعل go ثم المكان ثم وسيلة النقل.",
+      "rule": "ترتيب الجملة الإنجليزية"
+     }
+    ]
+   },
+   {
+    "id": "W06",
+    "stage": "sentence",
+    "title": "Write a Sentence",
+    "titleAr": "اكتبي جملة",
+    "prompt": "اكتبي جملة صحيحة حسب المطلوب.",
+    "items": [
+     {
+      "type": "fill",
+      "skill": "sentence",
+      "q": "Complete: I ___ a student.",
+      "a": [
+       "am"
+      ],
+      "why": "مع الضمير I نستخدم am.",
+      "rule": "فعل الكون am/is/are"
+     },
+     {
+      "type": "fill",
+      "skill": "sentence",
+      "q": "Complete: She ___ in Riyadh.",
+      "a": [
+       "lives"
+      ],
+      "why": "مع She في المضارع البسيط نضيف s للفعل: lives.",
+      "rule": "المضارع البسيط مع He/She/It"
+     },
+     {
+      "type": "fill",
+      "skill": "sentence",
+      "q": "Complete: They ___ my friends.",
+      "a": [
+       "are"
+      ],
+      "why": "مع They نستخدم are.",
+      "rule": "فعل الكون am/is/are"
+     },
+     {
+      "type": "write",
+      "skill": "sentence",
+      "q": "Write this sentence in English: أنا أحب القراءة.",
+      "a": [
+       "I like reading.",
+       "I love reading.",
+       "I like to read.",
+       "I love to read."
+      ],
+      "why": "أحب = like أو love، والقراءة = reading.",
+      "rule": "تكوين جملة بسيطة"
+     },
+     {
+      "type": "mc",
+      "skill": "sentence",
+      "q": "Which is a complete sentence?",
+      "opts": [
+       "My mother cooks rice.",
+       "My mother rice.",
+       "Cooks rice every day.",
+       "The big kitchen."
+      ],
+      "a": "My mother cooks rice.",
+      "why": "الجملة الكاملة تحتاج فاعلًا وفعلًا: My mother (فاعل) cooks (فعل).",
+      "rule": "مكونات الجملة"
+     }
+    ]
+   },
+   {
+    "id": "W07",
+    "stage": "capitals",
+    "title": "Capital Letters",
+    "titleAr": "الحروف الكبيرة",
+    "prompt": "أعيدي كتابة الجملة مع تصحيح الحروف الكبيرة.",
+    "items": [
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Rewrite correctly: my name is sara.",
+      "a": "My name is Sara.",
+      "why": "أول الجملة يبدأ بحرف كبير، وأسماء الأشخاص تبدأ بحرف كبير: Sara.",
+      "rule": "الحرف الكبير"
+     },
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Rewrite correctly: i live in arar.",
+      "a": "I live in Arar.",
+      "why": "الضمير I يُكتب دائمًا كبيرًا، وأسماء المدن تبدأ بحرف كبير.",
+      "rule": "الحرف الكبير"
+     },
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Rewrite correctly: we have school on sunday.",
+      "a": "We have school on Sunday.",
+      "why": "أول الجملة وأيام الأسبوع تبدأ بحرف كبير.",
+      "rule": "الحرف الكبير"
+     },
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Rewrite correctly: noura is from saudi arabia.",
+      "a": "Noura is from Saudi Arabia.",
+      "why": "أسماء الأشخاص والدول تبدأ بحرف كبير.",
+      "rule": "الحرف الكبير"
+     },
+     {
+      "type": "mc",
+      "skill": "writing",
+      "q": "Which sentence is correct?",
+      "opts": [
+       "My birthday is in March.",
+       "my birthday is in March.",
+       "My birthday is in march.",
+       "My Birthday Is In march."
+      ],
+      "a": "My birthday is in March.",
+      "why": "أسماء الشهور مثل March تبدأ بحرف كبير، وكذلك أول الجملة.",
+      "rule": "الحرف الكبير"
+     }
+    ]
+   },
+   {
+    "id": "W08",
+    "stage": "punctuation",
+    "title": "Punctuation",
+    "titleAr": "علامات الترقيم",
+    "prompt": "اختاري أو اكتبي علامة الترقيم المناسبة.",
+    "items": [
+     {
+      "type": "fill",
+      "skill": "writing",
+      "q": "Add the correct mark: Where do you live___",
+      "a": [
+       "?"
+      ],
+      "why": "الجملة سؤال يبدأ بـ Where، لذلك ننهيها بعلامة استفهام.",
+      "rule": "علامة الاستفهام"
+     },
+     {
+      "type": "fill",
+      "skill": "writing",
+      "q": "Add the correct mark: I live in Tabuk___",
+      "a": [
+       "."
+      ],
+      "why": "الجملة خبرية عادية، فننهيها بنقطة.",
+      "rule": "النقطة"
+     },
+     {
+      "type": "fill",
+      "skill": "writing",
+      "q": "Add the correct mark: What a beautiful day___",
+      "a": [
+       "!"
+      ],
+      "why": "الجملة تعبر عن التعجب، فننهيها بعلامة تعجب.",
+      "rule": "علامة التعجب"
+     },
+     {
+      "type": "mc",
+      "skill": "writing",
+      "q": "Which sentence uses commas correctly?",
+      "opts": [
+       "I like apples, bananas and grapes.",
+       "I like, apples bananas and grapes.",
+       "I like apples bananas, and, grapes.",
+       "I, like apples bananas and grapes."
+      ],
+      "a": "I like apples, bananas and grapes.",
+      "why": "نضع الفاصلة بين عناصر القائمة، وقبل and الأخيرة لا تُشترط الفاصلة.",
+      "rule": "الفاصلة في القوائم"
+     },
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Rewrite with correct punctuation: are you a student",
+      "a": "Are you a student?",
+      "why": "السؤال يبدأ بحرف كبير وينتهي بعلامة استفهام.",
+      "rule": "علامة الاستفهام"
+     }
+    ]
+   },
+   {
+    "id": "W09",
+    "stage": "linking",
+    "title": "Linking Words",
+    "titleAr": "أدوات الربط",
+    "prompt": "اربطي الجملتين باستخدام and أو but أو because.",
+    "items": [
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Join with 'and': I like tea. I like coffee.",
+      "a": [
+       "I like tea and coffee.",
+       "I like tea and I like coffee.",
+       "I like tea, and I like coffee."
+      ],
+      "why": "نستخدم and لإضافة معلومة مشابهة.",
+      "rule": "أداة الربط and"
+     },
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Join with 'but': The bag is nice. It is expensive.",
+      "a": [
+       "The bag is nice but it is expensive.",
+       "The bag is nice, but it is expensive.",
+       "The bag is nice but expensive.",
+       "The bag is nice, but expensive."
+      ],
+      "why": "نستخدم but لربط فكرتين متعاكستين.",
+      "rule": "أداة الربط but"
+     },
+     {
+      "type": "write",
+      "skill": "writing",
+      "q": "Join with 'because': I stayed at home. I was ill.",
+      "a": [
+       "I stayed at home because I was ill.",
+       "I stayed home because I was ill."
+      ],
+      "why": "نستخدم because لذكر السبب.",
+      "rule": "أداة الربط because"
+     },
+     {
+      "type": "mc",
+      "skill": "writing",
+      "q": "Choose the correct word: I study hard ___ I want to pass.",
+      "opts": [
+       "because",
+       "but",
+       "and",
+       "or"
+      ],
+      "a": "because",
+      "why": "الجملة الثانية تذكر سبب المذاكرة، لذلك نستخدم because.",
+      "rule": "أداة الربط because"
+     },
+     {
+      "type": "fill",
+      "skill": "writing",
+      "q": "Complete: She is tired, ___ she is happy.",
+      "a": [
+       "but"
+      ],
+      "why": "التعب والسعادة فكرتان متعاكستان، لذلك نستخدم but.",
+      "rule": "أداة الربط but"
+     }
+    ]
+   },
+   {
+    "id": "W10",
+    "stage": "picture",
+    "title": "Write about a Picture",
+    "titleAr": "اكتبي عن صورة",
+    "prompt": "انظري إلى الصورة واكتبي من 3 إلى 5 جمل تصف ما ترينه.",
+    "pic": "👨‍👩‍👧‍👦🌳",
+    "bank": [
+     "family",
+     "park",
+     "tree",
+     "sunny",
+     "playing",
+     "sitting",
+     "happy",
+     "picnic",
+     "There is",
+     "There are"
+    ],
+    "model": "This is a family in a park. There are four people. The weather is sunny. The children are playing near a big tree. They look very happy.",
+    "minS": 3,
+    "maxS": 5
+   },
+   {
+    "id": "W11",
+    "stage": "paragraph",
+    "title": "My Best Friend",
+    "titleAr": "صديقتي المقربة",
+    "prompt": "اكتبي فقرة من 3 إلى 5 جمل عن صديقتكِ المقربة: اسمها، شكلها، صفاتها، وما تفعلانه معًا.",
+    "bank": [
+     "My best friend is",
+     "She is",
+     "She has",
+     "kind",
+     "funny",
+     "helpful",
+     "long hair",
+     "We",
+     "together",
+     "because"
+    ],
+    "model": "My best friend is Haya. She is sixteen years old. She is kind and very funny. We study together and walk in the park at the weekend. I like her because she always helps me.",
+    "minS": 3,
+    "maxS": 5
+   },
+   {
+    "id": "W12",
+    "stage": "free",
+    "title": "My Perfect Weekend",
+    "titleAr": "عطلتي المثالية",
+    "prompt": "اكتبي بحرية من 3 إلى 5 جمل عن عطلة نهاية أسبوع مثالية بالنسبة لكِ، واستخدمي أداة ربط واحدة على الأقل.",
+    "bank": [
+     "On Friday",
+     "On Saturday",
+     "I want to",
+     "visit",
+     "family",
+     "desert",
+     "read",
+     "bake",
+     "because",
+     "and",
+     "but"
+    ],
+    "model": "My perfect weekend starts on Friday morning. I want to visit my grandparents and have lunch with them. In the afternoon, we go to the desert because the weather is nice. On Saturday, I read a good book and bake a cake. It is relaxing and fun.",
+    "minS": 3,
+    "maxS": 5
+   }
+  ]
+ },
+ "spelling": {
+  "words": [
+   {
+    "w": "cat",
+    "pic": "🐱",
+    "hint": "ثلاثة حروف: c-a-t، وحرف c يُنطق كافًا."
+   },
+   {
+    "w": "dog",
+    "pic": "🐶",
+    "hint": "ثلاثة حروف: d-o-g."
+   },
+   {
+    "w": "sun",
+    "pic": "☀️",
+    "hint": "ثلاثة حروف: s-u-n، وحرف u يُنطق قريبًا من الفتحة."
+   },
+   {
+    "w": "bed",
+    "pic": "🛏️",
+    "hint": "انتبهي: b في البداية و d في النهاية."
+   },
+   {
+    "w": "pen",
+    "pic": "🖊️",
+    "hint": "تبدأ بـ p وليس b."
+   },
+   {
+    "w": "bag",
+    "pic": "👜",
+    "hint": "تبدأ بـ b وتنتهي بـ g."
+   },
+   {
+    "w": "cup",
+    "pic": "🥤",
+    "hint": "حرف c يُنطق كافًا: c-u-p."
+   },
+   {
+    "w": "box",
+    "pic": "📦",
+    "hint": "حرف x في النهاية يُنطق كس."
+   },
+   {
+    "w": "fish",
+    "pic": "🐟",
+    "hint": "تنتهي بـ sh التي تُنطق شينًا."
+   },
+   {
+    "w": "milk",
+    "pic": "🥛",
+    "hint": "انتبهي لحرف l قبل k."
+   },
+   {
+    "w": "book",
+    "pic": "📖",
+    "hint": "فيها حرفا oo في الوسط."
+   },
+   {
+    "w": "tree",
+    "pic": "🌳",
+    "hint": "فيها حرفا ee في النهاية."
+   },
+   {
+    "w": "ball",
+    "pic": "⚽",
+    "hint": "تنتهي بحرفي ll."
+   },
+   {
+    "w": "door",
+    "pic": "🚪",
+    "hint": "فيها حرفا oo وتنتهي بـ r."
+   },
+   {
+    "w": "rain",
+    "pic": "🌧️",
+    "hint": "الصوت الطويل ay يُكتب ai."
+   },
+   {
+    "w": "star",
+    "pic": "⭐",
+    "hint": "تبدأ بـ st وتنتهي بـ ar."
+   },
+   {
+    "w": "moon",
+    "pic": "🌙",
+    "hint": "فيها حرفا oo."
+   },
+   {
+    "w": "ship",
+    "pic": "🚢",
+    "hint": "تبدأ بـ sh."
+   },
+   {
+    "w": "chair",
+    "pic": "🪑",
+    "hint": "تبدأ بـ ch، والصوت air."
+   },
+   {
+    "w": "duck",
+    "pic": "🦆",
+    "hint": "تنتهي بـ ck."
+   },
+   {
+    "w": "ring",
+    "pic": "💍",
+    "hint": "تنتهي بـ ng."
+   },
+   {
+    "w": "phone",
+    "pic": "📱",
+    "hint": "تبدأ بـ ph التي تُنطق فاءً، وفي آخرها e صامتة."
+   },
+   {
+    "w": "house",
+    "pic": "🏠",
+    "hint": "الصوت aw يُكتب ou، وفي آخرها e صامتة."
+   },
+   {
+    "w": "water",
+    "pic": "💧",
+    "hint": "حرف a يُنطق قريبًا من o، وتنتهي بـ er."
+   },
+   {
+    "w": "apple",
+    "pic": "🍎",
+    "hint": "فيها حرفا pp، وتنتهي بـ le."
+   },
+   {
+    "w": "green",
+    "pic": "🟢",
+    "hint": "فيها حرفا ee."
+   },
+   {
+    "w": "yellow",
+    "pic": "💛",
+    "hint": "فيها حرفا ll وتنتهي بـ ow."
+   },
+   {
+    "w": "orange",
+    "pic": "🍊",
+    "hint": "تنتهي بـ ge التي تُنطق جيمًا."
+   },
+   {
+    "w": "mother",
+    "pic": "👩",
+    "hint": "فيها th في الوسط و er في النهاية."
+   },
+   {
+    "w": "father",
+    "pic": "👨",
+    "hint": "فيها th في الوسط و er في النهاية."
+   },
+   {
+    "w": "sister",
+    "pic": "👧",
+    "hint": "تنتهي بـ er."
+   },
+   {
+    "w": "brother",
+    "pic": "👦",
+    "hint": "تبدأ بـ br، وفيها o تُنطق قريبًا من الفتحة."
+   },
+   {
+    "w": "school",
+    "pic": "🏫",
+    "hint": "فيها ch تُنطق كافًا، و oo في الوسط."
+   },
+   {
+    "w": "teacher",
+    "pic": "👩‍🏫",
+    "hint": "فيها ea ثم ch ثم er."
+   },
+   {
+    "w": "student",
+    "pic": "🧑‍🎓",
+    "hint": "تبدأ بـ st وتنتهي بـ ent."
+   },
+   {
+    "w": "pencil",
+    "pic": "✏️",
+    "hint": "حرف c يُنطق سينًا قبل i."
+   },
+   {
+    "w": "window",
+    "pic": "🪟",
+    "hint": "تنتهي بـ ow."
+   },
+   {
+    "w": "kitchen",
+    "pic": "🍳",
+    "hint": "فيها tch التي تُنطق تش."
+   },
+   {
+    "w": "garden",
+    "pic": "🌷",
+    "hint": "تنتهي بـ en."
+   },
+   {
+    "w": "flower",
+    "pic": "🌸",
+    "hint": "فيها ow ثم er."
+   },
+   {
+    "w": "friend",
+    "pic": "👭",
+    "hint": "انتبهي: i قبل e رغم أنها تُنطق e فقط."
+   },
+   {
+    "w": "family",
+    "pic": "👨‍👩‍👧",
+    "hint": "تنتهي بـ y التي تُنطق ي."
+   },
+   {
+    "w": "people",
+    "pic": "👥",
+    "hint": "فيها eo بشكل غير معتاد، وتنتهي بـ le."
+   },
+   {
+    "w": "because",
+    "pic": "🤔",
+    "hint": "فيها au وتنتهي بـ se."
+   },
+   {
+    "w": "beautiful",
+    "pic": "🌹",
+    "hint": "تبدأ بـ beau التي تُنطق بيو، وتنتهي بـ ful بحرف l واحد."
+   },
+   {
+    "w": "Wednesday",
+    "pic": "📅",
+    "hint": "فيها d صامتة لا تُنطق، وتبدأ بحرف كبير."
+   },
+   {
+    "w": "February",
+    "pic": "🗓️",
+    "hint": "فيها r بعد b تُكتب ولا تُنطق بوضوح، وتبدأ بحرف كبير."
+   },
+   {
+    "w": "breakfast",
+    "pic": "🍳",
+    "hint": "مكونة من break و fast."
+   },
+   {
+    "w": "sandwich",
+    "pic": "🥪",
+    "hint": "مكونة من sand و wich، وتنتهي بـ ch."
+   },
+   {
+    "w": "doctor",
+    "pic": "🩺",
+    "hint": "تنتهي بـ or وليس er."
+   },
+   {
+    "w": "hospital",
+    "pic": "🏥",
+    "hint": "تنتهي بـ al."
+   },
+   {
+    "w": "library",
+    "pic": "📚",
+    "hint": "فيها r مرتين: li-br-ar-y."
+   },
+   {
+    "w": "weather",
+    "pic": "🌤️",
+    "hint": "فيها ea ثم th ثم er."
+   },
+   {
+    "w": "umbrella",
+    "pic": "☂️",
+    "hint": "فيها حرفا ll."
+   },
+   {
+    "w": "tomorrow",
+    "pic": "📆",
+    "hint": "فيها m واحدة و rr مزدوجة."
+   },
+   {
+    "w": "answer",
+    "pic": "✍️",
+    "hint": "فيها w صامتة لا تُنطق."
+   },
+   {
+    "w": "question",
+    "pic": "❓",
+    "hint": "تبدأ بـ qu وتنتهي بـ tion التي تُنطق شن."
+   },
+   {
+    "w": "different",
+    "pic": "🔀",
+    "hint": "فيها ff مزدوجة وتنتهي بـ ent."
+   },
+   {
+    "w": "favourite",
+    "pic": "💖",
+    "hint": "تُكتب بالبريطانية favourite وبالأمريكية favorite."
+   },
+   {
+    "w": "knowledge",
+    "pic": "🧠",
+    "hint": "تبدأ بـ k صامتة، وفيها dge."
+   }
+  ],
+  "sentences": [
+   "I have a red pen.",
+   "The cat is on the bed.",
+   "My sister is ten years old.",
+   "We go to school by bus.",
+   "She likes green tea.",
+   "There is a book on the desk.",
+   "My mother cooks rice every day.",
+   "I live in a big house.",
+   "The weather is cold today.",
+   "My friend has long black hair.",
+   "We visit our grandparents on Friday.",
+   "I drink milk in the morning.",
+   "Please open the window.",
+   "The library is next to the school.",
+   "I want to be a doctor."
+  ]
+ },
+ "games": {
+  "mistakes": [
+   {
+    "wrong": "He go to school every day.",
+    "right": "He goes to school every day.",
+    "why": "مع He/She/It في المضارع البسيط نضيف s أو es للفعل.",
+    "rule": "المضارع البسيط مع He/She/It"
+   },
+   {
+    "wrong": "She are my sister.",
+    "right": "She is my sister.",
+    "why": "مع She نستخدم is وليس are.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "wrong": "I is happy today.",
+    "right": "I am happy today.",
+    "why": "مع الضمير I نستخدم am دائمًا.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "wrong": "They is in the garden.",
+    "right": "They are in the garden.",
+    "why": "مع They نستخدم are.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "wrong": "I have a apple.",
+    "right": "I have an apple.",
+    "why": "نستخدم an قبل الكلمة التي تبدأ بصوت متحرك مثل apple.",
+    "rule": "أداة التنكير a/an"
+   },
+   {
+    "wrong": "She is an teacher.",
+    "right": "She is a teacher.",
+    "why": "نستخدم a قبل الكلمة التي تبدأ بصوت ساكن مثل teacher.",
+    "rule": "أداة التنكير a/an"
+   },
+   {
+    "wrong": "I have two book.",
+    "right": "I have two books.",
+    "why": "الاسم بعد رقم أكبر من واحد يكون جمعًا بإضافة s.",
+    "rule": "جمع الأسماء"
+   },
+   {
+    "wrong": "My friend don't like coffee.",
+    "right": "My friend doesn't like coffee.",
+    "why": "مع المفرد الغائب نستخدم doesn't في النفي.",
+    "rule": "النفي في المضارع البسيط"
+   },
+   {
+    "wrong": "Does she likes tea?",
+    "right": "Does she like tea?",
+    "why": "بعد does يأتي الفعل في صورته الأصلية بدون s.",
+    "rule": "السؤال في المضارع البسيط"
+   },
+   {
+    "wrong": "I goed to the market yesterday.",
+    "right": "I went to the market yesterday.",
+    "why": "الفعل go شاذ، وماضيه went.",
+    "rule": "الماضي البسيط للأفعال الشاذة"
+   },
+   {
+    "wrong": "We watch TV last night.",
+    "right": "We watched TV last night.",
+    "why": "كلمة last night تدل على الماضي، فنضيف ed للفعل.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "wrong": "She didn't went to school.",
+    "right": "She didn't go to school.",
+    "why": "بعد didn't يأتي الفعل في صورته الأصلية.",
+    "rule": "النفي في الماضي البسيط"
+   },
+   {
+    "wrong": "I am study now.",
+    "right": "I am studying now.",
+    "why": "في المضارع المستمر نستخدم am/is/are مع الفعل + ing.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "wrong": "Look! The baby sleep.",
+    "right": "Look! The baby is sleeping.",
+    "why": "كلمة Look تدل على حدث يحدث الآن، فنستخدم المضارع المستمر.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "wrong": "My sister is more tall than me.",
+    "right": "My sister is taller than me.",
+    "why": "الصفات القصيرة نضيف لها er في المقارنة.",
+    "rule": "المقارنة بالصفات القصيرة"
+   },
+   {
+    "wrong": "This book is more better than that one.",
+    "right": "This book is better than that one.",
+    "why": "better صيغة مقارنة جاهزة لـ good، فلا نضيف more.",
+    "rule": "المقارنة الشاذة"
+   },
+   {
+    "wrong": "She is the most tall girl in the class.",
+    "right": "She is the tallest girl in the class.",
+    "why": "الصفات القصيرة نضيف لها est في التفضيل مع the.",
+    "rule": "صيغة التفضيل"
+   },
+   {
+    "wrong": "I live in a house big.",
+    "right": "I live in a big house.",
+    "why": "في الإنجليزية تأتي الصفة قبل الاسم.",
+    "rule": "الصفة قبل الاسم"
+   },
+   {
+    "wrong": "There is three apples on the table.",
+    "right": "There are three apples on the table.",
+    "why": "مع الجمع نستخدم There are.",
+    "rule": "There is / There are"
+   },
+   {
+    "wrong": "I go to school at Sunday.",
+    "right": "I go to school on Sunday.",
+    "why": "مع أيام الأسبوع نستخدم حرف الجر on.",
+    "rule": "حروف الجر مع الوقت"
+   },
+   {
+    "wrong": "The lesson starts in eight o'clock.",
+    "right": "The lesson starts at eight o'clock.",
+    "why": "مع الساعات نستخدم حرف الجر at.",
+    "rule": "حروف الجر مع الوقت"
+   },
+   {
+    "wrong": "My birthday is on May.",
+    "right": "My birthday is in May.",
+    "why": "مع الشهور نستخدم حرف الجر in.",
+    "rule": "حروف الجر مع الوقت"
+   },
+   {
+    "wrong": "She can speaks English.",
+    "right": "She can speak English.",
+    "why": "بعد can يأتي الفعل في صورته الأصلية.",
+    "rule": "الفعل المساعد can"
+   },
+   {
+    "wrong": "I will to visit my aunt.",
+    "right": "I will visit my aunt.",
+    "why": "بعد will يأتي الفعل مباشرة بدون to.",
+    "rule": "المستقبل بـ will"
+   },
+   {
+    "wrong": "Where you live?",
+    "right": "Where do you live?",
+    "why": "في السؤال بالمضارع البسيط نحتاج do بعد أداة الاستفهام.",
+    "rule": "السؤال بأدوات الاستفهام"
+   },
+   {
+    "wrong": "This is my sister book.",
+    "right": "This is my sister's book.",
+    "why": "للملكية نضيف 's بعد اسم المالك.",
+    "rule": "الملكية 's"
+   },
+   {
+    "wrong": "Me and my friend went to the park.",
+    "right": "My friend and I went to the park.",
+    "why": "في موقع الفاعل نستخدم I وليس me، ومن الأدب ذكر الآخرين أولًا.",
+    "rule": "ضمائر الفاعل"
+   },
+   {
+    "wrong": "I like very much English.",
+    "right": "I like English very much.",
+    "why": "very much تأتي في نهاية الجملة بعد المفعول به.",
+    "rule": "ترتيب الكلمات"
+   },
+   {
+    "wrong": "There are many informations in this book.",
+    "right": "There is a lot of information in this book.",
+    "why": "كلمة information غير معدودة، فلا تُجمع ولا تُستخدم معها many.",
+    "rule": "الأسماء غير المعدودة"
+   },
+   {
+    "wrong": "I am agree with you.",
+    "right": "I agree with you.",
+    "why": "agree فعل، فلا نستخدم معه am.",
+    "rule": "أفعال لا تحتاج be"
+   }
+  ],
+  "builder": [
+   "I am a student.",
+   "She lives in Arar.",
+   "My mother is very kind.",
+   "We go to school by bus.",
+   "He drinks milk every morning.",
+   "I like reading short stories.",
+   "My sister has long black hair.",
+   "There is a book on the desk.",
+   "They are playing in the garden.",
+   "I visited my grandmother yesterday.",
+   "Can you open the window, please?",
+   "Where do you live?",
+   "My favourite colour is blue.",
+   "We eat dates in Ramadan.",
+   "She is taller than her brother.",
+   "I will travel to Abha next summer.",
+   "The weather is cold today.",
+   "My father works in a hospital.",
+   "Do you like Arabic coffee?",
+   "I am going to study tonight.",
+   "The library is next to the school.",
+   "She can speak English very well.",
+   "We had lunch at a restaurant.",
+   "My friend is funny and helpful.",
+   "I get up at six o'clock.",
+   "It is raining outside now.",
+   "Our teacher gave us homework.",
+   "I don't like cold weather.",
+   "What time does the class start?",
+   "My brother is good at football."
+  ],
+  "stories": [
+   {
+    "title": "A Morning at School",
+    "titleAr": "صباح في المدرسة",
+    "events": [
+     "Huda woke up early.",
+     "She put on her uniform.",
+     "She ate breakfast with her family.",
+     "Her father drove her to school.",
+     "She arrived before the first lesson."
+    ]
+   },
+   {
+    "title": "Making Arabic Coffee",
+    "titleAr": "تحضير القهوة العربية",
+    "events": [
+     "Grandmother boiled the water.",
+     "She added the roasted coffee.",
+     "She waited for ten minutes.",
+     "Then she added cardamom.",
+     "Finally, she served the coffee with dates."
+    ]
+   },
+   {
+    "title": "The Rainy Day",
+    "titleAr": "اليوم الممطر",
+    "events": [
+     "The sky became dark.",
+     "Heavy rain started to fall.",
+     "Sara closed the windows.",
+     "The rain stopped after an hour.",
+     "The family went outside to smell the fresh air."
+    ]
+   },
+   {
+    "title": "Getting Ready for Eid",
+    "titleAr": "الاستعداد للعيد",
+    "events": [
+     "Lama's family cleaned the house.",
+     "They bought new clothes.",
+     "They prepared sweets the night before.",
+     "In the morning, they went to the Eid prayer.",
+     "Then they visited their relatives."
+    ]
+   },
+   {
+    "title": "The Library Book",
+    "titleAr": "كتاب المكتبة",
+    "events": [
+     "Noura went to the school library.",
+     "She chose a book about space.",
+     "She borrowed it for one week.",
+     "She read it every evening.",
+     "She returned it on time."
+    ]
+   },
+   {
+    "title": "A Desert Picnic",
+    "titleAr": "نزهة في البر",
+    "events": [
+     "The family packed food and blankets.",
+     "They drove to the desert.",
+     "They put up a small tent.",
+     "They made a fire and cooked dinner.",
+     "They watched the stars before going home."
+    ]
+   }
+  ],
+  "escape": [
+   {
+    "name": "The Library",
+    "nameAr": "المكتبة",
+    "story": "أنتِ في مكتبة قديمة، والباب مغلق بقفل يحتاج إلى الكلمة الصحيحة.",
+    "q": {
+     "type": "mc",
+     "skill": "grammar",
+     "q": "She ___ a book every week.",
+     "opts": [
+      "reads",
+      "read",
+      "reading",
+      "are read"
+     ],
+     "a": "reads",
+     "why": "مع She في المضارع البسيط نضيف s للفعل: reads.",
+     "rule": "المضارع البسيط مع He/She/It"
+    }
+   },
+   {
+    "name": "The Kitchen",
+    "nameAr": "المطبخ",
+    "story": "وصلتِ إلى المطبخ، وعلى الباب ورقة فيها جملة ناقصة.",
+    "q": {
+     "type": "fill",
+     "skill": "grammar",
+     "q": "There ___ three cups on the table.",
+     "a": [
+      "are"
+     ],
+     "why": "cups جمع، لذلك نستخدم There are.",
+     "rule": "There is / There are"
+    }
+   },
+   {
+    "name": "The Garden",
+    "nameAr": "الحديقة",
+    "story": "في الحديقة بوابة لا تُفتح إلا إذا كتبتِ ماضي الفعل الصحيح.",
+    "q": {
+     "type": "write",
+     "skill": "grammar",
+     "q": "Write the past form of 'go'.",
+     "a": [
+      "went"
+     ],
+     "why": "الفعل go شاذ، وماضيه went.",
+     "rule": "الماضي البسيط للأفعال الشاذة"
+    }
+   },
+   {
+    "name": "The Classroom",
+    "nameAr": "الفصل",
+    "story": "دخلتِ فصلًا فارغًا، وعلى السبورة سؤال عن حروف الجر.",
+    "q": {
+     "type": "mc",
+     "skill": "grammar",
+     "q": "The exam is ___ Monday.",
+     "opts": [
+      "on",
+      "in",
+      "at",
+      "to"
+     ],
+     "a": "on",
+     "why": "مع أيام الأسبوع نستخدم on.",
+     "rule": "حروف الجر مع الوقت"
+    }
+   },
+   {
+    "name": "The Tower",
+    "nameAr": "البرج",
+    "story": "هذه الغرفة الأخيرة في أعلى البرج، وأجيبي لتخرجي منتصرة.",
+    "q": {
+     "type": "mc",
+     "skill": "grammar",
+     "q": "Riyadh is ___ than Arar.",
+     "opts": [
+      "bigger",
+      "more big",
+      "biggest",
+      "big"
+     ],
+     "a": "bigger",
+     "why": "الصفة big قصيرة، فنضاعف g ونضيف er في المقارنة: bigger.",
+     "rule": "المقارنة بالصفات القصيرة"
+    }
+   }
+  ],
+  "mystery": [
+   {
+    "w": "umbrella",
+    "clue": "You open it when it rains.",
+    "clueAr": "تفتحينها عندما تمطر."
+   },
+   {
+    "w": "camel",
+    "clue": "A big desert animal with a hump.",
+    "clueAr": "حيوان صحراوي كبير له سنام."
+   },
+   {
+    "w": "library",
+    "clue": "A place full of books that you can borrow.",
+    "clueAr": "مكان مليء بالكتب يمكنكِ استعارتها."
+   },
+   {
+    "w": "teacher",
+    "clue": "She explains the lessons in class.",
+    "clueAr": "هي من تشرح الدروس في الفصل."
+   },
+   {
+    "w": "dates",
+    "clue": "Sweet brown fruit from palm trees.",
+    "clueAr": "فاكهة بنية حلوة من النخيل."
+   },
+   {
+    "w": "hospital",
+    "clue": "Doctors and nurses work here.",
+    "clueAr": "يعمل فيه الأطباء والممرضات."
+   },
+   {
+    "w": "kitchen",
+    "clue": "The room where we cook food.",
+    "clueAr": "الغرفة التي نطبخ فيها الطعام."
+   },
+   {
+    "w": "moon",
+    "clue": "You can see it in the sky at night.",
+    "clueAr": "ترينه في السماء ليلًا."
+   },
+   {
+    "w": "pencil",
+    "clue": "You write with it and you can erase it.",
+    "clueAr": "تكتبين به ويمكنكِ مسح ما تكتبينه."
+   },
+   {
+    "w": "mirror",
+    "clue": "You look at yourself in it.",
+    "clueAr": "تنظرين فيها إلى نفسكِ."
+   },
+   {
+    "w": "winter",
+    "clue": "The coldest season of the year.",
+    "clueAr": "أبرد فصول السنة."
+   },
+   {
+    "w": "breakfast",
+    "clue": "The first meal of the day.",
+    "clueAr": "أول وجبة في اليوم."
+   },
+   {
+    "w": "clock",
+    "clue": "It tells you the time.",
+    "clueAr": "تخبركِ بالوقت."
+   },
+   {
+    "w": "desert",
+    "clue": "A large dry area with a lot of sand.",
+    "clueAr": "منطقة واسعة جافة فيها رمال كثيرة."
+   },
+   {
+    "w": "doctor",
+    "clue": "A person who helps sick people.",
+    "clueAr": "شخص يساعد المرضى."
+   },
+   {
+    "w": "bicycle",
+    "clue": "It has two wheels and you ride it.",
+    "clueAr": "لها عجلتان وتركبينها."
+   },
+   {
+    "w": "bread",
+    "clue": "We make sandwiches with it.",
+    "clueAr": "نصنع منه الشطائر."
+   },
+   {
+    "w": "key",
+    "clue": "You use it to open a door.",
+    "clueAr": "تستخدمينه لفتح الباب."
+   },
+   {
+    "w": "rainbow",
+    "clue": "Colours in the sky after rain.",
+    "clueAr": "ألوان في السماء بعد المطر."
+   },
+   {
+    "w": "airport",
+    "clue": "A place where planes take off and land.",
+    "clueAr": "مكان تقلع منه الطائرات وتهبط."
+   },
+   {
+    "w": "grandmother",
+    "clue": "Your mother's or father's mother.",
+    "clueAr": "أم أمكِ أو أم أبيكِ."
+   },
+   {
+    "w": "calendar",
+    "clue": "It shows the days and months of the year.",
+    "clueAr": "يعرض أيام السنة وشهورها."
+   },
+   {
+    "w": "pillow",
+    "clue": "You put your head on it when you sleep.",
+    "clueAr": "تضعين رأسكِ عليها عندما تنامين."
+   },
+   {
+    "w": "mosque",
+    "clue": "Muslims pray here.",
+    "clueAr": "يصلي فيه المسلمون."
+   },
+   {
+    "w": "tooth",
+    "clue": "You have many of these in your mouth.",
+    "clueAr": "لديكِ الكثير منها في فمكِ."
+   },
+   {
+    "w": "passport",
+    "clue": "You need it to travel to another country.",
+    "clueAr": "تحتاجينه للسفر إلى بلد آخر."
+   },
+   {
+    "w": "thirsty",
+    "clue": "How you feel when you need water.",
+    "clueAr": "ما تشعرين به عندما تحتاجين إلى الماء."
+   },
+   {
+    "w": "notebook",
+    "clue": "You write your lessons in it.",
+    "clueAr": "تكتبين فيه دروسكِ."
+   },
+   {
+    "w": "sunglasses",
+    "clue": "You wear them to protect your eyes from the sun.",
+    "clueAr": "ترتدينها لحماية عينيكِ من الشمس."
+   },
+   {
+    "w": "Ramadan",
+    "clue": "The month when Muslims fast.",
+    "clueAr": "الشهر الذي يصوم فيه المسلمون."
+   }
+  ]
+ }
+}

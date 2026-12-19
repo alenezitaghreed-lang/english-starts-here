@@ -1,0 +1,2130 @@
+[
+ {
+  "id": "family",
+  "ar": "الأسرة",
+  "en": "Family",
+  "pic": "👨‍👩‍👧",
+  "words": [
+   {
+    "w": "mother",
+    "ar": "أم",
+    "pos": "noun",
+    "pic": "👩",
+    "ex": "My mother is very kind.",
+    "exAr": "أمي لطيفة جدًا."
+   },
+   {
+    "w": "father",
+    "ar": "أب",
+    "pos": "noun",
+    "pic": "👨",
+    "ex": "My father works in Arar.",
+    "exAr": "أبي يعمل في عرعر."
+   },
+   {
+    "w": "sister",
+    "ar": "أخت",
+    "pos": "noun",
+    "pic": "👧",
+    "ex": "My sister is in grade ten.",
+    "exAr": "أختي في الصف العاشر."
+   },
+   {
+    "w": "brother",
+    "ar": "أخ",
+    "pos": "noun",
+    "pic": "👦",
+    "ex": "My brother plays football.",
+    "exAr": "أخي يلعب كرة القدم."
+   },
+   {
+    "w": "family",
+    "ar": "أسرة / عائلة",
+    "pos": "noun",
+    "pic": "👨‍👩‍👧‍👦",
+    "ex": "I love my big family.",
+    "exAr": "أحب عائلتي الكبيرة."
+   },
+   {
+    "w": "parents",
+    "ar": "الوالدان",
+    "pos": "noun",
+    "pic": "👫",
+    "ex": "My parents are at home.",
+    "exAr": "والداي في المنزل.",
+    "tip": "كلمة parents تعني الأب والأم معًا."
+   },
+   {
+    "w": "grandmother",
+    "ar": "جدة",
+    "pos": "noun",
+    "pic": "👵",
+    "ex": "My grandmother makes Arabic coffee.",
+    "exAr": "جدتي تُعِدّ القهوة العربية.",
+    "tip": "grand + mother = الجدة."
+   },
+   {
+    "w": "grandfather",
+    "ar": "جد",
+    "pos": "noun",
+    "pic": "👴",
+    "ex": "My grandfather reads the Quran.",
+    "exAr": "جدي يقرأ القرآن."
+   },
+   {
+    "w": "aunt",
+    "ar": "عمة / خالة",
+    "pos": "noun",
+    "pic": "👩‍🦱",
+    "ex": "My aunt lives in Riyadh.",
+    "exAr": "عمتي تعيش في الرياض.",
+    "tip": "aunt تُستخدم للعمة والخالة معًا."
+   },
+   {
+    "w": "uncle",
+    "ar": "عم / خال",
+    "pos": "noun",
+    "pic": "👨‍🦱",
+    "ex": "My uncle has a new car.",
+    "exAr": "عمي لديه سيارة جديدة."
+   },
+   {
+    "w": "cousin",
+    "ar": "ابن/ابنة العم أو الخال",
+    "pos": "noun",
+    "pic": "🧒",
+    "ex": "My cousin is my best friend.",
+    "exAr": "ابنة عمي أعز صديقاتي."
+   },
+   {
+    "w": "son",
+    "ar": "ابن",
+    "pos": "noun",
+    "pic": "👦",
+    "ex": "Their son is five years old.",
+    "exAr": "ابنهم عمره خمس سنوات.",
+    "tip": "son تُنطق مثل sun (الشمس)."
+   },
+   {
+    "w": "daughter",
+    "ar": "ابنة",
+    "pos": "noun",
+    "pic": "👧",
+    "ex": "She is their only daughter.",
+    "exAr": "هي ابنتهم الوحيدة."
+   },
+   {
+    "w": "baby",
+    "ar": "طفل رضيع",
+    "pos": "noun",
+    "pic": "👶",
+    "ex": "The baby is sleeping now.",
+    "exAr": "الطفل الرضيع نائم الآن."
+   },
+   {
+    "w": "husband",
+    "ar": "زوج",
+    "pos": "noun",
+    "pic": "🤵",
+    "ex": "Her husband is a doctor.",
+    "exAr": "زوجها طبيب."
+   },
+   {
+    "w": "wife",
+    "ar": "زوجة",
+    "pos": "noun",
+    "pic": "👰",
+    "ex": "His wife is a teacher.",
+    "exAr": "زوجته معلمة."
+   },
+   {
+    "w": "child",
+    "ar": "طفل",
+    "pos": "noun",
+    "pic": "🧒",
+    "ex": "The child is happy today.",
+    "exAr": "الطفل سعيد اليوم."
+   },
+   {
+    "w": "children",
+    "ar": "أطفال",
+    "pos": "noun",
+    "pic": "👧👦",
+    "ex": "The children are in the garden.",
+    "exAr": "الأطفال في الحديقة.",
+    "tip": "children هي جمع child وليست childs."
+   },
+   {
+    "w": "love",
+    "ar": "يحب",
+    "pos": "verb",
+    "pic": "❤️",
+    "ex": "I love my grandmother.",
+    "exAr": "أحب جدتي."
+   },
+   {
+    "w": "live",
+    "ar": "يعيش / يسكن",
+    "pos": "verb",
+    "pic": "🏠",
+    "ex": "We live in a big house.",
+    "exAr": "نحن نعيش في منزل كبير."
+   },
+   {
+    "w": "kind",
+    "ar": "لطيف",
+    "pos": "adjective",
+    "pic": "😊",
+    "ex": "My aunt is very kind.",
+    "exAr": "خالتي لطيفة جدًا."
+   },
+   {
+    "w": "young",
+    "ar": "صغير السن",
+    "pos": "adjective",
+    "pic": "🧒",
+    "ex": "My brother is young.",
+    "exAr": "أخي صغير السن."
+   },
+   {
+    "w": "old",
+    "ar": "كبير السن / قديم",
+    "pos": "adjective",
+    "pic": "👴",
+    "ex": "My grandfather is old.",
+    "exAr": "جدي كبير في السن.",
+    "tip": "old عكس young للأشخاص، وعكس new للأشياء."
+   },
+   {
+    "w": "together",
+    "ar": "معًا",
+    "pos": "adverb",
+    "pic": "🤝",
+    "ex": "We eat dinner together.",
+    "exAr": "نتناول العشاء معًا."
+   },
+   {
+    "w": "visit",
+    "ar": "يزور",
+    "pos": "verb",
+    "pic": "🚪",
+    "ex": "We visit my grandmother on Friday.",
+    "exAr": "نزور جدتي يوم الجمعة."
+   }
+  ]
+ },
+ {
+  "id": "school",
+  "ar": "المدرسة",
+  "en": "School",
+  "pic": "🏫",
+  "words": [
+   {
+    "w": "school",
+    "ar": "مدرسة",
+    "pos": "noun",
+    "pic": "🏫",
+    "ex": "My school is near my house.",
+    "exAr": "مدرستي قريبة من بيتي."
+   },
+   {
+    "w": "teacher",
+    "ar": "معلمة / معلم",
+    "pos": "noun",
+    "pic": "👩‍🏫",
+    "ex": "Our teacher is very helpful.",
+    "exAr": "معلمتنا متعاونة جدًا."
+   },
+   {
+    "w": "student",
+    "ar": "طالبة / طالب",
+    "pos": "noun",
+    "pic": "🧑‍🎓",
+    "ex": "I am a student in grade eleven.",
+    "exAr": "أنا طالبة في الصف الحادي عشر."
+   },
+   {
+    "w": "class",
+    "ar": "فصل / حصة",
+    "pos": "noun",
+    "pic": "🏫",
+    "ex": "Our English class starts at eight.",
+    "exAr": "تبدأ حصة الإنجليزي الساعة الثامنة."
+   },
+   {
+    "w": "book",
+    "ar": "كتاب",
+    "pos": "noun",
+    "pic": "📖",
+    "ex": "Open your book, please.",
+    "exAr": "افتحي كتابكِ من فضلكِ."
+   },
+   {
+    "w": "pen",
+    "ar": "قلم حبر",
+    "pos": "noun",
+    "pic": "🖊️",
+    "ex": "I write with a blue pen.",
+    "exAr": "أكتب بقلم أزرق."
+   },
+   {
+    "w": "pencil",
+    "ar": "قلم رصاص",
+    "pos": "noun",
+    "pic": "✏️",
+    "ex": "Can I borrow your pencil?",
+    "exAr": "هل يمكنني استعارة قلمكِ الرصاص؟",
+    "tip": "pencil أطول من pen، كما أن قلم الرصاص يُبرى ويقصر."
+   },
+   {
+    "w": "notebook",
+    "ar": "دفتر",
+    "pos": "noun",
+    "pic": "📓",
+    "ex": "Write the words in your notebook.",
+    "exAr": "اكتبي الكلمات في دفتركِ.",
+    "tip": "note (ملاحظة) + book (كتاب) = دفتر."
+   },
+   {
+    "w": "bag",
+    "ar": "حقيبة",
+    "pos": "noun",
+    "pic": "🎒",
+    "ex": "My bag is very heavy.",
+    "exAr": "حقيبتي ثقيلة جدًا."
+   },
+   {
+    "w": "desk",
+    "ar": "مكتب / طاولة دراسة",
+    "pos": "noun",
+    "pic": "🪑",
+    "ex": "My book is on the desk.",
+    "exAr": "كتابي على الطاولة."
+   },
+   {
+    "w": "board",
+    "ar": "سبورة",
+    "pos": "noun",
+    "pic": "🧑‍🏫",
+    "ex": "The teacher writes on the board.",
+    "exAr": "تكتب المعلمة على السبورة."
+   },
+   {
+    "w": "eraser",
+    "ar": "ممحاة",
+    "pos": "noun",
+    "pic": "🧽",
+    "ex": "I need an eraser, please.",
+    "exAr": "أحتاج ممحاة من فضلكِ.",
+    "tip": "erase تعني يمسح، و eraser الأداة التي تمسح."
+   },
+   {
+    "w": "ruler",
+    "ar": "مسطرة",
+    "pos": "noun",
+    "pic": "📏",
+    "ex": "Draw a line with your ruler.",
+    "exAr": "ارسمي خطًا بالمسطرة."
+   },
+   {
+    "w": "lesson",
+    "ar": "درس",
+    "pos": "noun",
+    "pic": "📚",
+    "ex": "Today's lesson is easy.",
+    "exAr": "درس اليوم سهل."
+   },
+   {
+    "w": "homework",
+    "ar": "واجب منزلي",
+    "pos": "noun",
+    "pic": "📝",
+    "ex": "I do my homework every day.",
+    "exAr": "أحل واجبي كل يوم.",
+    "tip": "home (منزل) + work (عمل) = عمل في المنزل."
+   },
+   {
+    "w": "test",
+    "ar": "اختبار",
+    "pos": "noun",
+    "pic": "📋",
+    "ex": "We have a test on Monday.",
+    "exAr": "لدينا اختبار يوم الاثنين."
+   },
+   {
+    "w": "read",
+    "ar": "يقرأ",
+    "pos": "verb",
+    "pic": "📖",
+    "ex": "I read a short story.",
+    "exAr": "أقرأ قصة قصيرة."
+   },
+   {
+    "w": "write",
+    "ar": "يكتب",
+    "pos": "verb",
+    "pic": "✍️",
+    "ex": "Please write your name here.",
+    "exAr": "من فضلكِ اكتبي اسمكِ هنا.",
+    "tip": "حرف w في write لا يُنطق."
+   },
+   {
+    "w": "learn",
+    "ar": "يتعلم",
+    "pos": "verb",
+    "pic": "🧠",
+    "ex": "I learn new words every day.",
+    "exAr": "أتعلم كلمات جديدة كل يوم."
+   },
+   {
+    "w": "study",
+    "ar": "يذاكر / يدرس",
+    "pos": "verb",
+    "pic": "📚",
+    "ex": "I study English at home.",
+    "exAr": "أذاكر الإنجليزية في المنزل."
+   },
+   {
+    "w": "question",
+    "ar": "سؤال",
+    "pos": "noun",
+    "pic": "❓",
+    "ex": "Can I ask a question?",
+    "exAr": "هل يمكنني طرح سؤال؟"
+   },
+   {
+    "w": "answer",
+    "ar": "إجابة / يجيب",
+    "pos": "noun",
+    "pic": "✅",
+    "ex": "Your answer is correct.",
+    "exAr": "إجابتكِ صحيحة.",
+    "tip": "حرف w في answer لا يُنطق."
+   },
+   {
+    "w": "library",
+    "ar": "مكتبة",
+    "pos": "noun",
+    "pic": "🏛️",
+    "ex": "The library is very quiet.",
+    "exAr": "المكتبة هادئة جدًا."
+   },
+   {
+    "w": "friend",
+    "ar": "صديقة / صديق",
+    "pos": "noun",
+    "pic": "👭",
+    "ex": "Sara is my best friend.",
+    "exAr": "سارة أعز صديقاتي."
+   },
+   {
+    "w": "principal",
+    "ar": "مديرة / مدير المدرسة",
+    "pos": "noun",
+    "pic": "👩‍💼",
+    "ex": "The principal visits our class.",
+    "exAr": "تزور المديرة فصلنا."
+   }
+  ]
+ },
+ {
+  "id": "home",
+  "ar": "المنزل",
+  "en": "Home",
+  "pic": "🏠",
+  "words": [
+   {
+    "w": "house",
+    "ar": "منزل / بيت",
+    "pos": "noun",
+    "pic": "🏠",
+    "ex": "Our house has a big garden.",
+    "exAr": "منزلنا فيه حديقة كبيرة."
+   },
+   {
+    "w": "room",
+    "ar": "غرفة",
+    "pos": "noun",
+    "pic": "🚪",
+    "ex": "My room is clean and tidy.",
+    "exAr": "غرفتي نظيفة ومرتبة."
+   },
+   {
+    "w": "kitchen",
+    "ar": "مطبخ",
+    "pos": "noun",
+    "pic": "🍳",
+    "ex": "My mother is in the kitchen.",
+    "exAr": "أمي في المطبخ."
+   },
+   {
+    "w": "bedroom",
+    "ar": "غرفة نوم",
+    "pos": "noun",
+    "pic": "🛏️",
+    "ex": "I share my bedroom with my sister.",
+    "exAr": "أتشارك غرفة نومي مع أختي.",
+    "tip": "bed (سرير) + room (غرفة) = غرفة النوم."
+   },
+   {
+    "w": "bathroom",
+    "ar": "دورة مياه",
+    "pos": "noun",
+    "pic": "🛁",
+    "ex": "The bathroom is next to my room.",
+    "exAr": "دورة المياه بجانب غرفتي."
+   },
+   {
+    "w": "door",
+    "ar": "باب",
+    "pos": "noun",
+    "pic": "🚪",
+    "ex": "Please close the door.",
+    "exAr": "من فضلكِ أغلقي الباب."
+   },
+   {
+    "w": "window",
+    "ar": "نافذة",
+    "pos": "noun",
+    "pic": "🪟",
+    "ex": "Open the window, please.",
+    "exAr": "افتحي النافذة من فضلكِ."
+   },
+   {
+    "w": "bed",
+    "ar": "سرير",
+    "pos": "noun",
+    "pic": "🛏️",
+    "ex": "My bed is very comfortable.",
+    "exAr": "سريري مريح جدًا."
+   },
+   {
+    "w": "chair",
+    "ar": "كرسي",
+    "pos": "noun",
+    "pic": "🪑",
+    "ex": "Sit on the chair, please.",
+    "exAr": "اجلسي على الكرسي من فضلكِ."
+   },
+   {
+    "w": "table",
+    "ar": "طاولة",
+    "pos": "noun",
+    "pic": "🍽️",
+    "ex": "The food is on the table.",
+    "exAr": "الطعام على الطاولة."
+   },
+   {
+    "w": "sofa",
+    "ar": "أريكة / كنبة",
+    "pos": "noun",
+    "pic": "🛋️",
+    "ex": "My father sits on the sofa.",
+    "exAr": "يجلس أبي على الأريكة."
+   },
+   {
+    "w": "lamp",
+    "ar": "مصباح",
+    "pos": "noun",
+    "pic": "💡",
+    "ex": "Turn on the lamp, please.",
+    "exAr": "شغّلي المصباح من فضلكِ."
+   },
+   {
+    "w": "garden",
+    "ar": "حديقة",
+    "pos": "noun",
+    "pic": "🌳",
+    "ex": "We drink tea in the garden.",
+    "exAr": "نشرب الشاي في الحديقة."
+   },
+   {
+    "w": "roof",
+    "ar": "سطح",
+    "pos": "noun",
+    "pic": "🏠",
+    "ex": "The cat is on the roof.",
+    "exAr": "القطة على السطح."
+   },
+   {
+    "w": "wall",
+    "ar": "جدار",
+    "pos": "noun",
+    "pic": "🧱",
+    "ex": "There is a clock on the wall.",
+    "exAr": "توجد ساعة على الجدار."
+   },
+   {
+    "w": "floor",
+    "ar": "أرضية",
+    "pos": "noun",
+    "pic": "⬛",
+    "ex": "The carpet is on the floor.",
+    "exAr": "السجادة على الأرضية."
+   },
+   {
+    "w": "key",
+    "ar": "مفتاح",
+    "pos": "noun",
+    "pic": "🔑",
+    "ex": "I can't find my key.",
+    "exAr": "لا أستطيع إيجاد مفتاحي.",
+    "tip": "حرف e و y في key يُنطقان معًا كـ (ي) طويلة."
+   },
+   {
+    "w": "carpet",
+    "ar": "سجادة",
+    "pos": "noun",
+    "pic": "🧶",
+    "ex": "We have a red carpet.",
+    "exAr": "لدينا سجادة حمراء."
+   },
+   {
+    "w": "mirror",
+    "ar": "مرآة",
+    "pos": "noun",
+    "pic": "🪞",
+    "ex": "Look in the mirror.",
+    "exAr": "انظري في المرآة."
+   },
+   {
+    "w": "fridge",
+    "ar": "ثلاجة",
+    "pos": "noun",
+    "pic": "🧊",
+    "ex": "The milk is in the fridge.",
+    "exAr": "الحليب في الثلاجة."
+   },
+   {
+    "w": "stairs",
+    "ar": "درج",
+    "pos": "noun",
+    "pic": "🪜",
+    "ex": "My room is up the stairs.",
+    "exAr": "غرفتي في أعلى الدرج."
+   },
+   {
+    "w": "clean",
+    "ar": "ينظف / نظيف",
+    "pos": "verb",
+    "pic": "🧹",
+    "ex": "I clean my room on Saturday.",
+    "exAr": "أنظف غرفتي يوم السبت."
+   },
+   {
+    "w": "cook",
+    "ar": "يطبخ",
+    "pos": "verb",
+    "pic": "👩‍🍳",
+    "ex": "My mother cooks rice every day.",
+    "exAr": "تطبخ أمي الأرز كل يوم."
+   },
+   {
+    "w": "sleep",
+    "ar": "ينام",
+    "pos": "verb",
+    "pic": "😴",
+    "ex": "I sleep at ten o'clock.",
+    "exAr": "أنام الساعة العاشرة."
+   },
+   {
+    "w": "open",
+    "ar": "يفتح / مفتوح",
+    "pos": "verb",
+    "pic": "🔓",
+    "ex": "Please open the door.",
+    "exAr": "من فضلكِ افتحي الباب."
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "ar": "الطعام والشراب",
+  "en": "Food & Drinks",
+  "pic": "🍽️",
+  "words": [
+   {
+    "w": "water",
+    "ar": "ماء",
+    "pos": "noun",
+    "pic": "💧",
+    "ex": "I drink water every day.",
+    "exAr": "أشرب الماء كل يوم."
+   },
+   {
+    "w": "bread",
+    "ar": "خبز",
+    "pos": "noun",
+    "pic": "🍞",
+    "ex": "I eat bread with cheese.",
+    "exAr": "آكل الخبز مع الجبن."
+   },
+   {
+    "w": "rice",
+    "ar": "أرز",
+    "pos": "noun",
+    "pic": "🍚",
+    "ex": "We eat rice and chicken.",
+    "exAr": "نأكل الأرز والدجاج."
+   },
+   {
+    "w": "milk",
+    "ar": "حليب",
+    "pos": "noun",
+    "pic": "🥛",
+    "ex": "I drink milk in the morning.",
+    "exAr": "أشرب الحليب في الصباح."
+   },
+   {
+    "w": "tea",
+    "ar": "شاي",
+    "pos": "noun",
+    "pic": "🍵",
+    "ex": "My father likes hot tea.",
+    "exAr": "يحب أبي الشاي الساخن."
+   },
+   {
+    "w": "coffee",
+    "ar": "قهوة",
+    "pos": "noun",
+    "pic": "☕",
+    "ex": "We drink Arabic coffee with dates.",
+    "exAr": "نشرب القهوة العربية مع التمر."
+   },
+   {
+    "w": "juice",
+    "ar": "عصير",
+    "pos": "noun",
+    "pic": "🧃",
+    "ex": "I like orange juice.",
+    "exAr": "أحب عصير البرتقال."
+   },
+   {
+    "w": "dates",
+    "ar": "تمر",
+    "pos": "noun",
+    "pic": "🌴",
+    "ex": "We eat dates in Ramadan.",
+    "exAr": "نأكل التمر في رمضان."
+   },
+   {
+    "w": "chicken",
+    "ar": "دجاج",
+    "pos": "noun",
+    "pic": "🍗",
+    "ex": "The chicken is delicious.",
+    "exAr": "الدجاج لذيذ."
+   },
+   {
+    "w": "fish",
+    "ar": "سمك",
+    "pos": "noun",
+    "pic": "🐟",
+    "ex": "We eat fish on Friday.",
+    "exAr": "نأكل السمك يوم الجمعة."
+   },
+   {
+    "w": "meat",
+    "ar": "لحم",
+    "pos": "noun",
+    "pic": "🥩",
+    "ex": "Kabsa has rice and meat.",
+    "exAr": "الكبسة فيها أرز ولحم."
+   },
+   {
+    "w": "egg",
+    "ar": "بيضة",
+    "pos": "noun",
+    "pic": "🥚",
+    "ex": "I eat an egg for breakfast.",
+    "exAr": "آكل بيضة في الفطور."
+   },
+   {
+    "w": "cheese",
+    "ar": "جبن",
+    "pos": "noun",
+    "pic": "🧀",
+    "ex": "I like white cheese.",
+    "exAr": "أحب الجبن الأبيض."
+   },
+   {
+    "w": "apple",
+    "ar": "تفاحة",
+    "pos": "noun",
+    "pic": "🍎",
+    "ex": "An apple a day is healthy.",
+    "exAr": "تفاحة كل يوم مفيدة للصحة."
+   },
+   {
+    "w": "banana",
+    "ar": "موزة",
+    "pos": "noun",
+    "pic": "🍌",
+    "ex": "The banana is yellow.",
+    "exAr": "الموزة صفراء."
+   },
+   {
+    "w": "salad",
+    "ar": "سلطة",
+    "pos": "noun",
+    "pic": "🥗",
+    "ex": "I make a green salad.",
+    "exAr": "أُعِدّ سلطة خضراء."
+   },
+   {
+    "w": "soup",
+    "ar": "شوربة",
+    "pos": "noun",
+    "pic": "🍲",
+    "ex": "We drink soup in Ramadan.",
+    "exAr": "نشرب الشوربة في رمضان."
+   },
+   {
+    "w": "sugar",
+    "ar": "سكر",
+    "pos": "noun",
+    "pic": "🍬",
+    "ex": "No sugar in my tea, please.",
+    "exAr": "بدون سكر في شايي من فضلكِ.",
+    "tip": "sugar تُنطق (شُوجَر) وكأن s تُنطق ش."
+   },
+   {
+    "w": "breakfast",
+    "ar": "فطور",
+    "pos": "noun",
+    "pic": "🍳",
+    "ex": "I eat breakfast at six.",
+    "exAr": "أتناول الفطور الساعة السادسة."
+   },
+   {
+    "w": "lunch",
+    "ar": "غداء",
+    "pos": "noun",
+    "pic": "🍛",
+    "ex": "We have lunch at two.",
+    "exAr": "نتناول الغداء الساعة الثانية."
+   },
+   {
+    "w": "dinner",
+    "ar": "عشاء",
+    "pos": "noun",
+    "pic": "🍽️",
+    "ex": "Dinner is ready now.",
+    "exAr": "العشاء جاهز الآن."
+   },
+   {
+    "w": "eat",
+    "ar": "يأكل",
+    "pos": "verb",
+    "pic": "🍴",
+    "ex": "We eat together at home.",
+    "exAr": "نأكل معًا في المنزل."
+   },
+   {
+    "w": "drink",
+    "ar": "يشرب",
+    "pos": "verb",
+    "pic": "🥤",
+    "ex": "Drink some water, please.",
+    "exAr": "اشربي بعض الماء من فضلكِ."
+   },
+   {
+    "w": "hungry",
+    "ar": "جائع",
+    "pos": "adjective",
+    "pic": "😋",
+    "ex": "I am hungry after school.",
+    "exAr": "أكون جائعة بعد المدرسة."
+   },
+   {
+    "w": "delicious",
+    "ar": "لذيذ",
+    "pos": "adjective",
+    "pic": "🤤",
+    "ex": "This kabsa is delicious!",
+    "exAr": "هذه الكبسة لذيذة!"
+   }
+  ]
+ },
+ {
+  "id": "clothes",
+  "ar": "الملابس",
+  "en": "Clothes",
+  "pic": "👗",
+  "words": [
+   {
+    "w": "clothes",
+    "ar": "ملابس",
+    "pos": "noun",
+    "pic": "👚",
+    "ex": "My clothes are in the closet.",
+    "exAr": "ملابسي في الخزانة.",
+    "tip": "clothes كلمة جمع دائمًا."
+   },
+   {
+    "w": "dress",
+    "ar": "فستان",
+    "pos": "noun",
+    "pic": "👗",
+    "ex": "She wears a long dress.",
+    "exAr": "ترتدي فستانًا طويلًا."
+   },
+   {
+    "w": "shirt",
+    "ar": "قميص",
+    "pos": "noun",
+    "pic": "👕",
+    "ex": "My brother has a white shirt.",
+    "exAr": "لدى أخي قميص أبيض."
+   },
+   {
+    "w": "skirt",
+    "ar": "تنورة",
+    "pos": "noun",
+    "pic": "👗",
+    "ex": "My school skirt is gray.",
+    "exAr": "تنورة مدرستي رمادية."
+   },
+   {
+    "w": "abaya",
+    "ar": "عباءة",
+    "pos": "noun",
+    "pic": "🧕",
+    "ex": "My abaya is black.",
+    "exAr": "عباءتي سوداء.",
+    "tip": "كلمة abaya مأخوذة من العربية مباشرة."
+   },
+   {
+    "w": "scarf",
+    "ar": "وشاح / طرحة",
+    "pos": "noun",
+    "pic": "🧣",
+    "ex": "I wear a scarf in winter.",
+    "exAr": "أرتدي وشاحًا في الشتاء."
+   },
+   {
+    "w": "shoes",
+    "ar": "حذاء",
+    "pos": "noun",
+    "pic": "👟",
+    "ex": "My new shoes are comfortable.",
+    "exAr": "حذائي الجديد مريح."
+   },
+   {
+    "w": "socks",
+    "ar": "جوارب",
+    "pos": "noun",
+    "pic": "🧦",
+    "ex": "I wear white socks.",
+    "exAr": "أرتدي جوارب بيضاء."
+   },
+   {
+    "w": "jacket",
+    "ar": "سترة / جاكيت",
+    "pos": "noun",
+    "pic": "🧥",
+    "ex": "Take your jacket, it's cold.",
+    "exAr": "خذي سترتكِ، الجو بارد."
+   },
+   {
+    "w": "coat",
+    "ar": "معطف",
+    "pos": "noun",
+    "pic": "🧥",
+    "ex": "My father wears a warm coat.",
+    "exAr": "يرتدي أبي معطفًا دافئًا."
+   },
+   {
+    "w": "trousers",
+    "ar": "بنطال",
+    "pos": "noun",
+    "pic": "👖",
+    "ex": "My brother wears black trousers.",
+    "exAr": "يرتدي أخي بنطالًا أسود."
+   },
+   {
+    "w": "sweater",
+    "ar": "كنزة صوف",
+    "pos": "noun",
+    "pic": "🧶",
+    "ex": "This sweater is very warm.",
+    "exAr": "هذه الكنزة دافئة جدًا."
+   },
+   {
+    "w": "uniform",
+    "ar": "زي موحد",
+    "pos": "noun",
+    "pic": "🎽",
+    "ex": "I wear my school uniform.",
+    "exAr": "أرتدي زيّ المدرسة الموحد.",
+    "tip": "uni تعني واحد، و form تعني شكل: شكل واحد للجميع."
+   },
+   {
+    "w": "pajamas",
+    "ar": "ملابس النوم",
+    "pos": "noun",
+    "pic": "🛌",
+    "ex": "I wear pajamas at night.",
+    "exAr": "أرتدي ملابس النوم في الليل."
+   },
+   {
+    "w": "gloves",
+    "ar": "قفازات",
+    "pos": "noun",
+    "pic": "🧤",
+    "ex": "Wear your gloves, it's cold.",
+    "exAr": "ارتدي قفازيكِ، الجو بارد."
+   },
+   {
+    "w": "hat",
+    "ar": "قبعة",
+    "pos": "noun",
+    "pic": "👒",
+    "ex": "The girl has a pink hat.",
+    "exAr": "لدى الفتاة قبعة وردية."
+   },
+   {
+    "w": "belt",
+    "ar": "حزام",
+    "pos": "noun",
+    "pic": "👔",
+    "ex": "My father has a brown belt.",
+    "exAr": "لدى أبي حزام بني."
+   },
+   {
+    "w": "ring",
+    "ar": "خاتم",
+    "pos": "noun",
+    "pic": "💍",
+    "ex": "My mother has a gold ring.",
+    "exAr": "لدى أمي خاتم ذهبي."
+   },
+   {
+    "w": "sandals",
+    "ar": "صندل",
+    "pos": "noun",
+    "pic": "🩴",
+    "ex": "I wear sandals in summer.",
+    "exAr": "أرتدي الصندل في الصيف."
+   },
+   {
+    "w": "wear",
+    "ar": "يرتدي / يلبس",
+    "pos": "verb",
+    "pic": "👚",
+    "ex": "I wear my abaya to school.",
+    "exAr": "أرتدي عباءتي إلى المدرسة."
+   },
+   {
+    "w": "put on",
+    "ar": "يلبس (يضع على جسمه)",
+    "pos": "phrase",
+    "pic": "🧥",
+    "ex": "Put on your jacket, please.",
+    "exAr": "البسي سترتكِ من فضلكِ."
+   },
+   {
+    "w": "take off",
+    "ar": "يخلع",
+    "pos": "phrase",
+    "pic": "👟",
+    "ex": "Take off your shoes, please.",
+    "exAr": "اخلعي حذاءكِ من فضلكِ.",
+    "tip": "put on للبس، و take off للخلع."
+   },
+   {
+    "w": "new",
+    "ar": "جديد",
+    "pos": "adjective",
+    "pic": "✨",
+    "ex": "I have a new dress for Eid.",
+    "exAr": "لدي فستان جديد للعيد."
+   },
+   {
+    "w": "size",
+    "ar": "مقاس",
+    "pos": "noun",
+    "pic": "📐",
+    "ex": "What size are these shoes?",
+    "exAr": "ما مقاس هذا الحذاء؟"
+   },
+   {
+    "w": "beautiful",
+    "ar": "جميل",
+    "pos": "adjective",
+    "pic": "🌸",
+    "ex": "Your dress is beautiful.",
+    "exAr": "فستانكِ جميل."
+   }
+  ]
+ },
+ {
+  "id": "colors",
+  "ar": "الألوان",
+  "en": "Colors",
+  "pic": "🎨",
+  "words": [
+   {
+    "w": "color",
+    "ar": "لون",
+    "pos": "noun",
+    "pic": "🎨",
+    "ex": "What color is your bag?",
+    "exAr": "ما لون حقيبتكِ؟"
+   },
+   {
+    "w": "red",
+    "ar": "أحمر",
+    "pos": "adjective",
+    "pic": "🔴",
+    "ex": "The apple is red.",
+    "exAr": "التفاحة حمراء."
+   },
+   {
+    "w": "blue",
+    "ar": "أزرق",
+    "pos": "adjective",
+    "pic": "🔵",
+    "ex": "The sky is blue today.",
+    "exAr": "السماء زرقاء اليوم."
+   },
+   {
+    "w": "green",
+    "ar": "أخضر",
+    "pos": "adjective",
+    "pic": "🟢",
+    "ex": "The Saudi flag is green.",
+    "exAr": "العلم السعودي أخضر."
+   },
+   {
+    "w": "yellow",
+    "ar": "أصفر",
+    "pos": "adjective",
+    "pic": "🟡",
+    "ex": "The sun is yellow.",
+    "exAr": "الشمس صفراء."
+   },
+   {
+    "w": "orange",
+    "ar": "برتقالي / برتقالة",
+    "pos": "adjective",
+    "pic": "🟠",
+    "ex": "I have an orange notebook.",
+    "exAr": "لدي دفتر برتقالي.",
+    "tip": "orange تعني اللون البرتقالي وفاكهة البرتقال."
+   },
+   {
+    "w": "black",
+    "ar": "أسود",
+    "pos": "adjective",
+    "pic": "⚫",
+    "ex": "My abaya is black.",
+    "exAr": "عباءتي سوداء."
+   },
+   {
+    "w": "white",
+    "ar": "أبيض",
+    "pos": "adjective",
+    "pic": "⚪",
+    "ex": "Milk is white.",
+    "exAr": "الحليب أبيض.",
+    "tip": "حرف h في white لا يُنطق تقريبًا."
+   },
+   {
+    "w": "brown",
+    "ar": "بني",
+    "pos": "adjective",
+    "pic": "🟤",
+    "ex": "Dates are brown.",
+    "exAr": "التمر بني اللون."
+   },
+   {
+    "w": "pink",
+    "ar": "وردي",
+    "pos": "adjective",
+    "pic": "🩷",
+    "ex": "My sister likes pink.",
+    "exAr": "أختي تحب اللون الوردي."
+   },
+   {
+    "w": "purple",
+    "ar": "بنفسجي",
+    "pos": "adjective",
+    "pic": "🟣",
+    "ex": "I have a purple pen.",
+    "exAr": "لدي قلم بنفسجي."
+   },
+   {
+    "w": "gray",
+    "ar": "رمادي",
+    "pos": "adjective",
+    "pic": "🩶",
+    "ex": "The clouds are gray.",
+    "exAr": "الغيوم رمادية."
+   },
+   {
+    "w": "gold",
+    "ar": "ذهبي",
+    "pos": "adjective",
+    "pic": "🥇",
+    "ex": "My mother has a gold ring.",
+    "exAr": "لدى أمي خاتم ذهبي اللون."
+   },
+   {
+    "w": "silver",
+    "ar": "فضي",
+    "pos": "adjective",
+    "pic": "🥈",
+    "ex": "My watch is silver.",
+    "exAr": "ساعتي فضية."
+   },
+   {
+    "w": "beige",
+    "ar": "بيج",
+    "pos": "adjective",
+    "pic": "🟫",
+    "ex": "Our sofa is beige.",
+    "exAr": "أريكتنا لونها بيج."
+   },
+   {
+    "w": "navy",
+    "ar": "كحلي",
+    "pos": "adjective",
+    "pic": "🌌",
+    "ex": "My school bag is navy.",
+    "exAr": "حقيبتي المدرسية كحلية.",
+    "tip": "navy من البحرية، ولون زيّ البحرية كحلي."
+   },
+   {
+    "w": "dark",
+    "ar": "غامق / مظلم",
+    "pos": "adjective",
+    "pic": "🌑",
+    "ex": "I like dark blue.",
+    "exAr": "أحب الأزرق الغامق."
+   },
+   {
+    "w": "light",
+    "ar": "فاتح",
+    "pos": "adjective",
+    "pic": "🌤️",
+    "ex": "Her dress is light pink.",
+    "exAr": "فستانها وردي فاتح.",
+    "tip": "light عكس dark."
+   },
+   {
+    "w": "bright",
+    "ar": "زاهٍ / ساطع",
+    "pos": "adjective",
+    "pic": "🌈",
+    "ex": "I like bright colors.",
+    "exAr": "أحب الألوان الزاهية."
+   },
+   {
+    "w": "rainbow",
+    "ar": "قوس قزح",
+    "pos": "noun",
+    "pic": "🌈",
+    "ex": "The rainbow has seven colors.",
+    "exAr": "لقوس قزح سبعة ألوان.",
+    "tip": "rain (مطر) + bow (قوس) = قوس المطر."
+   },
+   {
+    "w": "favorite",
+    "ar": "مفضل",
+    "pos": "adjective",
+    "pic": "⭐",
+    "ex": "My favorite color is purple.",
+    "exAr": "لوني المفضل البنفسجي."
+   },
+   {
+    "w": "paint",
+    "ar": "يلوّن / يطلي",
+    "pos": "verb",
+    "pic": "🖌️",
+    "ex": "I paint my room white.",
+    "exAr": "أطلي غرفتي باللون الأبيض."
+   },
+   {
+    "w": "draw",
+    "ar": "يرسم",
+    "pos": "verb",
+    "pic": "✏️",
+    "ex": "I draw a red flower.",
+    "exAr": "أرسم وردة حمراء."
+   },
+   {
+    "w": "colorful",
+    "ar": "ملوّن",
+    "pos": "adjective",
+    "pic": "🎨",
+    "ex": "The garden is very colorful.",
+    "exAr": "الحديقة ملونة جدًا.",
+    "tip": "color + ful = مليء بالألوان."
+   },
+   {
+    "w": "sky",
+    "ar": "سماء",
+    "pos": "noun",
+    "pic": "🌌",
+    "ex": "The sky is clear tonight.",
+    "exAr": "السماء صافية الليلة."
+   }
+  ]
+ },
+ {
+  "id": "numbers",
+  "ar": "الأرقام",
+  "en": "Numbers",
+  "pic": "🔢",
+  "words": [
+   {
+    "w": "one",
+    "ar": "واحد",
+    "pos": "number",
+    "pic": "1️⃣",
+    "ex": "I have one brother.",
+    "exAr": "لدي أخ واحد."
+   },
+   {
+    "w": "two",
+    "ar": "اثنان",
+    "pos": "number",
+    "pic": "2️⃣",
+    "ex": "I have two sisters.",
+    "exAr": "لدي أختان."
+   },
+   {
+    "w": "three",
+    "ar": "ثلاثة",
+    "pos": "number",
+    "pic": "3️⃣",
+    "ex": "We have three English classes.",
+    "exAr": "لدينا ثلاث حصص إنجليزي."
+   },
+   {
+    "w": "four",
+    "ar": "أربعة",
+    "pos": "number",
+    "pic": "4️⃣",
+    "ex": "My house has four rooms.",
+    "exAr": "منزلي فيه أربع غرف."
+   },
+   {
+    "w": "five",
+    "ar": "خمسة",
+    "pos": "number",
+    "pic": "5️⃣",
+    "ex": "I pray five times a day.",
+    "exAr": "أصلي خمس مرات في اليوم."
+   },
+   {
+    "w": "six",
+    "ar": "ستة",
+    "pos": "number",
+    "pic": "6️⃣",
+    "ex": "I wake up at six.",
+    "exAr": "أستيقظ الساعة السادسة."
+   },
+   {
+    "w": "seven",
+    "ar": "سبعة",
+    "pos": "number",
+    "pic": "7️⃣",
+    "ex": "A week has seven days.",
+    "exAr": "في الأسبوع سبعة أيام."
+   },
+   {
+    "w": "eight",
+    "ar": "ثمانية",
+    "pos": "number",
+    "pic": "8️⃣",
+    "ex": "School starts at eight.",
+    "exAr": "تبدأ المدرسة الساعة الثامنة.",
+    "tip": "eight تُنطق (إيت) والحروف gh لا تُنطق."
+   },
+   {
+    "w": "nine",
+    "ar": "تسعة",
+    "pos": "number",
+    "pic": "9️⃣",
+    "ex": "My cousin is nine years old.",
+    "exAr": "ابنة عمي عمرها تسع سنوات."
+   },
+   {
+    "w": "ten",
+    "ar": "عشرة",
+    "pos": "number",
+    "pic": "🔟",
+    "ex": "I have ten pencils.",
+    "exAr": "لدي عشرة أقلام رصاص."
+   },
+   {
+    "w": "eleven",
+    "ar": "أحد عشر",
+    "pos": "number",
+    "pic": "🕚",
+    "ex": "I am in grade eleven.",
+    "exAr": "أنا في الصف الحادي عشر."
+   },
+   {
+    "w": "twelve",
+    "ar": "اثنا عشر",
+    "pos": "number",
+    "pic": "🕛",
+    "ex": "A year has twelve months.",
+    "exAr": "في السنة اثنا عشر شهرًا."
+   },
+   {
+    "w": "thirteen",
+    "ar": "ثلاثة عشر",
+    "pos": "number",
+    "pic": "1️⃣3️⃣",
+    "ex": "My brother is thirteen.",
+    "exAr": "أخي عمره ثلاثة عشر عامًا.",
+    "tip": "الأرقام من 13 إلى 19 تنتهي بـ teen."
+   },
+   {
+    "w": "fourteen",
+    "ar": "أربعة عشر",
+    "pos": "number",
+    "pic": "1️⃣4️⃣",
+    "ex": "There are fourteen girls here.",
+    "exAr": "توجد هنا أربع عشرة فتاة."
+   },
+   {
+    "w": "fifteen",
+    "ar": "خمسة عشر",
+    "pos": "number",
+    "pic": "1️⃣5️⃣",
+    "ex": "The break is fifteen minutes.",
+    "exAr": "الفسحة خمس عشرة دقيقة.",
+    "tip": "انتبهي: fifteen وليس fiveteen."
+   },
+   {
+    "w": "sixteen",
+    "ar": "ستة عشر",
+    "pos": "number",
+    "pic": "1️⃣6️⃣",
+    "ex": "My sister is sixteen.",
+    "exAr": "أختي عمرها ستة عشر عامًا."
+   },
+   {
+    "w": "seventeen",
+    "ar": "سبعة عشر",
+    "pos": "number",
+    "pic": "1️⃣7️⃣",
+    "ex": "I am seventeen years old.",
+    "exAr": "عمري سبعة عشر عامًا."
+   },
+   {
+    "w": "eighteen",
+    "ar": "ثمانية عشر",
+    "pos": "number",
+    "pic": "1️⃣8️⃣",
+    "ex": "Our class has eighteen students.",
+    "exAr": "فصلنا فيه ثماني عشرة طالبة."
+   },
+   {
+    "w": "nineteen",
+    "ar": "تسعة عشر",
+    "pos": "number",
+    "pic": "1️⃣9️⃣",
+    "ex": "The test has nineteen questions.",
+    "exAr": "الاختبار فيه تسعة عشر سؤالًا."
+   },
+   {
+    "w": "twenty",
+    "ar": "عشرون",
+    "pos": "number",
+    "pic": "2️⃣0️⃣",
+    "ex": "I read twenty pages today.",
+    "exAr": "قرأت عشرين صفحة اليوم.",
+    "tip": "عشرات الأرقام تنتهي بـ ty مثل twenty و thirty."
+   },
+   {
+    "w": "thirty",
+    "ar": "ثلاثون",
+    "pos": "number",
+    "pic": "3️⃣0️⃣",
+    "ex": "Some months have thirty days.",
+    "exAr": "بعض الشهور فيها ثلاثون يومًا.",
+    "tip": "انتبهي: thirteen (13) و thirty (30)."
+   },
+   {
+    "w": "forty",
+    "ar": "أربعون",
+    "pos": "number",
+    "pic": "4️⃣0️⃣",
+    "ex": "The book costs forty riyals.",
+    "exAr": "سعر الكتاب أربعون ريالًا.",
+    "tip": "انتبهي: forty بدون u رغم أن four فيها u."
+   },
+   {
+    "w": "fifty",
+    "ar": "خمسون",
+    "pos": "number",
+    "pic": "5️⃣0️⃣",
+    "ex": "My father is fifty years old.",
+    "exAr": "أبي عمره خمسون عامًا."
+   },
+   {
+    "w": "hundred",
+    "ar": "مئة",
+    "pos": "number",
+    "pic": "💯",
+    "ex": "I got one hundred in the test.",
+    "exAr": "حصلت على مئة في الاختبار."
+   },
+   {
+    "w": "thousand",
+    "ar": "ألف",
+    "pos": "number",
+    "pic": "🔢",
+    "ex": "Our school has one thousand books.",
+    "exAr": "في مدرستنا ألف كتاب."
+   }
+  ]
+ },
+ {
+  "id": "time",
+  "ar": "الوقت",
+  "en": "Time",
+  "pic": "⏰",
+  "words": [
+   {
+    "w": "time",
+    "ar": "وقت",
+    "pos": "noun",
+    "pic": "⏳",
+    "ex": "What time is it?",
+    "exAr": "كم الساعة؟"
+   },
+   {
+    "w": "clock",
+    "ar": "ساعة حائط",
+    "pos": "noun",
+    "pic": "🕰️",
+    "ex": "The clock is on the wall.",
+    "exAr": "الساعة معلقة على الجدار."
+   },
+   {
+    "w": "watch",
+    "ar": "ساعة يد",
+    "pos": "noun",
+    "pic": "⌚",
+    "ex": "My watch is new.",
+    "exAr": "ساعة يدي جديدة.",
+    "tip": "clock للحائط، و watch لليد."
+   },
+   {
+    "w": "hour",
+    "ar": "ساعة (60 دقيقة)",
+    "pos": "noun",
+    "pic": "🕐",
+    "ex": "The lesson is one hour.",
+    "exAr": "الدرس مدته ساعة واحدة.",
+    "tip": "حرف h في hour لا يُنطق."
+   },
+   {
+    "w": "minute",
+    "ar": "دقيقة",
+    "pos": "noun",
+    "pic": "⏱️",
+    "ex": "Wait a minute, please.",
+    "exAr": "انتظري دقيقة من فضلكِ."
+   },
+   {
+    "w": "second",
+    "ar": "ثانية",
+    "pos": "noun",
+    "pic": "⏲️",
+    "ex": "One minute has sixty seconds.",
+    "exAr": "الدقيقة فيها ستون ثانية."
+   },
+   {
+    "w": "o'clock",
+    "ar": "تمامًا (للساعة)",
+    "pos": "phrase",
+    "pic": "🕗",
+    "ex": "It's eight o'clock.",
+    "exAr": "الساعة الثامنة تمامًا.",
+    "tip": "نستخدم o'clock مع الساعات الكاملة فقط."
+   },
+   {
+    "w": "half",
+    "ar": "نصف",
+    "pos": "noun",
+    "pic": "🕧",
+    "ex": "It's half past seven.",
+    "exAr": "الساعة السابعة والنصف.",
+    "tip": "حرف l في half لا يُنطق."
+   },
+   {
+    "w": "quarter",
+    "ar": "ربع",
+    "pos": "noun",
+    "pic": "🕒",
+    "ex": "It's a quarter past three.",
+    "exAr": "الساعة الثالثة والربع."
+   },
+   {
+    "w": "morning",
+    "ar": "صباح",
+    "pos": "noun",
+    "pic": "🌅",
+    "ex": "I go to school in the morning.",
+    "exAr": "أذهب إلى المدرسة في الصباح."
+   },
+   {
+    "w": "afternoon",
+    "ar": "بعد الظهر",
+    "pos": "noun",
+    "pic": "🌇",
+    "ex": "I study in the afternoon.",
+    "exAr": "أذاكر بعد الظهر.",
+    "tip": "after (بعد) + noon (الظهر)."
+   },
+   {
+    "w": "evening",
+    "ar": "مساء",
+    "pos": "noun",
+    "pic": "🌆",
+    "ex": "We visit my aunt in the evening.",
+    "exAr": "نزور خالتي في المساء."
+   },
+   {
+    "w": "night",
+    "ar": "ليل",
+    "pos": "noun",
+    "pic": "🌙",
+    "ex": "I read before sleep at night.",
+    "exAr": "أقرأ قبل النوم في الليل.",
+    "tip": "حرفا gh في night لا يُنطقان."
+   },
+   {
+    "w": "noon",
+    "ar": "ظهر",
+    "pos": "noun",
+    "pic": "🕛",
+    "ex": "We pray Dhuhr at noon.",
+    "exAr": "نصلي الظهر وقت الظهيرة."
+   },
+   {
+    "w": "early",
+    "ar": "مبكرًا",
+    "pos": "adverb",
+    "pic": "🐓",
+    "ex": "I wake up early.",
+    "exAr": "أستيقظ مبكرًا."
+   },
+   {
+    "w": "late",
+    "ar": "متأخرًا",
+    "pos": "adverb",
+    "pic": "🐢",
+    "ex": "Don't be late for school.",
+    "exAr": "لا تتأخري عن المدرسة.",
+    "tip": "late عكس early."
+   },
+   {
+    "w": "now",
+    "ar": "الآن",
+    "pos": "adverb",
+    "pic": "👇",
+    "ex": "I am at school now.",
+    "exAr": "أنا في المدرسة الآن."
+   },
+   {
+    "w": "soon",
+    "ar": "قريبًا",
+    "pos": "adverb",
+    "pic": "🔜",
+    "ex": "Eid is coming soon.",
+    "exAr": "العيد قادم قريبًا."
+   },
+   {
+    "w": "always",
+    "ar": "دائمًا",
+    "pos": "adverb",
+    "pic": "💯",
+    "ex": "I always do my homework.",
+    "exAr": "أحل واجبي دائمًا."
+   },
+   {
+    "w": "usually",
+    "ar": "عادةً",
+    "pos": "adverb",
+    "pic": "🔁",
+    "ex": "I usually sleep at ten.",
+    "exAr": "عادةً أنام الساعة العاشرة."
+   },
+   {
+    "w": "sometimes",
+    "ar": "أحيانًا",
+    "pos": "adverb",
+    "pic": "🔀",
+    "ex": "I sometimes drink coffee.",
+    "exAr": "أحيانًا أشرب القهوة."
+   },
+   {
+    "w": "never",
+    "ar": "أبدًا",
+    "pos": "adverb",
+    "pic": "🚫",
+    "ex": "I never eat breakfast late.",
+    "exAr": "لا أتناول الفطور متأخرة أبدًا.",
+    "tip": "never تحمل معنى النفي، فلا نضيف معها not."
+   },
+   {
+    "w": "wake up",
+    "ar": "يستيقظ",
+    "pos": "phrase",
+    "pic": "⏰",
+    "ex": "I wake up at six.",
+    "exAr": "أستيقظ الساعة السادسة."
+   },
+   {
+    "w": "before",
+    "ar": "قبل",
+    "pos": "preposition",
+    "pic": "⬅️",
+    "ex": "I eat breakfast before school.",
+    "exAr": "أتناول الفطور قبل المدرسة."
+   },
+   {
+    "w": "after",
+    "ar": "بعد",
+    "pos": "preposition",
+    "pic": "➡️",
+    "ex": "I rest after lunch.",
+    "exAr": "أرتاح بعد الغداء.",
+    "tip": "after عكس before."
+   }
+  ]
+ },
+ {
+  "id": "days",
+  "ar": "الأيام والشهور",
+  "en": "Days & Months",
+  "pic": "📅",
+  "words": [
+   {
+    "w": "Sunday",
+    "ar": "الأحد",
+    "pos": "noun",
+    "pic": "☀️",
+    "ex": "We go to school on Sunday.",
+    "exAr": "نذهب إلى المدرسة يوم الأحد.",
+    "tip": "أيام الأسبوع والشهور تبدأ دائمًا بحرف كبير."
+   },
+   {
+    "w": "Monday",
+    "ar": "الاثنين",
+    "pos": "noun",
+    "pic": "📅",
+    "ex": "I have a test on Monday.",
+    "exAr": "لدي اختبار يوم الاثنين."
+   },
+   {
+    "w": "Tuesday",
+    "ar": "الثلاثاء",
+    "pos": "noun",
+    "pic": "📅",
+    "ex": "We have art on Tuesday.",
+    "exAr": "لدينا تربية فنية يوم الثلاثاء."
+   },
+   {
+    "w": "Wednesday",
+    "ar": "الأربعاء",
+    "pos": "noun",
+    "pic": "📅",
+    "ex": "My aunt visits us on Wednesday.",
+    "exAr": "تزورنا خالتي يوم الأربعاء.",
+    "tip": "حرف d الأول في Wednesday لا يُنطق: (وِنزداي)."
+   },
+   {
+    "w": "Thursday",
+    "ar": "الخميس",
+    "pos": "noun",
+    "pic": "📅",
+    "ex": "Thursday is the last school day.",
+    "exAr": "الخميس آخر يوم دراسي."
+   },
+   {
+    "w": "Friday",
+    "ar": "الجمعة",
+    "pos": "noun",
+    "pic": "🕌",
+    "ex": "We pray Jumuah on Friday.",
+    "exAr": "نصلي الجمعة يوم الجمعة."
+   },
+   {
+    "w": "Saturday",
+    "ar": "السبت",
+    "pos": "noun",
+    "pic": "🏡",
+    "ex": "I rest at home on Saturday.",
+    "exAr": "أرتاح في المنزل يوم السبت."
+   },
+   {
+    "w": "January",
+    "ar": "يناير",
+    "pos": "noun",
+    "pic": "❄️",
+    "ex": "January is very cold in Arar.",
+    "exAr": "يناير بارد جدًا في عرعر."
+   },
+   {
+    "w": "February",
+    "ar": "فبراير",
+    "pos": "noun",
+    "pic": "🇸🇦",
+    "ex": "Founding Day is in February.",
+    "exAr": "يوم التأسيس في فبراير."
+   },
+   {
+    "w": "March",
+    "ar": "مارس",
+    "pos": "noun",
+    "pic": "🌱",
+    "ex": "The weather is nice in March.",
+    "exAr": "الطقس جميل في مارس."
+   },
+   {
+    "w": "April",
+    "ar": "أبريل",
+    "pos": "noun",
+    "pic": "🌸",
+    "ex": "There are flowers in April.",
+    "exAr": "توجد زهور في أبريل."
+   },
+   {
+    "w": "May",
+    "ar": "مايو",
+    "pos": "noun",
+    "pic": "🌤️",
+    "ex": "It gets hot in May.",
+    "exAr": "يصبح الجو حارًا في مايو."
+   },
+   {
+    "w": "June",
+    "ar": "يونيو",
+    "pos": "noun",
+    "pic": "🌞",
+    "ex": "The holiday starts in June.",
+    "exAr": "تبدأ الإجازة في يونيو."
+   },
+   {
+    "w": "July",
+    "ar": "يوليو",
+    "pos": "noun",
+    "pic": "🔥",
+    "ex": "July is very hot.",
+    "exAr": "يوليو حار جدًا."
+   },
+   {
+    "w": "August",
+    "ar": "أغسطس",
+    "pos": "noun",
+    "pic": "🏖️",
+    "ex": "We travel in August.",
+    "exAr": "نسافر في أغسطس."
+   },
+   {
+    "w": "September",
+    "ar": "سبتمبر",
+    "pos": "noun",
+    "pic": "🇸🇦",
+    "ex": "Saudi National Day is in September.",
+    "exAr": "اليوم الوطني السعودي في سبتمبر."
+   },
+   {
+    "w": "October",
+    "ar": "أكتوبر",
+    "pos": "noun",
+    "pic": "🍂",
+    "ex": "The weather is cool in October.",
+    "exAr": "الطقس معتدل في أكتوبر."
+   },
+   {
+    "w": "November",
+    "ar": "نوفمبر",
+    "pos": "noun",
+    "pic": "🌧️",
+    "ex": "It sometimes rains in November.",
+    "exAr": "تمطر أحيانًا في نوفمبر."
+   },
+   {
+    "w": "December",
+    "ar": "ديسمبر",
+    "pos": "noun",
+    "pic": "🧥",
+    "ex": "I wear a coat in December.",
+    "exAr": "أرتدي معطفًا في ديسمبر."
+   },
+   {
+    "w": "week",
+    "ar": "أسبوع",
+    "pos": "noun",
+    "pic": "🗓️",
+    "ex": "I study English every week.",
+    "exAr": "أدرس الإنجليزية كل أسبوع."
+   },
+   {
+    "w": "month",
+    "ar": "شهر",
+    "pos": "noun",
+    "pic": "📆",
+    "ex": "Ramadan is a special month.",
+    "exAr": "رمضان شهر مميز."
+   },
+   {
+    "w": "year",
+    "ar": "سنة",
+    "pos": "noun",
+    "pic": "🎆",
+    "ex": "There are twelve months in a year.",
+    "exAr": "في السنة اثنا عشر شهرًا."
+   },
+   {
+    "w": "today",
+    "ar": "اليوم",
+    "pos": "adverb",
+    "pic": "📍",
+    "ex": "Today is a beautiful day.",
+    "exAr": "اليوم يوم جميل."
+   },
+   {
+    "w": "tomorrow",
+    "ar": "غدًا",
+    "pos": "adverb",
+    "pic": "⏭️",
+    "ex": "See you tomorrow!",
+    "exAr": "أراكِ غدًا!"
+   },
+   {
+    "w": "weekend",
+    "ar": "عطلة نهاية الأسبوع",
+    "pos": "noun",
+    "pic": "🏖️",
+    "ex": "We visit grandma on the weekend.",
+    "exAr": "نزور جدتي في عطلة نهاية الأسبوع.",
+    "tip": "week + end = نهاية الأسبوع، وهي الجمعة والسبت في السعودية."
+   }
+  ]
+ },
+ {
+  "id": "weather",
+  "ar": "الطقس",
+  "en": "Weather",
+  "pic": "🌤️",
+  "words": [
+   {
+    "w": "weather",
+    "ar": "طقس",
+    "pos": "noun",
+    "pic": "🌤️",
+    "ex": "How is the weather today?",
+    "exAr": "كيف الطقس اليوم؟"
+   },
+   {
+    "w": "sun",
+    "ar": "شمس",
+    "pos": "noun",
+    "pic": "☀️",
+    "ex": "The sun is very strong.",
+    "exAr": "الشمس قوية جدًا."
+   },
+   {
+    "w": "sunny",
+    "ar": "مشمس",
+    "pos": "adjective",
+    "pic": "🌞",
+    "ex": "It is sunny in Riyadh.",
+    "exAr": "الجو مشمس في الرياض.",
+    "tip": "نضيف y للاسم ليصبح صفة: sun ← sunny."
+   },
+   {
+    "w": "hot",
+    "ar": "حار",
+    "pos": "adjective",
+    "pic": "🥵",
+    "ex": "Summer is very hot here.",
+    "exAr": "الصيف حار جدًا هنا."
+   },
+   {
+    "w": "cold",
+    "ar": "بارد",
+    "pos": "adjective",
+    "pic": "🥶",
+    "ex": "It is cold in Arar in winter.",
+    "exAr": "الجو بارد في عرعر شتاءً.",
+    "tip": "cold عكس hot."
+   },
+   {
+    "w": "warm",
+    "ar": "دافئ",
+    "pos": "adjective",
+    "pic": "🌡️",
+    "ex": "The weather is warm today.",
+    "exAr": "الطقس دافئ اليوم."
+   },
+   {
+    "w": "cool",
+    "ar": "معتدل البرودة / منعش",
+    "pos": "adjective",
+    "pic": "🍃",
+    "ex": "The evening is cool.",
+    "exAr": "المساء منعش."
+   },
+   {
+    "w": "rain",
+    "ar": "مطر / تمطر",
+    "pos": "noun",
+    "pic": "🌧️",
+    "ex": "We love the rain.",
+    "exAr": "نحن نحب المطر."
+   },
+   {
+    "w": "rainy",
+    "ar": "ممطر",
+    "pos": "adjective",
+    "pic": "☔",
+    "ex": "It is a rainy day.",
+    "exAr": "إنه يوم ممطر."
+   },
+   {
+    "w": "cloud",
+    "ar": "غيمة / سحابة",
+    "pos": "noun",
+    "pic": "☁️",
+    "ex": "There is a big cloud.",
+    "exAr": "توجد غيمة كبيرة."
+   },
+   {
+    "w": "cloudy",
+    "ar": "غائم",
+    "pos": "adjective",
+    "pic": "🌥️",
+    "ex": "The sky is cloudy today.",
+    "exAr": "السماء غائمة اليوم."
+   },
+   {
+    "w": "wind",
+    "ar": "رياح",
+    "pos": "noun",
+    "pic": "🌬️",
+    "ex": "The wind is strong today.",
+    "exAr": "الرياح قوية اليوم."
+   },
+   {
+    "w": "windy",
+    "ar": "عاصف / فيه رياح",
+    "pos": "adjective",
+    "pic": "💨",
+    "ex": "It is windy in the desert.",
+    "exAr": "الجو عاصف في الصحراء."
+   },
+   {
+    "w": "storm",
+    "ar": "عاصفة",
+    "pos": "noun",
+    "pic": "⛈️",
+    "ex": "There is a storm tonight.",
+    "exAr": "توجد عاصفة الليلة."
+   },
+   {
+    "w": "sandstorm",
+    "ar": "عاصفة رملية",
+    "pos": "noun",
+    "pic": "🏜️",
+    "ex": "Stay home in a sandstorm.",
+    "exAr": "ابقي في المنزل أثناء العاصفة الرملية.",
+    "tip": "sand (رمل) + storm (عاصفة)."
+   },
+   {
+    "w": "snow",
+    "ar": "ثلج",
+    "pos": "noun",
+    "pic": "❄️",
+    "ex": "Sometimes there is snow in Tabuk.",
+    "exAr": "أحيانًا يتساقط الثلج في تبوك."
+   },
+   {
+    "w": "temperature",
+    "ar": "درجة الحرارة",
+    "pos": "noun",
+    "pic": "🌡️",
+    "ex": "The temperature is forty degrees.",
+    "exAr": "درجة الحرارة أربعون درجة."
+   },
+   {
+    "w": "summer",
+    "ar": "صيف",
+    "pos": "noun",
+    "pic": "🏖️",
+    "ex": "We travel in summer.",
+    "exAr": "نسافر في الصيف."
+   },
+   {
+    "w": "winter",
+    "ar": "شتاء",
+    "pos": "noun",
+    "pic": "⛄",
+    "ex": "I love winter in Arar.",
+    "exAr": "أحب الشتاء في عرعر."
+   },
+   {
+    "w": "spring",
+    "ar": "ربيع",
+    "pos": "noun",
+    "pic": "🌷",
+    "ex": "The desert is green in spring.",
+    "exAr": "الصحراء خضراء في الربيع."
+   },
+   {
+    "w": "autumn",
+    "ar": "خريف",
+    "pos": "noun",
+    "pic": "🍂",
+    "ex": "Autumn is a nice season.",
+    "exAr": "الخريف فصل جميل.",
+    "tip": "حرف n في آخر autumn لا يُنطق."
+   },
+   {
+    "w": "season",
+    "ar": "فصل (من فصول السنة)",
+    "pos": "noun",
+    "pic": "🔄",
+    "ex": "Which season do you like?",
+    "exAr": "أي فصل تحبين؟"
+   },
+   {
+    "w": "umbrella",
+    "ar": "مظلة",
+    "pos": "noun",
+    "pic": "☂️",
+    "ex": "Take your umbrella, it's raining.",
+    "exAr": "خذي مظلتكِ، إنها تمطر."
+   },
+   {
+    "w": "dry",
+    "ar": "جاف",
+    "pos": "adjective",
+    "pic": "🏜️",
+    "ex": "The desert is very dry.",
+    "exAr": "الصحراء جافة جدًا."
+   },
+   {
+    "w": "wet",
+    "ar": "مبلل / رطب",
+    "pos": "adjective",
+    "pic": "💦",
+    "ex": "My abaya is wet from the rain.",
+    "exAr": "عباءتي مبللة من المطر.",
+    "tip": "wet عكس dry."
+   }
+  ]
+ }
+]

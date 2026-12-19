@@ -1,0 +1,9673 @@
+[
+ {
+  "id": "L3-01",
+  "lvl": 3,
+  "n": 1,
+  "title": "Subject Pronouns",
+  "titleAr": "ضمائر الفاعل",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام ضمائر الفاعل (I, you, he, she, it, we, they) بدلًا من الأسماء في جمل بسيطة.",
+  "warm": "بدلًا من أن تقولي \"Sara is my friend. Sara is kind.\" كيف نتجنب تكرار اسم سارة؟ هيا نكتشف!",
+  "explain": "ضمير الفاعل كلمة تحل محل الاسم وتأتي في بداية الجملة غالبًا.\nI = أنا، you = أنتِ/أنتم، he = هو، she = هي.\nit = للأشياء والحيوانات، مثل: The book is new. → It is new.\nwe = نحن، they = هم/هن.\nمثال: Noura is a student. → She is a student.\nانتبهي: I تُكتب دائمًا بحرف كبير.",
+  "simple": "اسألي نفسك: من نتكلم عنه؟ ولد → he، بنت → she، شيء → it، أكثر من شخص → they، أنا ومعي غيري → we.",
+  "examples": [
+   {
+    "en": "She is my sister.",
+    "ar": "هي أختي.",
+    "pic": "👧",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "sister.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "He is a teacher.",
+    "ar": "هو معلم.",
+    "pic": "👨‍🏫",
+    "parts": [
+     [
+      "He",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "teacher.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "It is a big desert.",
+    "ar": "إنها صحراء كبيرة.",
+    "pic": "🏜️",
+    "parts": [
+     [
+      "It",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "big",
+      "x"
+     ],
+     [
+      "desert.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We are in class.",
+    "ar": "نحن في الفصل.",
+    "pic": "🏫",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "class.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They are my friends.",
+    "ar": "هن صديقاتي.",
+    "pic": "👭",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "friends.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "i am Reem.",
+    "right": "I am Reem.",
+    "why": "الضمير I يُكتب دائمًا بحرف كبير."
+   },
+   {
+    "wrong": "My mother she is kind.",
+    "right": "My mother is kind.",
+    "why": "لا نضع الاسم والضمير معًا كفاعل في الجملة نفسها."
+   },
+   {
+    "wrong": "The car, she is fast.",
+    "right": "The car is fast. / It is fast.",
+    "why": "نستخدم it للأشياء وليس she."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Fatimah is my friend. ___ is kind.",
+    "a": "She",
+    "why": "فاطمة اسم بنت، لذلك نستخدم She.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "He",
+     "She",
+     "It"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Ali and Omar are brothers. ___ are tall.",
+    "a": "They",
+    "why": "علي وعمر شخصان، والضمير للجمع الغائب هو They.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "We",
+     "They",
+     "He"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The phone is new. ___ is black.",
+    "a": "It",
+    "why": "الهاتف شيء، والضمير للأشياء هو It.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "It",
+     "She",
+     "They"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My brother she is a doctor.\"",
+    "a": "she",
+    "why": "الأخ مذكر، ولا نكرر الفاعل؛ الصحيح: My brother is a doctor.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "My brother",
+     "she",
+     "is",
+     "a doctor"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Replace the name with a pronoun: \"Huda and I are students.\" (استبدلي بالضمير)",
+    "a": [
+     "We are students.",
+     "We're students."
+    ],
+    "why": "هدى وأنا = نحن = We.",
+    "rule": "ضمائر الفاعل"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "They",
+     "are",
+     "in",
+     "the",
+     "library."
+    ],
+    "why": "الترتيب: الفاعل + فعل الكون + المكان.",
+    "rule": "ضمائر الفاعل"
+   }
+  ],
+  "pairs": [
+   [
+    "I",
+    "أنا"
+   ],
+   [
+    "you",
+    "أنتِ"
+   ],
+   [
+    "he",
+    "هو"
+   ],
+   [
+    "she",
+    "هي"
+   ],
+   [
+    "we",
+    "نحن"
+   ],
+   [
+    "they",
+    "هم / هن"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My father is at work. ___ is busy.",
+    "a": "He",
+    "why": "الأب مذكر مفرد، فنستخدم He.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "She",
+     "He",
+     "They",
+     "It"
+    ]
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Maha and I are cousins. ___ are in the same school.",
+    "a": [
+     "We"
+    ],
+    "why": "مها وأنا = نحن = We.",
+    "rule": "ضمائر الفاعل"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "She",
+     "is",
+     "my",
+     "best",
+     "friend."
+    ],
+    "why": "نبدأ بالفاعل She ثم is ثم الصفة/الاسم.",
+    "rule": "ضمائر الفاعل"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The cat is small. It is white.\" The pronoun is correct.",
+    "a": "True",
+    "why": "نستخدم It للحيوانات والأشياء.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Which is correct?",
+    "a": "I am happy.",
+    "why": "I بحرف كبير ومعها am.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "i am happy.",
+     "I am happy.",
+     "I is happy."
+    ]
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The dates are sweet. ___ are from Al-Qassim.",
+    "a": "They",
+    "why": "التمر هنا جمع، فنستخدم They.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "It",
+     "They",
+     "She",
+     "We"
+    ]
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My grandmother is 70. ___ is very kind.",
+    "a": [
+     "She"
+    ],
+    "why": "الجدة أنثى، فنستخدم She.",
+    "rule": "ضمائر الفاعل"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "We",
+     "are",
+     "from",
+     "Arar."
+    ],
+    "why": "الفاعل We ثم are ثم المكان.",
+    "rule": "ضمائر الفاعل"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Ahmed is my uncle. She is tall.\" The pronoun is correct.",
+    "a": "False",
+    "why": "أحمد مذكر، فالصحيح He وليس She.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the pronoun for \"the school\".",
+    "a": "it",
+    "why": "المدرسة شيء مفرد، فنستخدم it.",
+    "rule": "ضمائر الفاعل",
+    "opts": [
+     "he",
+     "she",
+     "it",
+     "they"
+    ]
+   }
+  ],
+  "exit": {
+   "q": "Write one sentence about a family member using he or she. (اكتبي جملة عن أحد أفراد عائلتك باستخدام he أو she)",
+   "model": "My mother is a nurse. She is kind."
+  }
+ },
+ {
+  "id": "L3-02",
+  "lvl": 3,
+  "n": 2,
+  "title": "Verb to Be",
+  "titleAr": "فعل الكون",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام am و is و are بشكل صحيح في الإثبات والنفي والسؤال.",
+  "warm": "كيف تقولين بالإنجليزية: \"أنا طالبة\" و\"هي في المدرسة\"؟ نحتاج كلمة صغيرة مهمة جدًا!",
+  "explain": "في العربية نقول \"أنا طالبة\" بدون فعل، أما في الإنجليزية فنحتاج فعل الكون.\nI + am → I am a student.\nHe / She / It + is → She is happy.\nYou / We / They + are → They are at home.\nالنفي: نضيف not بعده → She is not (isn't) late.\nالسؤال: نقدّم الفعل على الفاعل → Is she late?",
+  "simple": "احفظي الثلاثي: أنا مع am، المفرد الغائب مع is، والباقي مع are. وللسؤال اقلبي المكان فقط: You are → Are you?",
+  "examples": [
+   {
+    "en": "I am a student.",
+    "ar": "أنا طالبة.",
+    "pic": "🎒",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "am",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "student.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She is at school.",
+    "ar": "هي في المدرسة.",
+    "pic": "🏫",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "at",
+      "x"
+     ],
+     [
+      "school.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They are not tired.",
+    "ar": "هن لسن متعبات.",
+    "pic": "😊",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "not",
+      "a"
+     ],
+     [
+      "tired.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Is it hot today?",
+    "ar": "هل الجو حار اليوم؟",
+    "pic": "☀️",
+    "parts": [
+     [
+      "Is",
+      "v"
+     ],
+     [
+      "it",
+      "s"
+     ],
+     [
+      "hot",
+      "o"
+     ],
+     [
+      "today?",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "We are in Riyadh.",
+    "ar": "نحن في الرياض.",
+    "pic": "🏙️",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "Riyadh.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She are a teacher.",
+    "right": "She is a teacher.",
+    "why": "مع She نستخدم is وليس are."
+   },
+   {
+    "wrong": "I happy.",
+    "right": "I am happy.",
+    "why": "لا يجوز حذف فعل الكون في الإنجليزية كما نفعل في العربية."
+   },
+   {
+    "wrong": "You is my friend.",
+    "right": "You are my friend.",
+    "why": "مع You نستخدم are دائمًا، حتى للمفرد."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I ___ fifteen years old.",
+    "a": "am",
+    "why": "مع I نستخدم am دائمًا.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "am",
+     "is",
+     "are"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My sisters ___ at home.",
+    "a": "are",
+    "why": "My sisters جمع، فنستخدم are.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "am",
+     "is",
+     "are"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The coffee ___ hot.",
+    "a": "is",
+    "why": "The coffee مفرد (It) فنستخدم is.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "am",
+     "is",
+     "are"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"She is sad.\"",
+    "a": [
+     "She is not sad.",
+     "She isn't sad.",
+     "She's not sad."
+    ],
+    "why": "نضيف not بعد is.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"They are ready.\"",
+    "a": [
+     "Are they ready?"
+    ],
+    "why": "نقدّم are على الفاعل they.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"We is in the classroom.\"",
+    "a": "is",
+    "why": "مع We نستخدم are.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "We",
+     "is",
+     "in",
+     "the classroom"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "I am",
+    "أنا"
+   ],
+   [
+    "she is",
+    "هي"
+   ],
+   [
+    "they are",
+    "هم / هن"
+   ],
+   [
+    "is not",
+    "ليس"
+   ],
+   [
+    "happy",
+    "سعيدة"
+   ],
+   [
+    "ready",
+    "جاهزة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My brother ___ a doctor.",
+    "a": [
+     "is",
+     "'s"
+    ],
+    "why": "My brother = He، فنستخدم is.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ you a student?",
+    "a": "Are",
+    "why": "مع you نستخدم Are في السؤال.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "Am",
+     "Is",
+     "Are"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "am",
+     "not",
+     "late",
+     "today."
+    ],
+    "why": "الفاعل + am + not + الصفة + الظرف.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"It are cold in winter.\" is correct.",
+    "a": "False",
+    "why": "مع It نستخدم is: It is cold in winter.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"They is my cousins.\"",
+    "a": [
+     "They are my cousins.",
+     "They're my cousins."
+    ],
+    "why": "مع They نستخدم are.",
+    "rule": "فعل الكون am/is/are"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "We ___ in the same class.",
+    "a": [
+     "are",
+     "'re"
+    ],
+    "why": "مع We نستخدم are.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ she your teacher?",
+    "a": "Is",
+    "why": "مع she نستخدم Is في السؤال.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "Am",
+     "Is",
+     "Are"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Are",
+     "you",
+     "ready",
+     "for",
+     "the",
+     "test?"
+    ],
+    "why": "السؤال يبدأ بفعل الكون Are ثم الفاعل.",
+    "rule": "فعل الكون am/is/are"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I am from Saudi Arabia.\" is correct.",
+    "a": "True",
+    "why": "I تأتي مع am، والجملة صحيحة.",
+    "rule": "فعل الكون am/is/are",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He are very tall.\"",
+    "a": [
+     "He is very tall.",
+     "He's very tall."
+    ],
+    "why": "مع He نستخدم is.",
+    "rule": "فعل الكون am/is/are"
+   }
+  ],
+  "exit": {
+   "q": "Write two sentences about yourself using am. (اكتبي جملتين عن نفسك باستخدام am)",
+   "model": "I am a student. I am from Arar."
+  }
+ },
+ {
+  "id": "L3-03",
+  "lvl": 3,
+  "n": 3,
+  "title": "A, An and The",
+  "titleAr": "أدوات التنكير والتعريف",
+  "skill": "grammar",
+  "goal": "أن تتمكني من اختيار a أو an أو the بشكل صحيح قبل الأسماء.",
+  "warm": "هل نقول \"a apple\" أم \"an apple\"؟ السر في الصوت الأول للكلمة!",
+  "explain": "a و an تعنيان \"واحد\" وتأتيان قبل الاسم المفرد غير المحدد.\na + صوت ساكن (consonant): a book, a pen, a university.\nan + صوت متحرك (a, e, i, o, u): an apple, an egg, an hour.\nthe للتعريف (مثل \"الـ\") عندما يكون الشيء معروفًا أو ذُكر من قبل.\nمثال: I have a cat. The cat is white.\nنستخدم the مع الأشياء الفريدة: the sun, the moon.",
+  "simple": "انطقي الكلمة بصوت عالٍ: إذا بدأت بصوت حرف علة مثل \"إ، أ، أو\" فاستخدمي an، وإلا فـ a. وإذا كان الشيء معروفًا فاستخدمي the.",
+  "examples": [
+   {
+    "en": "I have a pen.",
+    "ar": "لدي قلم.",
+    "pic": "🖊️",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "pen.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She eats an apple.",
+    "ar": "هي تأكل تفاحة.",
+    "pic": "🍎",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "eats",
+      "v"
+     ],
+     [
+      "an",
+      "x"
+     ],
+     [
+      "apple.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "The sun is hot.",
+    "ar": "الشمس حارة.",
+    "pic": "☀️",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "sun",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "hot.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "It is an old house.",
+    "ar": "إنه منزل قديم.",
+    "pic": "🏠",
+    "parts": [
+     [
+      "It",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "an",
+      "x"
+     ],
+     [
+      "old",
+      "x"
+     ],
+     [
+      "house.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "The teacher is in the class.",
+    "ar": "المعلمة في الفصل.",
+    "pic": "👩‍🏫",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "teacher",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "class.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have a orange.",
+    "right": "I have an orange.",
+    "why": "orange تبدأ بصوت متحرك فنستخدم an."
+   },
+   {
+    "wrong": "She is an teacher.",
+    "right": "She is a teacher.",
+    "why": "teacher تبدأ بصوت ساكن فنستخدم a."
+   },
+   {
+    "wrong": "A moon is beautiful tonight.",
+    "right": "The moon is beautiful tonight.",
+    "why": "القمر واحد ومعروف، فنستخدم the."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I see ___ elephant.",
+    "a": "an",
+    "why": "elephant تبدأ بصوت متحرك e.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "a",
+     "an",
+     "the"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She has ___ bag.",
+    "a": "a",
+    "why": "bag تبدأ بصوت ساكن b.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "a",
+     "an"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Look at ___ moon!",
+    "a": "the",
+    "why": "القمر واحد في السماء ومعروف.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "a",
+     "an",
+     "the"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"He is a engineer.\"",
+    "a": "a",
+    "why": "engineer تبدأ بصوت متحرك، فالصحيح an engineer.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "He",
+     "is",
+     "a",
+     "engineer"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"I eat a egg every morning.\"",
+    "a": [
+     "I eat an egg every morning."
+    ],
+    "why": "egg تبدأ بصوت متحرك فنستخدم an.",
+    "rule": "أدوات التعريف والتنكير"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I bought a dress. ___ dress is blue.",
+    "a": [
+     "The"
+    ],
+    "why": "ذُكر الفستان من قبل فأصبح معروفًا، فنستخدم The.",
+    "rule": "أدوات التعريف والتنكير"
+   }
+  ],
+  "pairs": [
+   [
+    "a book",
+    "كتاب"
+   ],
+   [
+    "an apple",
+    "تفاحة"
+   ],
+   [
+    "the sun",
+    "الشمس"
+   ],
+   [
+    "an hour",
+    "ساعة (وقت)"
+   ],
+   [
+    "a university",
+    "جامعة"
+   ],
+   [
+    "the door",
+    "الباب"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My mother is ___ nurse.",
+    "a": [
+     "a"
+    ],
+    "why": "nurse تبدأ بصوت ساكن.",
+    "rule": "أدوات التعريف والتنكير"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct phrase.",
+    "a": "an umbrella",
+    "why": "umbrella تبدأ بصوت متحرك u.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "a umbrella",
+     "an umbrella",
+     "an car"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "The",
+     "book",
+     "is",
+     "on",
+     "the",
+     "table."
+    ],
+    "why": "The + الاسم + is + الجار والمجرور.",
+    "rule": "أدوات التعريف والتنكير"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I waited for an hour.\" is correct.",
+    "a": "True",
+    "why": "حرف h في hour صامت، فالكلمة تبدأ بصوت متحرك.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She has an cat.\"",
+    "a": [
+     "She has a cat."
+    ],
+    "why": "cat تبدأ بصوت ساكن c فنستخدم a.",
+    "rule": "أدوات التعريف والتنكير"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I want ___ ice cream.",
+    "a": [
+     "an"
+    ],
+    "why": "ice تبدأ بصوت متحرك i.",
+    "rule": "أدوات التعريف والتنكير"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct phrase.",
+    "a": "a student",
+    "why": "student تبدأ بصوت ساكن.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "an student",
+     "a student",
+     "a orange"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "She",
+     "is",
+     "an",
+     "English",
+     "teacher."
+    ],
+    "why": "English تبدأ بصوت متحرك فقبلها an.",
+    "rule": "أدوات التعريف والتنكير"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"A sky is blue.\" is correct.",
+    "a": "False",
+    "why": "السماء واحدة ومعروفة: The sky is blue.",
+    "rule": "أدوات التعريف والتنكير",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He is a honest man.\"",
+    "a": [
+     "He is an honest man."
+    ],
+    "why": "h في honest صامتة، فتبدأ الكلمة بصوت متحرك.",
+    "rule": "أدوات التعريف والتنكير"
+   }
+  ],
+  "exit": {
+   "q": "Write a sentence with \"a\" and another with \"an\". (اكتبي جملة فيها a وأخرى فيها an)",
+   "model": "I have a phone. I eat an orange."
+  }
+ },
+ {
+  "id": "L3-04",
+  "lvl": 3,
+  "n": 4,
+  "title": "Singular and Plural",
+  "titleAr": "المفرد والجمع",
+  "skill": "grammar",
+  "goal": "أن تتمكني من تحويل الأسماء من المفرد إلى الجمع واستخدامها في جمل صحيحة.",
+  "warm": "لديكِ كتاب واحد... ماذا لو أصبحت ثلاثة؟ book أم books؟",
+  "explain": "المفرد = شيء واحد، والجمع = أكثر من واحد.\nغالبًا نضيف s: book → books, girl → girls.\nنضيف es بعد s, sh, ch, x, o: bus → buses, box → boxes, watch → watches.\nإذا انتهت الكلمة بحرف ساكن + y نحوّل y إلى ies: baby → babies, city → cities.\nجموع شاذة: man → men, woman → women, child → children, foot → feet, tooth → teeth.\nمع الجمع نستخدم are: The books are new.",
+  "simple": "القاعدة الذهبية: أضيفي s. إذا صعب نطقها مثل \"box-s\" أضيفي es. وتذكّري الكلمات الشاذة كأنها أسماء خاصة: child صارت children.",
+  "examples": [
+   {
+    "en": "I have two brothers.",
+    "ar": "لدي أخوان.",
+    "pic": "👦",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "two",
+      "x"
+     ],
+     [
+      "brothers.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "The boxes are heavy.",
+    "ar": "الصناديق ثقيلة.",
+    "pic": "📦",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "boxes",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "heavy.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Riyadh and Jeddah are big cities.",
+    "ar": "الرياض وجدة مدينتان كبيرتان.",
+    "pic": "🏙️",
+    "parts": [
+     [
+      "Riyadh",
+      "s"
+     ],
+     [
+      "and",
+      "s"
+     ],
+     [
+      "Jeddah",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "big",
+      "x"
+     ],
+     [
+      "cities.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "The children are in the park.",
+    "ar": "الأطفال في الحديقة.",
+    "pic": "🧒",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "children",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "park.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She has three watches.",
+    "ar": "لديها ثلاث ساعات.",
+    "pic": "⌚",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "has",
+      "v"
+     ],
+     [
+      "three",
+      "x"
+     ],
+     [
+      "watches.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have three book.",
+    "right": "I have three books.",
+    "why": "بعد ثلاثة نستخدم الجمع books."
+   },
+   {
+    "wrong": "The childs are playing.",
+    "right": "The children are playing.",
+    "why": "جمع child شاذ وهو children."
+   },
+   {
+    "wrong": "There are two citys.",
+    "right": "There are two cities.",
+    "why": "city تنتهي بساكن + y فنحوّل y إلى ies."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Plural of \"pen\":",
+    "a": "pens",
+    "why": "نضيف s فقط.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "pens",
+     "penes",
+     "pen"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Plural of \"bus\":",
+    "a": "buses",
+    "why": "bus تنتهي بـ s فنضيف es.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "buss",
+     "buses",
+     "busies"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Plural of \"woman\":",
+    "a": "women",
+    "why": "جمع شاذ: woman → women.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "womans",
+     "women",
+     "womens"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My two sister are teachers.\"",
+    "a": "sister",
+    "why": "بعد two نستخدم الجمع sisters.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "My",
+     "two",
+     "sister",
+     "are teachers"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write the sentence in the plural: \"The baby is sleeping.\" (حوّلي للجمع)",
+    "a": [
+     "The babies are sleeping."
+    ],
+    "why": "baby → babies و is → are.",
+    "rule": "المفرد والجمع"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I brush my ___ every night. (tooth)",
+    "a": [
+     "teeth"
+    ],
+    "why": "جمع tooth شاذ وهو teeth.",
+    "rule": "المفرد والجمع"
+   }
+  ],
+  "pairs": [
+   [
+    "book → books",
+    "كتب"
+   ],
+   [
+    "box → boxes",
+    "صناديق"
+   ],
+   [
+    "city → cities",
+    "مدن"
+   ],
+   [
+    "child → children",
+    "أطفال"
+   ],
+   [
+    "man → men",
+    "رجال"
+   ],
+   [
+    "foot → feet",
+    "أقدام"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "There are five ___ in my family. (person → people)",
+    "a": [
+     "people"
+    ],
+    "why": "جمع person هو people.",
+    "rule": "المفرد والجمع"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Plural of \"dish\":",
+    "a": "dishes",
+    "why": "dish تنتهي بـ sh فنضيف es.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "dishs",
+     "dishes",
+     "dishies"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "The",
+     "girls",
+     "are",
+     "in",
+     "the",
+     "library."
+    ],
+    "why": "The + الجمع + are + المكان.",
+    "rule": "المفرد والجمع"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Two tomatos\" is the correct plural.",
+    "a": "False",
+    "why": "tomato تنتهي بـ o فنضيف es: tomatoes.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"I have two dictionary.\"",
+    "a": [
+     "I have two dictionaries."
+    ],
+    "why": "dictionary تنتهي بساكن + y → ies.",
+    "rule": "المفرد والجمع"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My feet hurt. I walked on my ___ all day. (foot)",
+    "a": [
+     "feet"
+    ],
+    "why": "جمع foot هو feet.",
+    "rule": "المفرد والجمع"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Plural of \"key\":",
+    "a": "keys",
+    "why": "key تنتهي بحرف علة + y فنضيف s فقط.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "keys",
+     "keies",
+     "keyes"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "The",
+     "classes",
+     "are",
+     "very",
+     "big."
+    ],
+    "why": "class → classes ومعها are.",
+    "rule": "المفرد والجمع"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The men are at the mosque.\" is correct.",
+    "a": "True",
+    "why": "men جمع man ومعه are.",
+    "rule": "المفرد والجمع",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She has three childs.\"",
+    "a": [
+     "She has three children."
+    ],
+    "why": "جمع child شاذ: children.",
+    "rule": "المفرد والجمع"
+   }
+  ],
+  "exit": {
+   "q": "Write a sentence with a plural noun about your school. (اكتبي جملة فيها اسم جمع عن مدرستك)",
+   "model": "My school has many classrooms."
+  }
+ },
+ {
+  "id": "L3-05",
+  "lvl": 3,
+  "n": 5,
+  "title": "This, That, These and Those",
+  "titleAr": "أسماء الإشارة",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام this و that و these و those للإشارة إلى القريب والبعيد مفردًا وجمعًا.",
+  "warm": "أشيري إلى قلمك ثم إلى السبورة البعيدة... هل نستخدم الكلمة نفسها؟",
+  "explain": "this = هذا/هذه للمفرد القريب: This is my bag.\nthat = ذلك/تلك للمفرد البعيد: That is the door.\nthese = هؤلاء/هذه للجمع القريب: These are my books.\nthose = أولئك/تلك للجمع البعيد: Those are stars.\nthis/that + is، و these/those + are.\nالسؤال: What is this? / What are those?",
+  "simple": "قريب: this (مفرد) و these (جمع). بعيد: that (مفرد) و those (جمع). تذكّري: الكلمتان الطويلتان these و those للجمع.",
+  "examples": [
+   {
+    "en": "This is my phone.",
+    "ar": "هذا هاتفي.",
+    "pic": "📱",
+    "parts": [
+     [
+      "This",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "phone.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "That is our school.",
+    "ar": "تلك مدرستنا.",
+    "pic": "🏫",
+    "parts": [
+     [
+      "That",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "our",
+      "x"
+     ],
+     [
+      "school.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "These are fresh dates.",
+    "ar": "هذه تمور طازجة.",
+    "pic": "🌴",
+    "parts": [
+     [
+      "These",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "fresh",
+      "x"
+     ],
+     [
+      "dates.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Those are camels.",
+    "ar": "تلك جِمال.",
+    "pic": "🐪",
+    "parts": [
+     [
+      "Those",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "camels.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Is this your bag?",
+    "ar": "هل هذه حقيبتك؟",
+    "pic": "👜",
+    "parts": [
+     [
+      "Is",
+      "v"
+     ],
+     [
+      "this",
+      "s"
+     ],
+     [
+      "your",
+      "x"
+     ],
+     [
+      "bag?",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "This are my pens.",
+    "right": "These are my pens.",
+    "why": "pens جمع، فنستخدم These مع are."
+   },
+   {
+    "wrong": "Those is my house.",
+    "right": "That is my house.",
+    "why": "house مفرد، فنستخدم That مع is."
+   },
+   {
+    "wrong": "These book is new.",
+    "right": "This book is new.",
+    "why": "book مفرد فنستخدم This."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "(near, one) ___ is my notebook.",
+    "a": "This",
+    "why": "قريب ومفرد = This.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "This",
+     "These",
+     "Those"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "(far, many) ___ are mountains.",
+    "a": "Those",
+    "why": "بعيد وجمع = Those.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "That",
+     "These",
+     "Those"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "(near, many) ___ are my shoes.",
+    "a": "These",
+    "why": "قريب وجمع = These.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "This",
+     "These",
+     "That"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"These is my sister.\"",
+    "a": "These",
+    "why": "sister مفرد، فالصحيح This is my sister.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "These",
+     "is",
+     "my",
+     "sister"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make it plural: \"This is a flower.\" (حوّلي للجمع)",
+    "a": [
+     "These are flowers."
+    ],
+    "why": "This → These و is → are و a flower → flowers.",
+    "rule": "أسماء الإشارة"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Are",
+     "those",
+     "your",
+     "cousins?"
+    ],
+    "why": "السؤال: Are + those + الاسم.",
+    "rule": "أسماء الإشارة"
+   }
+  ],
+  "pairs": [
+   [
+    "this",
+    "هذا / هذه (قريب)"
+   ],
+   [
+    "that",
+    "ذلك / تلك (بعيد)"
+   ],
+   [
+    "these",
+    "هؤلاء (قريب)"
+   ],
+   [
+    "those",
+    "أولئك (بعيد)"
+   ],
+   [
+    "near",
+    "قريب"
+   ],
+   [
+    "far",
+    "بعيد"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "(far, one) ___ is a beautiful mosque.",
+    "a": [
+     "That"
+    ],
+    "why": "بعيد ومفرد = That.",
+    "rule": "أسماء الإشارة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ are my new glasses. (near)",
+    "a": "These",
+    "why": "glasses جمع وقريبة.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "This",
+     "These",
+     "That"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "This",
+     "is",
+     "my",
+     "favourite",
+     "book."
+    ],
+    "why": "This + is + الاسم.",
+    "rule": "أسماء الإشارة"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Those are my friends over there.\" is correct.",
+    "a": "True",
+    "why": "friends جمع وبعيدات (over there) = Those.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"That are nice cars.\"",
+    "a": [
+     "Those are nice cars."
+    ],
+    "why": "cars جمع بعيد = Those.",
+    "rule": "أسماء الإشارة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "(near, many) ___ are delicious cookies.",
+    "a": [
+     "These"
+    ],
+    "why": "قريب وجمع = These.",
+    "rule": "أسماء الإشارة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ is the teacher's room. (far)",
+    "a": "That",
+    "why": "مفرد بعيد = That.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "This",
+     "That",
+     "Those"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Those",
+     "are",
+     "tall",
+     "palm",
+     "trees."
+    ],
+    "why": "Those + are + الصفة + الاسم الجمع.",
+    "rule": "أسماء الإشارة"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"This are my keys.\" is correct.",
+    "a": "False",
+    "why": "keys جمع، فالصحيح These are my keys.",
+    "rule": "أسماء الإشارة",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"These is my pencil.\"",
+    "a": [
+     "This is my pencil."
+    ],
+    "why": "pencil مفرد قريب = This.",
+    "rule": "أسماء الإشارة"
+   }
+  ],
+  "exit": {
+   "q": "Point at things near you and write two sentences with this and these. (اكتبي جملتين بـ this و these)",
+   "model": "This is my desk. These are my books."
+  }
+ },
+ {
+  "id": "L3-06",
+  "lvl": 3,
+  "n": 6,
+  "title": "Possessive Adjectives",
+  "titleAr": "صفات الملكية",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام my, your, his, her, its, our, their للتعبير عن الملكية.",
+  "warm": "كيف تقولين \"حقيبتي\" و\"حقيبتها\" بالإنجليزية؟ في العربية نضيف حرفًا، وفي الإنجليزية كلمة قبل الاسم!",
+  "explain": "صفة الملكية تأتي قبل الاسم لتوضح لمن يكون الشيء.\nI → my, you → your, he → his, she → her.\nit → its, we → our, they → their.\nمثال: She has a bag. Her bag is pink.\nانتبهي: its بدون فاصلة علوية تعني \"خاصته\"، أما it's فتعني it is.\nلا نضع the مع صفة الملكية: my book وليس the my book.",
+  "simple": "كل ضمير له \"توأم ملكية\": I↔my، he↔his، she↔her، we↔our، they↔their. ضعيها قبل الاسم مباشرة مثل اللاصقة.",
+  "examples": [
+   {
+    "en": "My name is Lama.",
+    "ar": "اسمي لمى.",
+    "pic": "🙋‍♀️",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "name",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "Lama.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Her mother is a doctor.",
+    "ar": "أمها طبيبة.",
+    "pic": "👩‍⚕️",
+    "parts": [
+     [
+      "Her",
+      "x"
+     ],
+     [
+      "mother",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "doctor.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "His car is white.",
+    "ar": "سيارته بيضاء.",
+    "pic": "🚗",
+    "parts": [
+     [
+      "His",
+      "x"
+     ],
+     [
+      "car",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "white.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Our classroom is clean.",
+    "ar": "فصلنا نظيف.",
+    "pic": "🏫",
+    "parts": [
+     [
+      "Our",
+      "x"
+     ],
+     [
+      "classroom",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "clean.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Their house is near the park.",
+    "ar": "منزلهم قريب من الحديقة.",
+    "pic": "🏡",
+    "parts": [
+     [
+      "Their",
+      "x"
+     ],
+     [
+      "house",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "near",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "park.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She is my friend. His name is Sara.",
+    "right": "She is my friend. Her name is Sara.",
+    "why": "سارة أنثى، فنستخدم her."
+   },
+   {
+    "wrong": "The cat drinks it's milk.",
+    "right": "The cat drinks its milk.",
+    "why": "its للملكية بدون فاصلة علوية."
+   },
+   {
+    "wrong": "This is the my book.",
+    "right": "This is my book.",
+    "why": "لا نجمع the مع صفة الملكية."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I love ___ family.",
+    "a": "my",
+    "why": "I → my.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "my",
+     "his",
+     "their"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Omar is happy. ___ team won.",
+    "a": "His",
+    "why": "عمر مذكر → His.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "Her",
+     "His",
+     "Its"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "We like ___ teacher.",
+    "a": "our",
+    "why": "We → our.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "our",
+     "their",
+     "your"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Noura lost his phone.\"",
+    "a": "his",
+    "why": "نورة أنثى، فالصحيح her phone.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "Noura",
+     "lost",
+     "his",
+     "phone"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"They visited they grandmother.\"",
+    "a": [
+     "They visited their grandmother."
+    ],
+    "why": "They → their للملكية.",
+    "rule": "صفات الملكية"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The bird is in ___ nest.",
+    "a": [
+     "its"
+    ],
+    "why": "الطائر حيوان مفرد → its.",
+    "rule": "صفات الملكية"
+   }
+  ],
+  "pairs": [
+   [
+    "my",
+    "ـي (لي)"
+   ],
+   [
+    "your",
+    "ـكِ (لكِ)"
+   ],
+   [
+    "his",
+    "ـه (له)"
+   ],
+   [
+    "her",
+    "ـها (لها)"
+   ],
+   [
+    "our",
+    "ـنا (لنا)"
+   ],
+   [
+    "their",
+    "ـهم (لهم)"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Reem and Hind are sisters. ___ father is a pilot.",
+    "a": [
+     "Their"
+    ],
+    "why": "ريم وهند = They → Their.",
+    "rule": "صفات الملكية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Is this ___ pen, Maha?",
+    "a": "your",
+    "why": "نخاطب مها → your قبل الاسم.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "you",
+     "your",
+     "yours are"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Her",
+     "brother",
+     "is",
+     "a",
+     "student."
+    ],
+    "why": "صفة الملكية + الاسم + is + الخبر.",
+    "rule": "صفات الملكية"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The school opened its new library.\" is correct.",
+    "a": "True",
+    "why": "المدرسة شيء → its بدون فاصلة.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"My father washed he car.\"",
+    "a": [
+     "My father washed his car."
+    ],
+    "why": "للملكية نستخدم his وليس he.",
+    "rule": "صفات الملكية"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I am Abeer. ___ favourite colour is blue.",
+    "a": [
+     "My"
+    ],
+    "why": "I → My.",
+    "rule": "صفات الملكية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My uncle lives in Tabuk. ___ house is big.",
+    "a": "His",
+    "why": "العم مذكر → His.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "Her",
+     "His",
+     "Their"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Our",
+     "school",
+     "is",
+     "in",
+     "Arar."
+    ],
+    "why": "Our + الاسم + is + المكان.",
+    "rule": "صفات الملكية"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The students love they teacher.\" is correct.",
+    "a": "False",
+    "why": "الصحيح their teacher.",
+    "rule": "صفات الملكية",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She forgot she book.\"",
+    "a": [
+     "She forgot her book."
+    ],
+    "why": "للملكية نستخدم her.",
+    "rule": "صفات الملكية"
+   }
+  ],
+  "exit": {
+   "q": "Write two sentences about a friend using her. (اكتبي جملتين عن صديقتك باستخدام her)",
+   "model": "My friend is Dana. Her favourite subject is science."
+  }
+ },
+ {
+  "id": "L3-07",
+  "lvl": 3,
+  "n": 7,
+  "title": "Have and Has",
+  "titleAr": "استخدام have و has",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام have و has للتعبير عن الامتلاك والصفات في الإثبات والنفي والسؤال.",
+  "warm": "ماذا تملكين في حقيبتك الآن؟ لنعبّر عن ذلك بالإنجليزية!",
+  "explain": "have و has تعنيان \"يملك / لديه\".\nI / You / We / They + have → I have a laptop.\nHe / She / It + has → She has two brothers.\nالنفي: don't have / doesn't have → He doesn't have a car.\nبعد doesn't نعود إلى have وليس has.\nالسؤال: Do you have...? / Does she have...?",
+  "simple": "has فقط مع he و she و it (والاسم المفرد). وكل الباقي have. وإذا ظهرت does أو doesn't فهي \"تأخذ\" الـ s ويرجع الفعل have.",
+  "examples": [
+   {
+    "en": "I have a big family.",
+    "ar": "لدي عائلة كبيرة.",
+    "pic": "👨‍👩‍👧‍👦",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "big",
+      "x"
+     ],
+     [
+      "family.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She has long hair.",
+    "ar": "لديها شعر طويل.",
+    "pic": "👩",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "has",
+      "v"
+     ],
+     [
+      "long",
+      "x"
+     ],
+     [
+      "hair.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We have English today.",
+    "ar": "لدينا حصة إنجليزي اليوم.",
+    "pic": "📘",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "English",
+      "o"
+     ],
+     [
+      "today.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "He doesn't have a bike.",
+    "ar": "ليس لديه دراجة.",
+    "pic": "🚲",
+    "parts": [
+     [
+      "He",
+      "s"
+     ],
+     [
+      "doesn't",
+      "a"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "bike.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Does your sister have a cat?",
+    "ar": "هل لدى أختك قطة؟",
+    "pic": "🐱",
+    "parts": [
+     [
+      "Does",
+      "a"
+     ],
+     [
+      "your",
+      "x"
+     ],
+     [
+      "sister",
+      "s"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "cat?",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She have a new phone.",
+    "right": "She has a new phone.",
+    "why": "مع She نستخدم has."
+   },
+   {
+    "wrong": "He doesn't has a car.",
+    "right": "He doesn't have a car.",
+    "why": "بعد doesn't يعود الفعل إلى have."
+   },
+   {
+    "wrong": "Does she has a sister?",
+    "right": "Does she have a sister?",
+    "why": "بعد Does نستخدم have."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My father ___ a small shop.",
+    "a": "has",
+    "why": "My father = He → has.",
+    "rule": "have و has",
+    "opts": [
+     "have",
+     "has"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "They ___ two cats.",
+    "a": "have",
+    "why": "مع They نستخدم have.",
+    "rule": "have و has",
+    "opts": [
+     "have",
+     "has"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I ___ a headache.",
+    "a": "have",
+    "why": "مع I نستخدم have.",
+    "rule": "have و has",
+    "opts": [
+     "have",
+     "has"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"She has a laptop.\"",
+    "a": [
+     "She doesn't have a laptop.",
+     "She does not have a laptop."
+    ],
+    "why": "نضيف doesn't ونعيد has إلى have.",
+    "rule": "have و has"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"They have a garden.\"",
+    "a": [
+     "Do they have a garden?"
+    ],
+    "why": "مع They نبدأ السؤال بـ Do.",
+    "rule": "have و has"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Does Ali has a brother?\"",
+    "a": "has",
+    "why": "بعد Does نستخدم have.",
+    "rule": "have و has",
+    "opts": [
+     "Does",
+     "Ali",
+     "has",
+     "a brother"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "have",
+    "يملك / لديه"
+   ],
+   [
+    "has",
+    "تملك / لديها (للمفرد الغائب)"
+   ],
+   [
+    "a laptop",
+    "حاسوب محمول"
+   ],
+   [
+    "a headache",
+    "صداع"
+   ],
+   [
+    "long hair",
+    "شعر طويل"
+   ],
+   [
+    "a garden",
+    "حديقة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Our school ___ a big library.",
+    "a": [
+     "has"
+    ],
+    "why": "Our school = It → has.",
+    "rule": "have و has"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ you have a pen?",
+    "a": "Do",
+    "why": "مع you نستخدم Do.",
+    "rule": "have و has",
+    "opts": [
+     "Do",
+     "Does",
+     "Are"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "don't",
+     "have",
+     "a",
+     "car."
+    ],
+    "why": "الفاعل + don't + have + المفعول.",
+    "rule": "have و has"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"My grandmother have a garden.\" is correct.",
+    "a": "False",
+    "why": "الجدة = She → has.",
+    "rule": "have و has",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He have blue eyes.\"",
+    "a": [
+     "He has blue eyes."
+    ],
+    "why": "مع He نستخدم has.",
+    "rule": "have و has"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My cousins ___ a farm near Sakaka.",
+    "a": [
+     "have"
+    ],
+    "why": "cousins جمع → have.",
+    "rule": "have و has"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ she have a brother?",
+    "a": "Does",
+    "why": "مع she نستخدم Does.",
+    "rule": "have و has",
+    "opts": [
+     "Do",
+     "Does",
+     "Is"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Does",
+     "your",
+     "mother",
+     "have",
+     "a",
+     "car?"
+    ],
+    "why": "Does + الفاعل + have + المفعول؟",
+    "rule": "have و has"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"We have a test tomorrow.\" is correct.",
+    "a": "True",
+    "why": "مع We نستخدم have.",
+    "rule": "have و has",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She doesn't has time.\"",
+    "a": [
+     "She doesn't have time.",
+     "She does not have time."
+    ],
+    "why": "بعد doesn't نستخدم have.",
+    "rule": "have و has"
+   }
+  ],
+  "exit": {
+   "q": "Write one thing you have and one thing your friend has. (اكتبي شيئًا تملكينه وشيئًا تملكه صديقتك)",
+   "model": "I have a blue bag. My friend has a new phone."
+  }
+ },
+ {
+  "id": "L3-08",
+  "lvl": 3,
+  "n": 8,
+  "title": "There is and There are",
+  "titleAr": "يوجد: There is و There are",
+  "skill": "grammar",
+  "goal": "أن تتمكني من وصف الأماكن باستخدام There is و There are في الإثبات والنفي والسؤال.",
+  "warm": "صفي غرفتك في ذهنك: ماذا يوجد فيها؟ سريـر؟ نافذتان؟",
+  "explain": "There is / There are تعني \"يوجد / توجد\".\nThere is + مفرد: There is a bed in my room.\nThere are + جمع: There are two windows.\nالنفي: There isn't a TV. / There aren't any chairs.\nالسؤال: Is there a bank? / Are there any shops?\nالاختصار: There is = There's.",
+  "simple": "انظري إلى الاسم بعدها: إذا كان واحدًا فـ is، وإذا كان أكثر فـ are. وللسؤال اقلبي: Is there / Are there.",
+  "examples": [
+   {
+    "en": "There is a mosque near my house.",
+    "ar": "يوجد مسجد قرب منزلي.",
+    "pic": "🕌",
+    "parts": [
+     [
+      "There",
+      "a"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "mosque",
+      "s"
+     ],
+     [
+      "near",
+      "x"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "house.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "There are thirty students in my class.",
+    "ar": "يوجد ثلاثون طالبة في فصلي.",
+    "pic": "👩‍🎓",
+    "parts": [
+     [
+      "There",
+      "a"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "thirty",
+      "x"
+     ],
+     [
+      "students",
+      "s"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "class.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "There isn't any milk.",
+    "ar": "لا يوجد حليب.",
+    "pic": "🥛",
+    "parts": [
+     [
+      "There",
+      "a"
+     ],
+     [
+      "isn't",
+      "v"
+     ],
+     [
+      "any",
+      "x"
+     ],
+     [
+      "milk.",
+      "s"
+     ]
+    ]
+   },
+   {
+    "en": "Is there a pharmacy here?",
+    "ar": "هل توجد صيدلية هنا؟",
+    "pic": "💊",
+    "parts": [
+     [
+      "Is",
+      "v"
+     ],
+     [
+      "there",
+      "a"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "pharmacy",
+      "s"
+     ],
+     [
+      "here?",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "Are there any eggs?",
+    "ar": "هل يوجد بيض؟",
+    "pic": "🥚",
+    "parts": [
+     [
+      "Are",
+      "v"
+     ],
+     [
+      "there",
+      "a"
+     ],
+     [
+      "any",
+      "x"
+     ],
+     [
+      "eggs?",
+      "s"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "There are a book on the desk.",
+    "right": "There is a book on the desk.",
+    "why": "a book مفرد → There is."
+   },
+   {
+    "wrong": "There is three apples.",
+    "right": "There are three apples.",
+    "why": "three apples جمع → There are."
+   },
+   {
+    "wrong": "Is there any shops?",
+    "right": "Are there any shops?",
+    "why": "shops جمع → Are there."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "There ___ a clock on the wall.",
+    "a": "is",
+    "why": "a clock مفرد.",
+    "rule": "There is / There are",
+    "opts": [
+     "is",
+     "are"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "There ___ many cars in the street.",
+    "a": "are",
+    "why": "many cars جمع.",
+    "rule": "There is / There are",
+    "opts": [
+     "is",
+     "are"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ there a park in your city?",
+    "a": "Is",
+    "why": "a park مفرد.",
+    "rule": "There is / There are",
+    "opts": [
+     "Is",
+     "Are"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"There is a window in the kitchen.\"",
+    "a": [
+     "There isn't a window in the kitchen.",
+     "There is not a window in the kitchen.",
+     "There's no window in the kitchen."
+    ],
+    "why": "نضيف not بعد is.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"There are books in the bag.\"",
+    "a": [
+     "Are there books in the bag?",
+     "Are there any books in the bag?"
+    ],
+    "why": "نقلب: Are there.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "There",
+     "are",
+     "two",
+     "parks",
+     "in",
+     "my",
+     "city."
+    ],
+    "why": "There are + العدد + الجمع + المكان.",
+    "rule": "There is / There are"
+   }
+  ],
+  "pairs": [
+   [
+    "there is",
+    "يوجد (مفرد)"
+   ],
+   [
+    "there are",
+    "يوجد (جمع)"
+   ],
+   [
+    "wall",
+    "جدار"
+   ],
+   [
+    "kitchen",
+    "مطبخ"
+   ],
+   [
+    "pharmacy",
+    "صيدلية"
+   ],
+   [
+    "street",
+    "شارع"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "There ___ four rooms in our flat.",
+    "a": [
+     "are"
+    ],
+    "why": "four rooms جمع.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct question.",
+    "a": "Are there any chairs?",
+    "why": "chairs جمع → Are there any.",
+    "rule": "There is / There are",
+    "opts": [
+     "Is there any chairs?",
+     "Are there any chairs?",
+     "Are there a chair?"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "There",
+     "is",
+     "a",
+     "big",
+     "tree",
+     "in",
+     "the",
+     "garden."
+    ],
+    "why": "There is + a + الصفة + الاسم + المكان.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"There is two banks in the mall.\" is correct.",
+    "a": "False",
+    "why": "two banks جمع → There are.",
+    "rule": "There is / There are",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"There are a cat under the car.\"",
+    "a": [
+     "There is a cat under the car.",
+     "There's a cat under the car."
+    ],
+    "why": "a cat مفرد → There is.",
+    "rule": "There is / There are"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "There ___ a new student in our class.",
+    "a": [
+     "is",
+     "'s"
+    ],
+    "why": "a new student مفرد.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "There isn't any water.",
+    "why": "water اسم غير معدود يعامل كمفرد.",
+    "rule": "There is / There are",
+    "opts": [
+     "There aren't any water.",
+     "There isn't any water.",
+     "There not is water."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Are",
+     "there",
+     "any",
+     "shops",
+     "near",
+     "your",
+     "house?"
+    ],
+    "why": "Are there any + الجمع + المكان؟",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"There are many palm trees in Al-Ahsa.\" is correct.",
+    "a": "True",
+    "why": "palm trees جمع → There are.",
+    "rule": "There is / There are",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Is there many people here?\"",
+    "a": [
+     "Are there many people here?"
+    ],
+    "why": "people جمع → Are there.",
+    "rule": "There is / There are"
+   }
+  ],
+  "exit": {
+   "q": "Describe your classroom in two sentences using there is / there are. (صفي فصلك بجملتين)",
+   "model": "There is a big board. There are twenty desks."
+  }
+ },
+ {
+  "id": "L3-09",
+  "lvl": 3,
+  "n": 9,
+  "title": "Prepositions",
+  "titleAr": "حروف الجر",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام حروف الجر للمكان والزمان (in, on, under, next to, at) بشكل صحيح.",
+  "warm": "أين هاتفك الآن؟ على الطاولة؟ في الحقيبة؟ تحت الكتاب؟",
+  "explain": "حروف الجر تحدد مكان الشيء أو زمانه.\nin = في (داخل): The pen is in the bag.\non = على (فوق وملامس): The book is on the desk.\nunder = تحت، next to = بجانب، between = بين.\nللزمن: in + شهر/سنة (in May)، on + يوم (on Sunday)، at + ساعة (at 7 o'clock).\nat + مكان محدد: at school, at home.",
+  "simple": "تخيّلي صندوقًا: داخله in، فوقه on، تحته under، بجانبه next to. وللوقت: الأكبر in، اليوم on، الساعة at.",
+  "examples": [
+   {
+    "en": "The keys are in my bag.",
+    "ar": "المفاتيح في حقيبتي.",
+    "pic": "🔑",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "keys",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "bag.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "The cat is under the table.",
+    "ar": "القطة تحت الطاولة.",
+    "pic": "🐈",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "cat",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "under",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "table.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "My school is next to the hospital.",
+    "ar": "مدرستي بجانب المستشفى.",
+    "pic": "🏥",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "school",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "next",
+      "x"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "hospital.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We go to school on Sunday.",
+    "ar": "نذهب إلى المدرسة يوم الأحد.",
+    "pic": "📅",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "go",
+      "v"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "school",
+      "o"
+     ],
+     [
+      "on",
+      "x"
+     ],
+     [
+      "Sunday.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "The class starts at seven.",
+    "ar": "تبدأ الحصة الساعة السابعة.",
+    "pic": "⏰",
+    "parts": [
+     [
+      "The",
+      "x"
+     ],
+     [
+      "class",
+      "s"
+     ],
+     [
+      "starts",
+      "v"
+     ],
+     [
+      "at",
+      "x"
+     ],
+     [
+      "seven.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The book is in the table.",
+    "right": "The book is on the table.",
+    "why": "الكتاب فوق الطاولة وليس داخلها → on."
+   },
+   {
+    "wrong": "I wake up in 6 o'clock.",
+    "right": "I wake up at 6 o'clock.",
+    "why": "مع الساعة نستخدم at."
+   },
+   {
+    "wrong": "My birthday is on March.",
+    "right": "My birthday is in March.",
+    "why": "مع الشهور نستخدم in."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The water is ___ the bottle.",
+    "a": "in",
+    "why": "الماء داخل الزجاجة → in.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "in",
+     "on",
+     "under"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The picture is ___ the wall.",
+    "a": "on",
+    "why": "الصورة ملتصقة بسطح الجدار → on.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "in",
+     "on",
+     "under"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The shoes are ___ the bed.",
+    "a": "under",
+    "why": "الحذاء تحت السرير → under.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "on",
+     "under",
+     "at"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Eid is in Monday this year.\"",
+    "a": "in",
+    "why": "مع الأيام نستخدم on.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "Eid",
+     "is",
+     "in",
+     "Monday"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"I study in home every day.\"",
+    "a": [
+     "I study at home every day."
+    ],
+    "why": "نقول at home.",
+    "rule": "حروف الجر للمكان"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The bank is ___ the school and the park. (بين)",
+    "a": [
+     "between"
+    ],
+    "why": "between = بين شيئين.",
+    "rule": "حروف الجر للمكان"
+   }
+  ],
+  "pairs": [
+   [
+    "in",
+    "في / داخل"
+   ],
+   [
+    "on",
+    "على"
+   ],
+   [
+    "under",
+    "تحت"
+   ],
+   [
+    "next to",
+    "بجانب"
+   ],
+   [
+    "between",
+    "بين"
+   ],
+   [
+    "at",
+    "في (وقت أو مكان محدد)"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My sister was born ___ 2010.",
+    "a": [
+     "in"
+    ],
+    "why": "مع السنوات نستخدم in.",
+    "rule": "حروف الجر للمكان"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The lamp is ___ the sofa. (بجانب)",
+    "a": "next to",
+    "why": "next to = بجانب.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "under",
+     "next to",
+     "in"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "The",
+     "phone",
+     "is",
+     "on",
+     "the",
+     "desk."
+    ],
+    "why": "الفاعل + is + on + المكان.",
+    "rule": "حروف الجر للمكان"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"We have a holiday on Thursday.\" is correct.",
+    "a": "True",
+    "why": "مع الأيام نستخدم on.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"The meeting is on 10 o'clock.\"",
+    "a": [
+     "The meeting is at 10 o'clock.",
+     "The meeting is at 10."
+    ],
+    "why": "مع الساعة نستخدم at.",
+    "rule": "حروف الجر للمكان"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Ramadan is ___ March this year.",
+    "a": [
+     "in"
+    ],
+    "why": "مع الشهور نستخدم in.",
+    "rule": "حروف الجر للمكان"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The ball is ___ the box. (تحت)",
+    "a": "under",
+    "why": "under = تحت.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "under",
+     "on",
+     "between"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "father",
+     "is",
+     "at",
+     "work",
+     "now."
+    ],
+    "why": "نقول at work.",
+    "rule": "حروف الجر للمكان"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The milk is on the fridge.\" means the milk is inside the fridge.",
+    "a": "False",
+    "why": "داخل الثلاجة = in the fridge.",
+    "rule": "حروف الجر للمكان",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"I sleep in 10 p.m.\"",
+    "a": [
+     "I sleep at 10 p.m.",
+     "I sleep at 10 pm."
+    ],
+    "why": "مع الساعة نستخدم at.",
+    "rule": "حروف الجر للمكان"
+   }
+  ],
+  "exit": {
+   "q": "Write where your bag is now. (اكتبي أين حقيبتك الآن)",
+   "model": "My bag is under my desk."
+  }
+ },
+ {
+  "id": "L3-10",
+  "lvl": 3,
+  "n": 10,
+  "title": "Can and Can't",
+  "titleAr": "القدرة: can و can't",
+  "skill": "grammar",
+  "goal": "أن تتمكني من التعبير عن القدرة وعدمها باستخدام can و can't والسؤال بـ Can.",
+  "warm": "ماذا تستطيعين أن تفعلي؟ الطبخ؟ الرسم؟ السباحة؟ لنتحدث عن مهاراتك!",
+  "explain": "can = يستطيع، و can't (cannot) = لا يستطيع.\nالصيغة: الفاعل + can + الفعل الأساسي → She can cook.\ncan لا تتغير مع أي فاعل: I can / He can / They can.\nبعد can لا نضيف s ولا to: He can swim (وليس swims أو to swim).\nالسؤال: Can + الفاعل + الفعل؟ → Can you draw?\nالإجابة: Yes, I can. / No, I can't.",
+  "simple": "can مثل كلمة \"أستطيع\": ثابتة دائمًا، وبعدها الفعل \"عاريًا\" بدون إضافات. وللسؤال ضعي Can في البداية.",
+  "examples": [
+   {
+    "en": "I can speak English.",
+    "ar": "أستطيع التحدث بالإنجليزية.",
+    "pic": "🗣️",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "can",
+      "a"
+     ],
+     [
+      "speak",
+      "v"
+     ],
+     [
+      "English.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She can draw very well.",
+    "ar": "هي تستطيع الرسم جيدًا جدًا.",
+    "pic": "🎨",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "can",
+      "a"
+     ],
+     [
+      "draw",
+      "v"
+     ],
+     [
+      "very",
+      "x"
+     ],
+     [
+      "well.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "My brother can't swim.",
+    "ar": "أخي لا يستطيع السباحة.",
+    "pic": "🏊",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "brother",
+      "s"
+     ],
+     [
+      "can't",
+      "a"
+     ],
+     [
+      "swim.",
+      "v"
+     ]
+    ]
+   },
+   {
+    "en": "Can you cook kabsa?",
+    "ar": "هل تستطيعين طبخ الكبسة؟",
+    "pic": "🍛",
+    "parts": [
+     [
+      "Can",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "cook",
+      "v"
+     ],
+     [
+      "kabsa?",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We can help you.",
+    "ar": "نستطيع مساعدتك.",
+    "pic": "🤝",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "can",
+      "a"
+     ],
+     [
+      "help",
+      "v"
+     ],
+     [
+      "you.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She can sings.",
+    "right": "She can sing.",
+    "why": "بعد can يأتي الفعل بدون s."
+   },
+   {
+    "wrong": "I can to read.",
+    "right": "I can read.",
+    "why": "لا نضع to بعد can."
+   },
+   {
+    "wrong": "Do you can swim?",
+    "right": "Can you swim?",
+    "why": "لا نستخدم do مع can؛ نبدأ السؤال بـ Can."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Fish ___ swim.",
+    "a": "can",
+    "why": "السمك يستطيع السباحة.",
+    "rule": "can و can't",
+    "opts": [
+     "can",
+     "can't"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "A baby ___ drive a car.",
+    "a": "can't",
+    "why": "الطفل لا يستطيع القيادة.",
+    "rule": "can و can't",
+    "opts": [
+     "can",
+     "can't"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She can ___ Arabic and English.",
+    "a": "speak",
+    "why": "بعد can الفعل الأساسي بدون إضافات.",
+    "rule": "can و can't",
+    "opts": [
+     "speak",
+     "speaks",
+     "to speak"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"He can ride a bike.\"",
+    "a": [
+     "He can't ride a bike.",
+     "He cannot ride a bike."
+    ],
+    "why": "نستخدم can't أو cannot.",
+    "rule": "can و can't"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"You can use a computer.\"",
+    "a": [
+     "Can you use a computer?"
+    ],
+    "why": "نبدأ بـ Can ثم الفاعل.",
+    "rule": "can و can't"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My mother can makes delicious cakes.\"",
+    "a": "makes",
+    "why": "بعد can نستخدم make بدون s.",
+    "rule": "can و can't",
+    "opts": [
+     "My mother",
+     "can",
+     "makes",
+     "delicious cakes"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "can",
+    "يستطيع"
+   ],
+   [
+    "can't",
+    "لا يستطيع"
+   ],
+   [
+    "swim",
+    "يسبح"
+   ],
+   [
+    "draw",
+    "يرسم"
+   ],
+   [
+    "cook",
+    "يطبخ"
+   ],
+   [
+    "ride a bike",
+    "يركب دراجة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Birds ___ fly, but cats can't.",
+    "a": [
+     "can"
+    ],
+    "why": "الطيور تستطيع الطيران.",
+    "rule": "can و can't"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ you help me, please?",
+    "a": "Can",
+    "why": "لطلب المساعدة نستخدم Can.",
+    "rule": "can و can't",
+    "opts": [
+     "Do",
+     "Can",
+     "Are"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "can",
+     "read",
+     "English",
+     "stories."
+    ],
+    "why": "الفاعل + can + الفعل + المفعول.",
+    "rule": "can و can't"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"He can to play football.\" is correct.",
+    "a": "False",
+    "why": "لا نضع to بعد can.",
+    "rule": "can و can't",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She cans write well.\"",
+    "a": [
+     "She can write well."
+    ],
+    "why": "can لا تأخذ s أبدًا.",
+    "rule": "can و can't"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ see the board. It's too far! (لا أستطيع)",
+    "a": [
+     "can't",
+     "cannot",
+     "can not"
+    ],
+    "why": "نفي القدرة = can't.",
+    "rule": "can و can't"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Can your sister cook? — Yes, she ___.",
+    "a": "can",
+    "why": "نجيب بالفعل نفسه: Yes, she can.",
+    "rule": "can و can't",
+    "opts": [
+     "can",
+     "does",
+     "is"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "grandfather",
+     "can't",
+     "use",
+     "a",
+     "smartphone."
+    ],
+    "why": "الفاعل + can't + الفعل + المفعول.",
+    "rule": "can و can't"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Can you speak French?\" is correct.",
+    "a": "True",
+    "why": "Can + الفاعل + الفعل الأساسي.",
+    "rule": "can و can't",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Do she can draw?\"",
+    "a": [
+     "Can she draw?"
+    ],
+    "why": "نبدأ السؤال بـ Can مباشرة.",
+    "rule": "can و can't"
+   }
+  ],
+  "exit": {
+   "q": "Write one thing you can do and one thing you can't do. (اكتبي شيئًا تستطيعينه وشيئًا لا تستطيعينه)",
+   "model": "I can cook pasta. I can't swim."
+  }
+ },
+ {
+  "id": "L3-11",
+  "lvl": 3,
+  "n": 11,
+  "title": "Basic Sentence Structure",
+  "titleAr": "بناء الجملة الأساسية",
+  "skill": "grammar",
+  "goal": "أن تتمكني من بناء جمل إنجليزية صحيحة بترتيب: الفاعل + الفعل + المفعول + المكان/الزمان.",
+  "warm": "في العربية نقول \"تشرب سارة الحليب\" أو \"سارة تشرب الحليب\". هل الإنجليزية مرنة بالقدر نفسه؟",
+  "explain": "الجملة الإنجليزية لها ترتيب ثابت تقريبًا.\nالفاعل (Subject) + الفعل (Verb) + المفعول (Object): Sara drinks milk.\nثم المكان ثم الزمان: Sara drinks milk at home every morning.\nالصفة تأتي قبل الاسم: a red car (وليس a car red).\nكل جملة تحتاج فاعلًا وفعلًا: It is hot (وليس Is hot).\nتبدأ الجملة بحرف كبير وتنتهي بنقطة أو علامة استفهام.",
+  "simple": "تذكّري الرمز S-V-O-P-T: من؟ يفعل ماذا؟ بماذا؟ أين؟ متى؟ وضعي الصفة دائمًا قبل الاسم.",
+  "examples": [
+   {
+    "en": "Sara drinks milk.",
+    "ar": "سارة تشرب الحليب.",
+    "pic": "🥛",
+    "parts": [
+     [
+      "Sara",
+      "s"
+     ],
+     [
+      "drinks",
+      "v"
+     ],
+     [
+      "milk.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "I read books at night.",
+    "ar": "أقرأ الكتب في الليل.",
+    "pic": "📚",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "read",
+      "v"
+     ],
+     [
+      "books",
+      "o"
+     ],
+     [
+      "at",
+      "x"
+     ],
+     [
+      "night.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "My mother makes Arabic coffee.",
+    "ar": "أمي تعد القهوة العربية.",
+    "pic": "☕",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "mother",
+      "s"
+     ],
+     [
+      "makes",
+      "v"
+     ],
+     [
+      "Arabic",
+      "x"
+     ],
+     [
+      "coffee.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We visit our grandparents on Friday.",
+    "ar": "نزور أجدادنا يوم الجمعة.",
+    "pic": "👵",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "visit",
+      "v"
+     ],
+     [
+      "our",
+      "x"
+     ],
+     [
+      "grandparents",
+      "o"
+     ],
+     [
+      "on",
+      "x"
+     ],
+     [
+      "Friday.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She has a red bag.",
+    "ar": "لديها حقيبة حمراء.",
+    "pic": "👜",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "has",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "red",
+      "x"
+     ],
+     [
+      "bag.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I have a car white.",
+    "right": "I have a white car.",
+    "why": "الصفة تأتي قبل الاسم في الإنجليزية."
+   },
+   {
+    "wrong": "Is very hot today.",
+    "right": "It is very hot today.",
+    "why": "كل جملة تحتاج فاعلًا؛ نضيف It."
+   },
+   {
+    "wrong": "Plays my sister tennis.",
+    "right": "My sister plays tennis.",
+    "why": "الفاعل يأتي قبل الفعل."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct order.",
+    "a": "Huda likes tea.",
+    "why": "الفاعل + الفعل + المفعول.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "Likes Huda tea.",
+     "Huda likes tea.",
+     "Tea likes Huda."
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct phrase.",
+    "a": "a big house",
+    "why": "الصفة قبل الاسم.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "a house big",
+     "a big house",
+     "big a house"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "eat",
+     "breakfast",
+     "at",
+     "home."
+    ],
+    "why": "الفاعل + الفعل + المفعول + المكان.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"She wears a dress beautiful.\"",
+    "a": "beautiful",
+    "why": "الصفة يجب أن تأتي قبل الاسم: a beautiful dress.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "She",
+     "wears",
+     "a dress",
+     "beautiful"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Is cold in winter.\"",
+    "a": [
+     "It is cold in winter.",
+     "It's cold in winter."
+    ],
+    "why": "نضيف الفاعل It.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write a sentence: Subject + Verb + Object about your morning. (اكتبي جملة عن صباحك)",
+    "a": [
+     "I drink tea.",
+     "I eat breakfast.",
+     "I drink milk.",
+     "I drink coffee.",
+     "I eat eggs.",
+     "I wash my face.",
+     "I brush my teeth.",
+     "I drink water.",
+     "I eat bread.",
+     "I wear my uniform."
+    ],
+    "why": "أي جملة بترتيب فاعل + فعل + مفعول صحيحة، مثل: I drink tea.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   }
+  ],
+  "pairs": [
+   [
+    "subject",
+    "الفاعل"
+   ],
+   [
+    "verb",
+    "الفعل"
+   ],
+   [
+    "object",
+    "المفعول به"
+   ],
+   [
+    "place",
+    "المكان"
+   ],
+   [
+    "time",
+    "الزمان"
+   ],
+   [
+    "adjective",
+    "الصفة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "father",
+     "drives",
+     "a",
+     "black",
+     "car."
+    ],
+    "why": "الفاعل + الفعل + a + الصفة + الاسم.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "___ is sunny today. (الفاعل)",
+    "a": [
+     "It"
+    ],
+    "why": "الجملة تحتاج فاعلًا: It.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "We study English at school.",
+    "why": "فاعل + فعل + مفعول + مكان.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "We study English at school.",
+     "We English study at school.",
+     "At school study we English."
+    ]
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I like food spicy.\" has the correct order.",
+    "a": "False",
+    "why": "الصفة قبل الاسم: I like spicy food.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Coffee drinks my mother.\"",
+    "a": [
+     "My mother drinks coffee."
+    ],
+    "why": "الفاعل my mother قبل الفعل.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "The",
+     "students",
+     "read",
+     "stories",
+     "in",
+     "class."
+    ],
+    "why": "فاعل + فعل + مفعول + مكان.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My sister ___ a nice voice. (has/have)",
+    "a": [
+     "has"
+    ],
+    "why": "My sister = She → has.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "She has a new phone.",
+    "why": "فاعل + فعل + صفة + اسم.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "She a new phone has.",
+     "She has a new phone.",
+     "Has she a phone new."
+    ]
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"We play volleyball on Monday.\" has the correct order.",
+    "a": "True",
+    "why": "فاعل + فعل + مفعول + زمان.",
+    "rule": "ترتيب الجملة الإنجليزية",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She has eyes brown.\"",
+    "a": [
+     "She has brown eyes."
+    ],
+    "why": "الصفة brown قبل الاسم eyes.",
+    "rule": "ترتيب الجملة الإنجليزية"
+   }
+  ],
+  "exit": {
+   "q": "Write a full sentence with subject, verb, object, place and time. (اكتبي جملة كاملة)",
+   "model": "I read stories in my room every night."
+  }
+ },
+ {
+  "id": "L3-12",
+  "lvl": 3,
+  "n": 12,
+  "title": "Review and Assessment",
+  "titleAr": "مراجعة وتقويم",
+  "skill": "mixed",
+  "goal": "أن تتمكني من تطبيق قواعد بناء الجمل (الضمائر، فعل الكون، أدوات التعريف، الجمع، have/has، there is/are، حروف الجر، can) في مواقف متنوعة.",
+  "warm": "وصلتِ إلى نهاية المستوى الثالث! لنرَ كم أصبحتِ قادرة على بناء جمل إنجليزية صحيحة.",
+  "explain": "تذكّري: I am / He-She-It is / You-We-They are.\na + صوت ساكن، an + صوت متحرك، the للمعروف.\nالجمع غالبًا بإضافة s أو es، وهناك جموع شاذة مثل children.\nhas مع He/She/It، و have مع الباقي.\nThere is + مفرد، There are + جمع.\ncan + فعل أساسي، والترتيب: فاعل + فعل + مفعول + مكان + زمان.",
+  "simple": "قبل أن تكتبي أي جملة اسألي: من الفاعل؟ مفرد أم جمع؟ ثم اختاري الفعل المناسب له (is/are، has/have) وضعي الكلمات بالترتيب.",
+  "examples": [
+   {
+    "en": "She is my classmate.",
+    "ar": "هي زميلتي في الفصل.",
+    "pic": "👭",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "classmate.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "There are two oranges on the table.",
+    "ar": "يوجد برتقالتان على الطاولة.",
+    "pic": "🍊",
+    "parts": [
+     [
+      "There",
+      "a"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "two",
+      "x"
+     ],
+     [
+      "oranges",
+      "s"
+     ],
+     [
+      "on",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "table.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "My brother has an old car.",
+    "ar": "لدى أخي سيارة قديمة.",
+    "pic": "🚙",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "brother",
+      "s"
+     ],
+     [
+      "has",
+      "v"
+     ],
+     [
+      "an",
+      "x"
+     ],
+     [
+      "old",
+      "x"
+     ],
+     [
+      "car.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "These are our new books.",
+    "ar": "هذه كتبنا الجديدة.",
+    "pic": "📚",
+    "parts": [
+     [
+      "These",
+      "s"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "our",
+      "x"
+     ],
+     [
+      "new",
+      "x"
+     ],
+     [
+      "books.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "I can make a cake.",
+    "ar": "أستطيع صنع كعكة.",
+    "pic": "🎂",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "can",
+      "a"
+     ],
+     [
+      "make",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "cake.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "There is three girls in the room.",
+    "right": "There are three girls in the room.",
+    "why": "three girls جمع → There are."
+   },
+   {
+    "wrong": "He have a umbrella.",
+    "right": "He has an umbrella.",
+    "why": "He → has، و umbrella تبدأ بصوت متحرك → an."
+   },
+   {
+    "wrong": "This are my cousins.",
+    "right": "These are my cousins.",
+    "why": "cousins جمع → These."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My friends ___ at the mall.",
+    "a": "are",
+    "why": "friends جمع → are.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "is",
+     "am",
+     "are"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I have ___ idea!",
+    "a": "an",
+    "why": "idea تبدأ بصوت متحرك.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "a",
+     "an",
+     "the"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Hessa is kind. ___ sister is kind too.",
+    "a": "Her",
+    "why": "حصة أنثى → Her.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "His",
+     "Her",
+     "Their"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My sister can speaks English.\"",
+    "a": "speaks",
+    "why": "بعد can نستخدم الفعل الأساسي speak.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "My sister",
+     "can",
+     "speaks",
+     "English"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"There are chairs in the hall.\"",
+    "a": [
+     "There aren't any chairs in the hall.",
+     "There are not any chairs in the hall.",
+     "There aren't chairs in the hall.",
+     "There are not chairs in the hall.",
+     "There are no chairs in the hall."
+    ],
+    "why": "نضيف not بعد are، ويمكن إضافة any.",
+    "rule": "مراجعة المستوى الثالث"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write a sentence about your house using \"There is\" or \"There are\". (اكتبي جملة عن منزلك)",
+    "a": [
+     "There is a kitchen in my house.",
+     "There are three bedrooms in my house.",
+     "There is a garden in my house.",
+     "There are two bathrooms in my house.",
+     "There is a big living room in my house.",
+     "There are four rooms in my house.",
+     "There is a small garden.",
+     "There are many rooms in my house."
+    ],
+    "why": "نبدأ بـ There is للمفرد أو There are للجمع ثم الاسم ثم المكان.",
+    "rule": "مراجعة المستوى الثالث"
+   }
+  ],
+  "pairs": [
+   [
+    "am / is / are",
+    "فعل الكون"
+   ],
+   [
+    "have / has",
+    "يملك"
+   ],
+   [
+    "there is",
+    "يوجد"
+   ],
+   [
+    "can",
+    "يستطيع"
+   ],
+   [
+    "these",
+    "هؤلاء (قريب)"
+   ],
+   [
+    "between",
+    "بين"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My grandmother ___ ten grandchildren.",
+    "a": [
+     "has"
+    ],
+    "why": "الجدة = She → has.",
+    "rule": "مراجعة المستوى الثالث"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "Those are my shoes.",
+    "why": "shoes جمع → Those are.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "Those is my shoes.",
+     "Those are my shoes.",
+     "That are my shoes."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "There",
+     "is",
+     "a",
+     "pharmacy",
+     "next",
+     "to",
+     "the",
+     "bank."
+    ],
+    "why": "There is + a + الاسم + next to + المكان.",
+    "rule": "مراجعة المستوى الثالث"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"They can plays basketball.\" is correct.",
+    "a": "False",
+    "why": "بعد can نستخدم play.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"She is a nurse.\"",
+    "a": [
+     "Is she a nurse?"
+    ],
+    "why": "نقدّم is على الفاعل.",
+    "rule": "مراجعة المستوى الثالث"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "We ___ from the Northern Borders.",
+    "a": [
+     "are",
+     "'re"
+    ],
+    "why": "We → are.",
+    "rule": "مراجعة المستوى الثالث"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "I have two children.",
+    "why": "جمع child = children.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "I have two childs.",
+     "I have two children.",
+     "I have two child."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Our",
+     "classroom",
+     "is",
+     "on",
+     "the",
+     "second",
+     "floor."
+    ],
+    "why": "Our + الاسم + is + on + المكان.",
+    "rule": "مراجعة المستوى الثالث"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The meeting is at 9 o'clock on Sunday.\" is correct.",
+    "a": "True",
+    "why": "at مع الساعة و on مع اليوم.",
+    "rule": "مراجعة المستوى الثالث",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He is a engineer and he have a car.\"",
+    "a": [
+     "He is an engineer and he has a car."
+    ],
+    "why": "an engineer لأنها تبدأ بصوت متحرك، و He → has.",
+    "rule": "مراجعة المستوى الثالث"
+   }
+  ],
+  "exit": {
+   "q": "Write 3 sentences describing your bedroom (there is/are, prepositions, have). (صفي غرفتك بثلاث جمل)",
+   "model": "There is a bed in my room. My bag is on the chair. I have a small desk."
+  }
+ },
+ {
+  "id": "L4-01",
+  "lvl": 4,
+  "n": 1,
+  "title": "Present Simple",
+  "titleAr": "المضارع البسيط",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام المضارع البسيط للتعبير عن العادات والحقائق اليومية مع إضافة s للمفرد الغائب.",
+  "warm": "ماذا تفعلين كل صباح قبل المدرسة؟ هذه عادات، ولها زمن خاص في الإنجليزية!",
+  "explain": "نستخدم المضارع البسيط للعادات والروتين والحقائق.\nI / You / We / They + الفعل الأساسي → I wake up at six.\nHe / She / It + الفعل + s → She wakes up at six.\nنضيف es بعد ch, sh, s, x, o: watch → watches, go → goes.\nساكن + y → ies: study → studies.\nكلمات دالة: every day, always, usually, on Fridays.",
+  "simple": "تخيّلي أن he و she و it يحبّون حرف s، فيأخذونه دائمًا في آخر الفعل: she reads، he plays، it rains.",
+  "examples": [
+   {
+    "en": "I go to school by bus.",
+    "ar": "أذهب إلى المدرسة بالحافلة.",
+    "pic": "🚌",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "go",
+      "v"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "school",
+      "o"
+     ],
+     [
+      "by",
+      "x"
+     ],
+     [
+      "bus.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She studies every evening.",
+    "ar": "هي تذاكر كل مساء.",
+    "pic": "📖",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "studies",
+      "v"
+     ],
+     [
+      "every",
+      "x"
+     ],
+     [
+      "evening.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "My father drinks coffee after Fajr.",
+    "ar": "أبي يشرب القهوة بعد الفجر.",
+    "pic": "☕",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "father",
+      "s"
+     ],
+     [
+      "drinks",
+      "v"
+     ],
+     [
+      "coffee",
+      "o"
+     ],
+     [
+      "after",
+      "x"
+     ],
+     [
+      "Fajr.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Water boils at 100 degrees.",
+    "ar": "يغلي الماء عند 100 درجة.",
+    "pic": "💧",
+    "parts": [
+     [
+      "Water",
+      "s"
+     ],
+     [
+      "boils",
+      "v"
+     ],
+     [
+      "at",
+      "x"
+     ],
+     [
+      "100",
+      "x"
+     ],
+     [
+      "degrees.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We visit our aunt on Fridays.",
+    "ar": "نزور خالتنا أيام الجمعة.",
+    "pic": "👩",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "visit",
+      "v"
+     ],
+     [
+      "our",
+      "x"
+     ],
+     [
+      "aunt",
+      "o"
+     ],
+     [
+      "on",
+      "x"
+     ],
+     [
+      "Fridays.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She go to school every day.",
+    "right": "She goes to school every day.",
+    "why": "مع She نضيف es إلى go."
+   },
+   {
+    "wrong": "He studys English.",
+    "right": "He studies English.",
+    "why": "study تنتهي بساكن + y → studies."
+   },
+   {
+    "wrong": "They plays volleyball.",
+    "right": "They play volleyball.",
+    "why": "مع They لا نضيف s."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My sister ___ TV in the evening.",
+    "a": "watches",
+    "why": "My sister = She، و watch تنتهي بـ ch → watches.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "watch",
+     "watches",
+     "watchs"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I ___ breakfast at 6:30.",
+    "a": "eat",
+    "why": "مع I لا نضيف s.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "eat",
+     "eats"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The sun ___ in the east.",
+    "a": "rises",
+    "why": "The sun = It → rises.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "rise",
+     "rises"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My brother work in a hospital.\"",
+    "a": "work",
+    "why": "My brother = He → works.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "My brother",
+     "work",
+     "in",
+     "a hospital"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She fly to Jeddah every summer.\"",
+    "a": [
+     "She flies to Jeddah every summer."
+    ],
+    "why": "fly تنتهي بساكن + y → flies.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "mother",
+     "cooks",
+     "lunch",
+     "every",
+     "day."
+    ],
+    "why": "الفاعل + الفعل + s + المفعول + الزمن.",
+    "rule": "المضارع البسيط"
+   }
+  ],
+  "pairs": [
+   [
+    "wake up",
+    "يستيقظ"
+   ],
+   [
+    "go",
+    "يذهب"
+   ],
+   [
+    "study",
+    "يذاكر"
+   ],
+   [
+    "every day",
+    "كل يوم"
+   ],
+   [
+    "watch",
+    "يشاهد"
+   ],
+   [
+    "visit",
+    "يزور"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Hind ___ her room every Saturday. (clean)",
+    "a": [
+     "cleans"
+    ],
+    "why": "Hind = She → cleans.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "We ___ in Arar.",
+    "a": "live",
+    "why": "مع We لا نضيف s.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "live",
+     "lives",
+     "living"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "He",
+     "reads",
+     "the",
+     "Quran",
+     "after",
+     "Fajr."
+    ],
+    "why": "الفاعل + الفعل + s + المفعول + الزمن.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"My cat sleep all day.\" is correct.",
+    "a": "False",
+    "why": "My cat = It → sleeps.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She wash the dishes after dinner.\"",
+    "a": [
+     "She washes the dishes after dinner."
+    ],
+    "why": "wash تنتهي بـ sh → washes.",
+    "rule": "المضارع البسيط"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My uncle ___ a big farm. (have)",
+    "a": [
+     "has"
+    ],
+    "why": "مع He يتحول have إلى has.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The students ___ the national anthem every morning.",
+    "a": "sing",
+    "why": "students جمع → الفعل بدون s.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "sing",
+     "sings",
+     "singing"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "usually",
+     "walk",
+     "to",
+     "school."
+    ],
+    "why": "الفاعل + الظرف + الفعل + المكان.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"It rains a lot in Abha.\" is correct.",
+    "a": "True",
+    "why": "It → rains.",
+    "rule": "المضارع البسيط",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"My friend go to the gym.\"",
+    "a": [
+     "My friend goes to the gym."
+    ],
+    "why": "My friend = She → goes.",
+    "rule": "المضارع البسيط"
+   }
+  ],
+  "exit": {
+   "q": "Write two sentences about the daily routine of a family member. (اكتبي جملتين عن روتين أحد أفراد عائلتك)",
+   "model": "My mother wakes up at 5. She makes breakfast for us."
+  }
+ },
+ {
+  "id": "L4-02",
+  "lvl": 4,
+  "n": 2,
+  "title": "Do and Does",
+  "titleAr": "النفي والسؤال بـ do و does",
+  "skill": "grammar",
+  "goal": "أن تتمكني من تكوين النفي والسؤال في المضارع البسيط باستخدام do/does و don't/doesn't.",
+  "warm": "كيف تسألين صديقتك: \"هل تحبين الشوكولاتة؟\" بالإنجليزية؟",
+  "explain": "في المضارع البسيط نحتاج فعلًا مساعدًا للنفي والسؤال.\nI / You / We / They → do / don't: I don't like tea.\nHe / She / It → does / doesn't: She doesn't like tea.\nبعد does و doesn't نحذف s من الفعل: She doesn't play (وليس plays).\nالسؤال: Do you like coffee? / Does he live here?\nالإجابة القصيرة: Yes, I do. / No, she doesn't.",
+  "simple": "does \"تسرق\" حرف s من الفعل وتأخذه لنفسها: She plays → Does she play? فلا يبقى s إلا مع does.",
+  "examples": [
+   {
+    "en": "I don't like fast food.",
+    "ar": "لا أحب الوجبات السريعة.",
+    "pic": "🍔",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "don't",
+      "a"
+     ],
+     [
+      "like",
+      "v"
+     ],
+     [
+      "fast",
+      "x"
+     ],
+     [
+      "food.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She doesn't drink coffee.",
+    "ar": "هي لا تشرب القهوة.",
+    "pic": "☕",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "doesn't",
+      "a"
+     ],
+     [
+      "drink",
+      "v"
+     ],
+     [
+      "coffee.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Do you speak English?",
+    "ar": "هل تتحدثين الإنجليزية؟",
+    "pic": "🗣️",
+    "parts": [
+     [
+      "Do",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "speak",
+      "v"
+     ],
+     [
+      "English?",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Does your father work in Arar?",
+    "ar": "هل يعمل والدك في عرعر؟",
+    "pic": "👨‍💼",
+    "parts": [
+     [
+      "Does",
+      "a"
+     ],
+     [
+      "your",
+      "x"
+     ],
+     [
+      "father",
+      "s"
+     ],
+     [
+      "work",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "Arar?",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Where do they live?",
+    "ar": "أين يسكنون؟",
+    "pic": "🏠",
+    "parts": [
+     [
+      "Where",
+      "x"
+     ],
+     [
+      "do",
+      "a"
+     ],
+     [
+      "they",
+      "s"
+     ],
+     [
+      "live?",
+      "v"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She don't like math.",
+    "right": "She doesn't like math.",
+    "why": "مع She نستخدم doesn't."
+   },
+   {
+    "wrong": "Does he plays football?",
+    "right": "Does he play football?",
+    "why": "بعد Does نحذف s من الفعل."
+   },
+   {
+    "wrong": "You like pizza?",
+    "right": "Do you like pizza?",
+    "why": "السؤال يحتاج Do في البداية."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ you have a sister?",
+    "a": "Do",
+    "why": "مع you نستخدم Do.",
+    "rule": "do و does",
+    "opts": [
+     "Do",
+     "Does"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "He ___ eat fish.",
+    "a": "doesn't",
+    "why": "مع He نستخدم doesn't.",
+    "rule": "do و does",
+    "opts": [
+     "don't",
+     "doesn't"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Does she ___ in Riyadh?",
+    "a": "live",
+    "why": "بعد Does نستخدم الفعل بدون s.",
+    "rule": "do و does",
+    "opts": [
+     "live",
+     "lives",
+     "living"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"My sister watches cartoons.\"",
+    "a": [
+     "My sister doesn't watch cartoons.",
+     "My sister does not watch cartoons."
+    ],
+    "why": "نضيف doesn't ونحذف es من watches.",
+    "rule": "do و does"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"They study at night.\"",
+    "a": [
+     "Do they study at night?"
+    ],
+    "why": "مع They نبدأ بـ Do والفعل كما هو.",
+    "rule": "do و does"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Do your brother like camels?\"",
+    "a": "Do",
+    "why": "your brother = he → Does.",
+    "rule": "do و does",
+    "opts": [
+     "Do",
+     "your brother",
+     "like",
+     "camels"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "do",
+    "فعل مساعد (I/you/we/they)"
+   ],
+   [
+    "does",
+    "فعل مساعد (he/she/it)"
+   ],
+   [
+    "don't",
+    "لا (نفي)"
+   ],
+   [
+    "doesn't",
+    "لا (نفي للمفرد الغائب)"
+   ],
+   [
+    "like",
+    "يحب"
+   ],
+   [
+    "live",
+    "يسكن"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "___ your mother work? — Yes, she does.",
+    "a": [
+     "Does"
+    ],
+    "why": "your mother = she → Does.",
+    "rule": "do و does"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "We ___ go to school on Friday.",
+    "a": "don't",
+    "why": "مع We نستخدم don't.",
+    "rule": "do و does",
+    "opts": [
+     "don't",
+     "doesn't"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Does",
+     "she",
+     "like",
+     "reading",
+     "stories?"
+    ],
+    "why": "Does + الفاعل + الفعل الأساسي + المفعول؟",
+    "rule": "do و does"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"He doesn't likes milk.\" is correct.",
+    "a": "False",
+    "why": "بعد doesn't نستخدم like بدون s.",
+    "rule": "do و does",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"Your sister speaks French.\"",
+    "a": [
+     "Does your sister speak French?"
+    ],
+    "why": "Does + الفاعل + speak (بدون s).",
+    "rule": "do و does"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ eat meat. I am vegetarian. (لا)",
+    "a": [
+     "don't",
+     "do not"
+    ],
+    "why": "مع I نستخدم don't.",
+    "rule": "do و does"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ the shop open on Friday morning?",
+    "a": "Does",
+    "why": "the shop = it → Does.",
+    "rule": "do و does",
+    "opts": [
+     "Do",
+     "Does"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "brother",
+     "doesn't",
+     "play",
+     "video",
+     "games."
+    ],
+    "why": "الفاعل + doesn't + الفعل الأساسي + المفعول.",
+    "rule": "do و does"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Do they live near the school?\" is correct.",
+    "a": "True",
+    "why": "مع they نستخدم Do.",
+    "rule": "do و does",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"He drives to work.\"",
+    "a": [
+     "He doesn't drive to work.",
+     "He does not drive to work."
+    ],
+    "why": "doesn't + drive بدون s.",
+    "rule": "do و does"
+   }
+  ],
+  "exit": {
+   "q": "Write one question you can ask a new classmate using Do you...? (اكتبي سؤالًا لزميلة جديدة)",
+   "model": "Do you like English?"
+  }
+ },
+ {
+  "id": "L4-03",
+  "lvl": 4,
+  "n": 3,
+  "title": "Adverbs of Frequency",
+  "titleAr": "ظروف التكرار",
+  "skill": "grammar",
+  "goal": "أن تتمكني من استخدام ظروف التكرار (always, usually, often, sometimes, never) في موقعها الصحيح.",
+  "warm": "كم مرة تشربين القهوة العربية؟ دائمًا؟ أحيانًا؟ أبدًا؟",
+  "explain": "ظروف التكرار تبين كم مرة نفعل الشيء.\nalways 100% ← usually ← often ← sometimes ← never 0%.\nتأتي قبل الفعل العادي: I always pray Fajr.\nوتأتي بعد فعل الكون: She is always on time.\nnever تحمل معنى النفي فلا نضيف معها don't: I never eat fast food.\nسؤال التكرار: How often do you...?",
+  "simple": "قاعدة سهلة: الظرف يقف قبل الفعل \"العامل\"، لكنه يقف بعد is/am/are لأنها \"تحب أن تكون أولًا\".",
+  "examples": [
+   {
+    "en": "I always pray Fajr on time.",
+    "ar": "أصلي الفجر في وقته دائمًا.",
+    "pic": "🕌",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "always",
+      "x"
+     ],
+     [
+      "pray",
+      "v"
+     ],
+     [
+      "Fajr",
+      "o"
+     ],
+     [
+      "on",
+      "x"
+     ],
+     [
+      "time.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She usually walks to school.",
+    "ar": "هي عادةً تمشي إلى المدرسة.",
+    "pic": "🚶‍♀️",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "usually",
+      "x"
+     ],
+     [
+      "walks",
+      "v"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "school.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We sometimes eat at a restaurant.",
+    "ar": "نأكل أحيانًا في مطعم.",
+    "pic": "🍽️",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "sometimes",
+      "x"
+     ],
+     [
+      "eat",
+      "v"
+     ],
+     [
+      "at",
+      "x"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "restaurant.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "He is never late.",
+    "ar": "هو لا يتأخر أبدًا.",
+    "pic": "⏰",
+    "parts": [
+     [
+      "He",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "never",
+      "x"
+     ],
+     [
+      "late.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They often visit the museum.",
+    "ar": "هم غالبًا يزورون المتحف.",
+    "pic": "🏛️",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "often",
+      "x"
+     ],
+     [
+      "visit",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "museum.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I go always to the library.",
+    "right": "I always go to the library.",
+    "why": "الظرف يأتي قبل الفعل العادي."
+   },
+   {
+    "wrong": "She always is happy.",
+    "right": "She is always happy.",
+    "why": "الظرف يأتي بعد فعل الكون."
+   },
+   {
+    "wrong": "I don't never drink soda.",
+    "right": "I never drink soda.",
+    "why": "never منفية بذاتها فلا نضيف don't."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "100% = ___",
+    "a": "always",
+    "why": "always تعني دائمًا (100%).",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "never",
+     "always",
+     "sometimes"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "0% = ___",
+    "a": "never",
+    "why": "never تعني أبدًا (0%).",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "never",
+     "often",
+     "usually"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "usually",
+     "drink",
+     "tea."
+    ],
+    "why": "الفاعل + الظرف + الفعل + المفعول.",
+    "rule": "ظروف التكرار"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My father drinks always coffee.\"",
+    "a": "always",
+    "why": "always يجب أن تأتي قبل الفعل: My father always drinks coffee.",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "My father",
+     "drinks",
+     "always",
+     "coffee"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Add \"often\" to the sentence: \"She is busy.\" (أضيفي often)",
+    "a": [
+     "She is often busy.",
+     "She's often busy."
+    ],
+    "why": "الظرف بعد فعل الكون is.",
+    "rule": "ظروف التكرار"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Answer about yourself: How often do you read? (أجيبي عن نفسك)",
+    "a": [
+     "I always read.",
+     "I usually read.",
+     "I often read.",
+     "I sometimes read.",
+     "I never read.",
+     "I read every day.",
+     "I usually read at night.",
+     "I sometimes read stories.",
+     "I often read books.",
+     "I always read at night."
+    ],
+    "why": "استخدمي ظرف تكرار قبل الفعل read، مثل: I sometimes read.",
+    "rule": "ظروف التكرار"
+   }
+  ],
+  "pairs": [
+   [
+    "always",
+    "دائمًا"
+   ],
+   [
+    "usually",
+    "عادةً"
+   ],
+   [
+    "often",
+    "غالبًا"
+   ],
+   [
+    "sometimes",
+    "أحيانًا"
+   ],
+   [
+    "never",
+    "أبدًا"
+   ],
+   [
+    "How often?",
+    "كم مرة؟"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ eat breakfast. I eat it every single day. (100%)",
+    "a": [
+     "always"
+    ],
+    "why": "كل يوم بلا استثناء = always.",
+    "rule": "ظروف التكرار"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "She is never late.",
+    "why": "الظرف بعد is.",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "She never is late.",
+     "She is never late.",
+     "Never she is late."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "We",
+     "sometimes",
+     "go",
+     "to",
+     "the",
+     "desert."
+    ],
+    "why": "الفاعل + الظرف + الفعل + المكان.",
+    "rule": "ظروف التكرار"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I don't never watch horror films.\" is correct.",
+    "a": "False",
+    "why": "never لا تأتي مع don't.",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He plays often football.\"",
+    "a": [
+     "He often plays football."
+    ],
+    "why": "often قبل الفعل plays.",
+    "rule": "ظروف التكرار"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My brother is ___ hungry. He eats all the time! (usually)",
+    "a": [
+     "usually"
+    ],
+    "why": "الظرف بعد فعل الكون is.",
+    "rule": "ظروف التكرار"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ do you visit your grandparents?",
+    "a": "How often",
+    "why": "How often للسؤال عن التكرار.",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "How many",
+     "How often",
+     "What time"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "mother",
+     "is",
+     "always",
+     "busy."
+    ],
+    "why": "الفاعل + is + الظرف + الصفة.",
+    "rule": "ظروف التكرار"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"They usually have dinner at 8.\" is correct.",
+    "a": "True",
+    "why": "الظرف قبل الفعل have.",
+    "rule": "ظروف التكرار",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"I eat never fish.\"",
+    "a": [
+     "I never eat fish."
+    ],
+    "why": "never قبل الفعل eat.",
+    "rule": "ظروف التكرار"
+   }
+  ],
+  "exit": {
+   "q": "Write two sentences about your weekend using frequency adverbs. (اكتبي جملتين عن عطلتك بظروف التكرار)",
+   "model": "I always visit my grandmother on Friday. I sometimes go to the mall."
+  }
+ },
+ {
+  "id": "L4-04",
+  "lvl": 4,
+  "n": 4,
+  "title": "Present Continuous",
+  "titleAr": "المضارع المستمر",
+  "skill": "grammar",
+  "goal": "أن تتمكني من وصف ما يحدث الآن باستخدام المضارع المستمر (am/is/are + ing).",
+  "warm": "انظري حولك الآن: ماذا تفعلين؟ ماذا يفعل من حولك في هذه اللحظة؟",
+  "explain": "نستخدم المضارع المستمر لما يحدث الآن، في هذه اللحظة.\nالصيغة: الفاعل + am/is/are + الفعل + ing.\nI am reading. / She is cooking. / They are playing.\nالفعل المنتهي بـ e نحذف e: write → writing.\nفعل قصير (ساكن+متحرك+ساكن) نكرر الأخير: sit → sitting, run → running.\nكلمات دالة: now, right now, at the moment, Look!, Listen!",
+  "simple": "هو زمن \"الكاميرا\": صوّري اللحظة الآن! تحتاجين قطعتين: am/is/are + فعل ينتهي بـ ing.",
+  "examples": [
+   {
+    "en": "I am studying now.",
+    "ar": "أنا أذاكر الآن.",
+    "pic": "📚",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "am",
+      "a"
+     ],
+     [
+      "studying",
+      "v"
+     ],
+     [
+      "now.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "She is making tea.",
+    "ar": "هي تعد الشاي.",
+    "pic": "🍵",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "is",
+      "a"
+     ],
+     [
+      "making",
+      "v"
+     ],
+     [
+      "tea.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They are playing in the garden.",
+    "ar": "هم يلعبون في الحديقة.",
+    "pic": "⚽",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "are",
+      "a"
+     ],
+     [
+      "playing",
+      "v"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "garden.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "It isn't raining today.",
+    "ar": "لا تمطر اليوم.",
+    "pic": "🌤️",
+    "parts": [
+     [
+      "It",
+      "s"
+     ],
+     [
+      "isn't",
+      "a"
+     ],
+     [
+      "raining",
+      "v"
+     ],
+     [
+      "today.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "Are you listening to me?",
+    "ar": "هل تستمعين إلي؟",
+    "pic": "👂",
+    "parts": [
+     [
+      "Are",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "listening",
+      "v"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "me?",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She cooking now.",
+    "right": "She is cooking now.",
+    "why": "لا بد من is قبل الفعل + ing."
+   },
+   {
+    "wrong": "I am write a letter.",
+    "right": "I am writing a letter.",
+    "why": "بعد am نضيف ing إلى الفعل."
+   },
+   {
+    "wrong": "He is siting on the chair.",
+    "right": "He is sitting on the chair.",
+    "why": "sit فعل قصير فنكرر t: sitting."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Look! The baby ___.",
+    "a": "is sleeping",
+    "why": "Look! تدل على أن الحدث يحدث الآن.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "sleeps",
+     "is sleeping",
+     "sleep"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "We are ___ a movie.",
+    "a": "watching",
+    "why": "بعد are نضيف ing.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "watch",
+     "watching",
+     "watches"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "-ing form of \"make\":",
+    "a": "making",
+    "why": "نحذف e ثم نضيف ing.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "makeing",
+     "making",
+     "makking"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"She is sleeping.\"",
+    "a": [
+     "She isn't sleeping.",
+     "She is not sleeping.",
+     "She's not sleeping."
+    ],
+    "why": "نضيف not بعد is.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"They are doing their homework.\"",
+    "a": [
+     "Are they doing their homework?"
+    ],
+    "why": "نقدّم Are على الفاعل.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"My sisters is helping my mother.\"",
+    "a": "is",
+    "why": "My sisters جمع → are.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "My sisters",
+     "is",
+     "helping",
+     "my mother"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "now",
+    "الآن"
+   ],
+   [
+    "at the moment",
+    "في هذه اللحظة"
+   ],
+   [
+    "reading",
+    "تقرأ"
+   ],
+   [
+    "writing",
+    "تكتب"
+   ],
+   [
+    "running",
+    "يركض"
+   ],
+   [
+    "Look!",
+    "انظري!"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Listen! The teacher ___ explaining the lesson.",
+    "a": [
+     "is"
+    ],
+    "why": "The teacher = She → is.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "-ing form of \"swim\":",
+    "a": "swimming",
+    "why": "swim فعل قصير فنكرر m.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "swiming",
+     "swimming",
+     "swimeing"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "father",
+     "is",
+     "reading",
+     "the",
+     "newspaper."
+    ],
+    "why": "الفاعل + is + الفعل ing + المفعول.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I am drinking water right now.\" is correct.",
+    "a": "True",
+    "why": "am + drinking للحدث الآن.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"They is running in the park.\"",
+    "a": [
+     "They are running in the park.",
+     "They're running in the park."
+    ],
+    "why": "They → are.",
+    "rule": "المضارع المستمر"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "We ___ waiting for the bus now.",
+    "a": [
+     "are",
+     "'re"
+    ],
+    "why": "We → are.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "-ing form of \"write\":",
+    "a": "writing",
+    "why": "نحذف e ونضيف ing.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "writeing",
+     "writing",
+     "writting"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Are",
+     "you",
+     "doing",
+     "your",
+     "homework",
+     "now?"
+    ],
+    "why": "Are + الفاعل + الفعل ing + المفعول؟",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"She is cook dinner now.\" is correct.",
+    "a": "False",
+    "why": "الصحيح: She is cooking dinner now.",
+    "rule": "المضارع المستمر",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"I studying for the test.\"",
+    "a": [
+     "I am studying for the test.",
+     "I'm studying for the test."
+    ],
+    "why": "نحتاج am قبل studying.",
+    "rule": "المضارع المستمر"
+   }
+  ],
+  "exit": {
+   "q": "Write what two people in your home are doing now. (اكتبي ماذا يفعل شخصان في منزلك الآن)",
+   "model": "My mother is cooking. My brother is watching TV."
+  }
+ },
+ {
+  "id": "L4-05",
+  "lvl": 4,
+  "n": 5,
+  "title": "Past Simple",
+  "titleAr": "الماضي البسيط",
+  "skill": "grammar",
+  "goal": "أن تتمكني من التحدث عن أحداث انتهت في الماضي باستخدام الأفعال المنتظمة والشاذة والنفي بـ didn't.",
+  "warm": "ماذا فعلتِ في عطلة العيد الماضية؟ لنحكِ عن الماضي!",
+  "explain": "الماضي البسيط لحدث بدأ وانتهى في الماضي.\nالأفعال المنتظمة نضيف ed: play → played, visit → visited.\nالمنتهي بـ e نضيف d فقط: like → liked. وساكن + y → ied: study → studied.\nأفعال شاذة تُحفظ: go → went, eat → ate, see → saw, have → had.\nالنفي: didn't + الفعل الأساسي → I didn't go.\nالسؤال: Did + الفاعل + الفعل الأساسي؟ → Did you go?",
+  "simple": "did هي \"آلة الزمن\": عندما تظهر في النفي أو السؤال تأخذ الماضي لنفسها، فيعود الفعل إلى أصله: She went → Did she go?",
+  "examples": [
+   {
+    "en": "I visited my grandmother yesterday.",
+    "ar": "زرت جدتي أمس.",
+    "pic": "👵",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "visited",
+      "v"
+     ],
+     [
+      "my",
+      "x"
+     ],
+     [
+      "grandmother",
+      "o"
+     ],
+     [
+      "yesterday.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "We went to Riyadh last week.",
+    "ar": "ذهبنا إلى الرياض الأسبوع الماضي.",
+    "pic": "🚗",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "went",
+      "v"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "Riyadh",
+      "o"
+     ],
+     [
+      "last",
+      "x"
+     ],
+     [
+      "week.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "She ate kabsa for lunch.",
+    "ar": "أكلت كبسة على الغداء.",
+    "pic": "🍛",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "ate",
+      "v"
+     ],
+     [
+      "kabsa",
+      "o"
+     ],
+     [
+      "for",
+      "x"
+     ],
+     [
+      "lunch.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They didn't watch the match.",
+    "ar": "لم يشاهدوا المباراة.",
+    "pic": "📺",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "didn't",
+      "a"
+     ],
+     [
+      "watch",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "match.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Did you finish your homework?",
+    "ar": "هل أنهيتِ واجبك؟",
+    "pic": "✅",
+    "parts": [
+     [
+      "Did",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "finish",
+      "v"
+     ],
+     [
+      "your",
+      "x"
+     ],
+     [
+      "homework?",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I goed to the mall.",
+    "right": "I went to the mall.",
+    "why": "go فعل شاذ وماضيه went."
+   },
+   {
+    "wrong": "She didn't went to school.",
+    "right": "She didn't go to school.",
+    "why": "بعد didn't نستخدم الفعل الأساسي."
+   },
+   {
+    "wrong": "Did you saw the moon?",
+    "right": "Did you see the moon?",
+    "why": "بعد Did نستخدم الفعل الأساسي see."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Past of \"play\":",
+    "a": "played",
+    "why": "play تنتهي بحرف علة + y فنضيف ed.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "plaied",
+     "played",
+     "plays"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Past of \"go\":",
+    "a": "went",
+    "why": "go فعل شاذ: went.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "goed",
+     "went",
+     "gone"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Yesterday I ___ a good book.",
+    "a": "read",
+    "why": "read ماضيه read (يُنطق \"رِد\").",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "read",
+     "reads",
+     "reading"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"She bought a new dress.\"",
+    "a": [
+     "She didn't buy a new dress.",
+     "She did not buy a new dress."
+    ],
+    "why": "didn't + buy (الأساسي).",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"They traveled to Abha.\"",
+    "a": [
+     "Did they travel to Abha?"
+    ],
+    "why": "Did + الفاعل + travel.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"We didn't saw the teacher yesterday.\"",
+    "a": "saw",
+    "why": "بعد didn't نستخدم see.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "We",
+     "didn't",
+     "saw",
+     "the teacher"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "went",
+    "ذهب"
+   ],
+   [
+    "ate",
+    "أكل"
+   ],
+   [
+    "saw",
+    "رأى"
+   ],
+   [
+    "had",
+    "كان لديه / تناول"
+   ],
+   [
+    "bought",
+    "اشترى"
+   ],
+   [
+    "yesterday",
+    "أمس"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Last Eid, we ___ our relatives. (visit)",
+    "a": [
+     "visited"
+    ],
+    "why": "visit فعل منتظم → visited.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Past of \"study\":",
+    "a": "studied",
+    "why": "ساكن + y → ied.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "studyed",
+     "studied",
+     "studdied"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "had",
+     "breakfast",
+     "at",
+     "seven",
+     "yesterday."
+    ],
+    "why": "الفاعل + الفعل الماضي + المفعول + الوقت.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Did she wrote the essay?\" is correct.",
+    "a": "False",
+    "why": "بعد Did نستخدم write.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He eated dates in the morning.\"",
+    "a": [
+     "He ate dates in the morning."
+    ],
+    "why": "eat فعل شاذ: ate.",
+    "rule": "الماضي البسيط"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My brother ___ a cake last night. (make)",
+    "a": [
+     "made"
+    ],
+    "why": "make فعل شاذ: made.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Past of \"see\":",
+    "a": "saw",
+    "why": "see فعل شاذ: saw.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "seed",
+     "saw",
+     "seen"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Did",
+     "you",
+     "sleep",
+     "well",
+     "last",
+     "night?"
+    ],
+    "why": "Did + الفاعل + الفعل الأساسي + بقية الجملة؟",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"We didn't go to school last Friday.\" is correct.",
+    "a": "True",
+    "why": "didn't + go.",
+    "rule": "الماضي البسيط",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"She didn't liked the movie.\"",
+    "a": [
+     "She didn't like the movie.",
+     "She did not like the movie."
+    ],
+    "why": "بعد didn't نستخدم like.",
+    "rule": "الماضي البسيط"
+   }
+  ],
+  "exit": {
+   "q": "Write two sentences about what you did last weekend. (اكتبي جملتين عما فعلتِه في العطلة الماضية)",
+   "model": "I visited my aunt. We had dinner together."
+  }
+ },
+ {
+  "id": "L4-06",
+  "lvl": 4,
+  "n": 6,
+  "title": "Future with Going to",
+  "titleAr": "المستقبل باستخدام going to",
+  "skill": "grammar",
+  "goal": "أن تتمكني من التحدث عن الخطط المستقبلية باستخدام am/is/are going to + الفعل.",
+  "warm": "ما خططكِ لعطلة الصيف القادمة؟ لنتحدث عن المستقبل!",
+  "explain": "نستخدم going to للخطط والنوايا المستقبلية.\nالصيغة: الفاعل + am/is/are + going to + الفعل الأساسي.\nI am going to study medicine.\nShe is going to visit Makkah.\nالنفي: I'm not going to... / She isn't going to...\nالسؤال: Are you going to...? / Is he going to...?",
+  "simple": "going to = \"سوف\" للخطة. ابدئي بفعل الكون المناسب للفاعل، ثم going to، ثم الفعل بدون أي إضافة.",
+  "examples": [
+   {
+    "en": "I am going to study medicine.",
+    "ar": "سوف أدرس الطب.",
+    "pic": "🩺",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "am",
+      "a"
+     ],
+     [
+      "going",
+      "a"
+     ],
+     [
+      "to",
+      "a"
+     ],
+     [
+      "study",
+      "v"
+     ],
+     [
+      "medicine.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She is going to visit Makkah.",
+    "ar": "سوف تزور مكة.",
+    "pic": "🕋",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "is",
+      "a"
+     ],
+     [
+      "going",
+      "a"
+     ],
+     [
+      "to",
+      "a"
+     ],
+     [
+      "visit",
+      "v"
+     ],
+     [
+      "Makkah.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "We are going to have a picnic.",
+    "ar": "سوف نقوم بنزهة.",
+    "pic": "🧺",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "are",
+      "a"
+     ],
+     [
+      "going",
+      "a"
+     ],
+     [
+      "to",
+      "a"
+     ],
+     [
+      "have",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "picnic.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They aren't going to travel.",
+    "ar": "لن يسافروا.",
+    "pic": "✈️",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "aren't",
+      "a"
+     ],
+     [
+      "going",
+      "a"
+     ],
+     [
+      "to",
+      "a"
+     ],
+     [
+      "travel.",
+      "v"
+     ]
+    ]
+   },
+   {
+    "en": "Are you going to call her?",
+    "ar": "هل ستتصلين بها؟",
+    "pic": "📞",
+    "parts": [
+     [
+      "Are",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "going",
+      "a"
+     ],
+     [
+      "to",
+      "a"
+     ],
+     [
+      "call",
+      "v"
+     ],
+     [
+      "her?",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I going to travel.",
+    "right": "I am going to travel.",
+    "why": "نحتاج am قبل going to."
+   },
+   {
+    "wrong": "She is going to visits us.",
+    "right": "She is going to visit us.",
+    "why": "بعد going to الفعل الأساسي بدون s."
+   },
+   {
+    "wrong": "They is going to play.",
+    "right": "They are going to play.",
+    "why": "They → are."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I ___ going to clean my room.",
+    "a": "am",
+    "why": "I → am.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "am",
+     "is",
+     "are"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "He is going to ___ a car.",
+    "a": "buy",
+    "why": "بعد going to الفعل الأساسي.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "buy",
+     "buys",
+     "bought"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "We ___ going to watch the match.",
+    "a": "are",
+    "why": "We → are.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "am",
+     "is",
+     "are"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"She is going to cook tonight.\"",
+    "a": [
+     "She isn't going to cook tonight.",
+     "She is not going to cook tonight.",
+     "She's not going to cook tonight."
+    ],
+    "why": "نضيف not بعد is.",
+    "rule": "المستقبل بـ going to"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"You are going to join the club.\"",
+    "a": [
+     "Are you going to join the club?"
+    ],
+    "why": "نقدّم Are على الفاعل.",
+    "rule": "المستقبل بـ going to"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write a plan for next summer using \"going to\". (اكتبي خطة للصيف)",
+    "a": [
+     "I am going to travel.",
+     "I'm going to travel.",
+     "I am going to read books.",
+     "I'm going to read books.",
+     "I am going to visit my grandmother.",
+     "I'm going to visit my grandmother.",
+     "I am going to learn English.",
+     "I'm going to learn English.",
+     "I am going to visit Makkah.",
+     "I'm going to visit Makkah.",
+     "I am going to learn to cook.",
+     "I'm going to learn to cook."
+    ],
+    "why": "الصيغة: I am going to + فعل أساسي.",
+    "rule": "المستقبل بـ going to"
+   }
+  ],
+  "pairs": [
+   [
+    "going to",
+    "سوف (خطة)"
+   ],
+   [
+    "next week",
+    "الأسبوع القادم"
+   ],
+   [
+    "tomorrow",
+    "غدًا"
+   ],
+   [
+    "tonight",
+    "الليلة"
+   ],
+   [
+    "plan",
+    "خطة"
+   ],
+   [
+    "next year",
+    "العام القادم"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My parents ___ going to buy a new house.",
+    "a": [
+     "are"
+    ],
+    "why": "My parents = They → are.",
+    "rule": "المستقبل بـ going to"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "a": "She is going to study.",
+    "why": "is + going to + الفعل.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "She going to study.",
+     "She is going to study.",
+     "She is going study."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I",
+     "am",
+     "going",
+     "to",
+     "visit",
+     "Al-Ula",
+     "next",
+     "month."
+    ],
+    "why": "الفاعل + am going to + الفعل + المكان + الزمن.",
+    "rule": "المستقبل بـ going to"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"We are going to traveling tomorrow.\" is correct.",
+    "a": "False",
+    "why": "بعد going to الفعل الأساسي: travel.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"He is going to play football.\"",
+    "a": [
+     "Is he going to play football?"
+    ],
+    "why": "Is + he + going to + play.",
+    "rule": "المستقبل بـ going to"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "It ___ going to rain. Look at the clouds!",
+    "a": [
+     "is",
+     "'s"
+    ],
+    "why": "It → is.",
+    "rule": "المستقبل بـ going to"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct question.",
+    "a": "Are you going to come?",
+    "why": "Are + الفاعل + going to + الفعل.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "Are you going to come?",
+     "You are going to come?",
+     "Do you going to come?"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "She",
+     "is",
+     "going",
+     "to",
+     "be",
+     "a",
+     "doctor."
+    ],
+    "why": "الفاعل + is going to + be + المهنة.",
+    "rule": "المستقبل بـ going to"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I'm not going to eat sweets.\" is correct.",
+    "a": "True",
+    "why": "نفي صحيح: I'm not going to.",
+    "rule": "المستقبل بـ going to",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"They going to visit us.\"",
+    "a": [
+     "They are going to visit us.",
+     "They're going to visit us."
+    ],
+    "why": "نحتاج are قبل going to.",
+    "rule": "المستقبل بـ going to"
+   }
+  ],
+  "exit": {
+   "q": "What are you going to do after school today? (ماذا ستفعلين بعد المدرسة اليوم؟)",
+   "model": "I am going to do my homework and help my mother."
+  }
+ },
+ {
+  "id": "L4-07",
+  "lvl": 4,
+  "n": 7,
+  "title": "Question Words",
+  "titleAr": "أدوات الاستفهام",
+  "skill": "grammar",
+  "goal": "أن تتمكني من طرح أسئلة مفتوحة باستخدام What, Where, When, Who, Why, How.",
+  "warm": "تعرّفتِ إلى طالبة جديدة... ما الأسئلة التي تودين سؤالها؟",
+  "explain": "أدوات الاستفهام تأتي في بداية السؤال.\nWhat = ماذا/ما، Where = أين، When = متى.\nWho = من، Why = لماذا، How = كيف، How old = كم العمر.\nالصيغة: أداة الاستفهام + فعل مساعد + الفاعل + الفعل.\nWhere do you live? / What is your name? / Why is she sad?\nإجابة Why تبدأ غالبًا بـ Because.",
+  "simple": "فكري بالإجابة التي تريدينها: مكان → Where، وقت → When، شخص → Who، سبب → Why، طريقة → How، شيء → What.",
+  "examples": [
+   {
+    "en": "What is your name?",
+    "ar": "ما اسمك؟",
+    "pic": "🙋‍♀️",
+    "parts": [
+     [
+      "What",
+      "x"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "your",
+      "x"
+     ],
+     [
+      "name?",
+      "s"
+     ]
+    ]
+   },
+   {
+    "en": "Where do you live?",
+    "ar": "أين تسكنين؟",
+    "pic": "📍",
+    "parts": [
+     [
+      "Where",
+      "x"
+     ],
+     [
+      "do",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "live?",
+      "v"
+     ]
+    ]
+   },
+   {
+    "en": "When does the class start?",
+    "ar": "متى تبدأ الحصة؟",
+    "pic": "⏰",
+    "parts": [
+     [
+      "When",
+      "x"
+     ],
+     [
+      "does",
+      "a"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "class",
+      "s"
+     ],
+     [
+      "start?",
+      "v"
+     ]
+    ]
+   },
+   {
+    "en": "Who is your teacher?",
+    "ar": "من معلمتك؟",
+    "pic": "👩‍🏫",
+    "parts": [
+     [
+      "Who",
+      "x"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "your",
+      "x"
+     ],
+     [
+      "teacher?",
+      "s"
+     ]
+    ]
+   },
+   {
+    "en": "How old are you?",
+    "ar": "كم عمرك؟",
+    "pic": "🎂",
+    "parts": [
+     [
+      "How",
+      "x"
+     ],
+     [
+      "old",
+      "x"
+     ],
+     [
+      "are",
+      "v"
+     ],
+     [
+      "you?",
+      "s"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Where you live?",
+    "right": "Where do you live?",
+    "why": "نحتاج do بعد أداة الاستفهام."
+   },
+   {
+    "wrong": "What is she doing? — In the kitchen.",
+    "right": "Where is she? — In the kitchen.",
+    "why": "المكان يُسأل عنه بـ Where."
+   },
+   {
+    "wrong": "Why you are late?",
+    "right": "Why are you late?",
+    "why": "نقدّم are على الفاعل في السؤال."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ is your birthday? — In June.",
+    "a": "When",
+    "why": "الإجابة وقت → When.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "Where",
+     "When",
+     "Who"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ is your best friend? — Ghada.",
+    "a": "Who",
+    "why": "الإجابة شخص → Who.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "Who",
+     "What",
+     "How"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ do you go to school? — By car.",
+    "a": "How",
+    "why": "الإجابة طريقة → How.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "Why",
+     "How",
+     "Where"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Where she works?\"",
+    "a": "(missing \"does\")",
+    "why": "السؤال يحتاج does: Where does she work?",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "Where",
+     "she",
+     "works",
+     "(missing \"does\")"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write the question for the answer: \"I live in Arar.\" (اكتبي السؤال)",
+    "a": [
+     "Where do you live?"
+    ],
+    "why": "الإجابة مكان → Where do you live?",
+    "rule": "أدوات الاستفهام"
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Why",
+     "are",
+     "you",
+     "happy",
+     "today?"
+    ],
+    "why": "Why + are + الفاعل + الصفة + الزمن؟",
+    "rule": "أدوات الاستفهام"
+   }
+  ],
+  "pairs": [
+   [
+    "What",
+    "ماذا / ما"
+   ],
+   [
+    "Where",
+    "أين"
+   ],
+   [
+    "When",
+    "متى"
+   ],
+   [
+    "Who",
+    "من"
+   ],
+   [
+    "Why",
+    "لماذا"
+   ],
+   [
+    "How",
+    "كيف"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "___ are you sad? — Because I lost my pen.",
+    "a": [
+     "Why"
+    ],
+    "why": "الإجابة سبب (Because) → Why.",
+    "rule": "أدوات الاستفهام"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ is the library? — Next to the gym.",
+    "a": "Where",
+    "why": "الإجابة مكان → Where.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "When",
+     "Where",
+     "Who"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "What",
+     "time",
+     "do",
+     "you",
+     "wake",
+     "up?"
+    ],
+    "why": "What time + do + الفاعل + الفعل؟",
+    "rule": "أدوات الاستفهام"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"How old is your sister? — She is 12.\" is a correct question and answer.",
+    "a": "True",
+    "why": "How old للسؤال عن العمر.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"What you are doing?\"",
+    "a": [
+     "What are you doing?"
+    ],
+    "why": "نقدّم are على you.",
+    "rule": "أدوات الاستفهام"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "___ is your favourite food? — Kabsa.",
+    "a": [
+     "What"
+    ],
+    "why": "الإجابة شيء → What.",
+    "rule": "أدوات الاستفهام"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ made this cake? — My aunt.",
+    "a": "Who",
+    "why": "الإجابة شخص → Who.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "Who",
+     "Where",
+     "Why"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Where",
+     "does",
+     "your",
+     "father",
+     "work?"
+    ],
+    "why": "Where + does + الفاعل + الفعل الأساسي؟",
+    "rule": "أدوات الاستفهام"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"When is Eid? — At the mosque.\" is a correct answer.",
+    "a": "False",
+    "why": "When تسأل عن الوقت، والإجابة هنا مكان.",
+    "rule": "أدوات الاستفهام",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write the question for the answer: \"I am 16 years old.\" (اكتبي السؤال)",
+    "a": [
+     "How old are you?"
+    ],
+    "why": "السؤال عن العمر: How old are you?",
+    "rule": "أدوات الاستفهام"
+   }
+  ],
+  "exit": {
+   "q": "Write three questions to ask a new friend (What, Where, When). (اكتبي ثلاثة أسئلة لصديقة جديدة)",
+   "model": "What is your name? Where do you live? When is your birthday?"
+  }
+ },
+ {
+  "id": "L4-08",
+  "lvl": 4,
+  "n": 8,
+  "title": "Comparatives",
+  "titleAr": "صيغة المقارنة",
+  "skill": "grammar",
+  "goal": "أن تتمكني من المقارنة بين شيئين باستخدام er و more + than.",
+  "warm": "أيهما أكبر: الرياض أم عرعر؟ أيهما أحلى: التمر أم الشوكولاتة؟",
+  "explain": "نستخدم المقارنة بين شيئين، ونضع بعدها than (من).\nصفة قصيرة + er: tall → taller, cold → colder.\nالمنتهية بـ e + r: nice → nicer. وساكن + y → ier: easy → easier.\nقصيرة (ساكن+متحرك+ساكن) نكرر الأخير: big → bigger, hot → hotter.\nصفة طويلة: more + الصفة: beautiful → more beautiful.\nشاذة: good → better, bad → worse.",
+  "simple": "الصفة القصيرة تأخذ ذيل er، والطويلة تأخذ كلمة more أمامها. ولا تنسي than بعد المقارنة.",
+  "examples": [
+   {
+    "en": "Riyadh is bigger than Arar.",
+    "ar": "الرياض أكبر من عرعر.",
+    "pic": "🏙️",
+    "parts": [
+     [
+      "Riyadh",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "bigger",
+      "o"
+     ],
+     [
+      "than",
+      "x"
+     ],
+     [
+      "Arar.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "My sister is taller than me.",
+    "ar": "أختي أطول مني.",
+    "pic": "📏",
+    "parts": [
+     [
+      "My",
+      "x"
+     ],
+     [
+      "sister",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "taller",
+      "o"
+     ],
+     [
+      "than",
+      "x"
+     ],
+     [
+      "me.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "English is easier than math for me.",
+    "ar": "الإنجليزية أسهل من الرياضيات بالنسبة لي.",
+    "pic": "📘",
+    "parts": [
+     [
+      "English",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "easier",
+      "o"
+     ],
+     [
+      "than",
+      "x"
+     ],
+     [
+      "math",
+      "o"
+     ],
+     [
+      "for",
+      "x"
+     ],
+     [
+      "me.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "This dress is more beautiful than that one.",
+    "ar": "هذا الفستان أجمل من ذلك.",
+    "pic": "👗",
+    "parts": [
+     [
+      "This",
+      "x"
+     ],
+     [
+      "dress",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "more",
+      "x"
+     ],
+     [
+      "beautiful",
+      "o"
+     ],
+     [
+      "than",
+      "x"
+     ],
+     [
+      "that",
+      "x"
+     ],
+     [
+      "one.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Today is better than yesterday.",
+    "ar": "اليوم أفضل من أمس.",
+    "pic": "🌟",
+    "parts": [
+     [
+      "Today",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "better",
+      "o"
+     ],
+     [
+      "than",
+      "x"
+     ],
+     [
+      "yesterday.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She is more tall than me.",
+    "right": "She is taller than me.",
+    "why": "tall صفة قصيرة فنضيف er ولا نستخدم more."
+   },
+   {
+    "wrong": "A car is fast than a bike.",
+    "right": "A car is faster than a bike.",
+    "why": "نضيف er إلى الصفة قبل than."
+   },
+   {
+    "wrong": "This book is gooder than that one.",
+    "right": "This book is better than that one.",
+    "why": "good شاذة → better."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Comparative of \"small\":",
+    "a": "smaller",
+    "why": "صفة قصيرة → er.",
+    "rule": "المقارنة",
+    "opts": [
+     "smaller",
+     "more small",
+     "smallest"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Comparative of \"expensive\":",
+    "a": "more expensive",
+    "why": "صفة طويلة → more.",
+    "rule": "المقارنة",
+    "opts": [
+     "expensiver",
+     "more expensive",
+     "most expensive"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Comparative of \"good\":",
+    "a": "better",
+    "why": "good شاذة → better.",
+    "rule": "المقارنة",
+    "opts": [
+     "gooder",
+     "better",
+     "best"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Summer is hoter than winter.\"",
+    "a": "hoter",
+    "why": "hot نكرر t: hotter.",
+    "rule": "المقارنة",
+    "opts": [
+     "Summer",
+     "is",
+     "hoter",
+     "than winter"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"My bag is more heavy than yours.\"",
+    "a": [
+     "My bag is heavier than yours."
+    ],
+    "why": "heavy تنتهي بساكن + y → heavier.",
+    "rule": "المقارنة"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Compare two cities in Saudi Arabia. (قارني بين مدينتين)",
+    "a": [
+     "Riyadh is bigger than Arar.",
+     "Jeddah is bigger than Arar.",
+     "Abha is colder than Riyadh.",
+     "Riyadh is hotter than Abha.",
+     "Jeddah is hotter than Abha.",
+     "Abha is cooler than Jeddah.",
+     "Riyadh is bigger than Jeddah.",
+     "Arar is colder than Jeddah.",
+     "Arar is smaller than Riyadh.",
+     "Abha is more beautiful than Riyadh."
+    ],
+    "why": "استخدمي صفة + er + than، مثل: Riyadh is bigger than Arar.",
+    "rule": "المقارنة"
+   }
+  ],
+  "pairs": [
+   [
+    "bigger",
+    "أكبر"
+   ],
+   [
+    "smaller",
+    "أصغر"
+   ],
+   [
+    "hotter",
+    "أحرّ"
+   ],
+   [
+    "easier",
+    "أسهل"
+   ],
+   [
+    "better",
+    "أفضل"
+   ],
+   [
+    "worse",
+    "أسوأ"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "A plane is ___ than a car. (fast)",
+    "a": [
+     "faster"
+    ],
+    "why": "fast → faster.",
+    "rule": "المقارنة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Science is ___ than history for me.",
+    "a": "more interesting",
+    "why": "صفة طويلة → more interesting.",
+    "rule": "المقارنة",
+    "opts": [
+     "interestinger",
+     "more interesting",
+     "most interesting"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Camels",
+     "are",
+     "stronger",
+     "than",
+     "horses."
+    ],
+    "why": "الفاعل + are + الصفة er + than + المقارن به.",
+    "rule": "المقارنة"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"My exam was worse than yours.\" is correct.",
+    "a": "True",
+    "why": "bad → worse.",
+    "rule": "المقارنة",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Abha is cold than Jeddah.\"",
+    "a": [
+     "Abha is colder than Jeddah."
+    ],
+    "why": "cold → colder.",
+    "rule": "المقارنة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Coffee is ___ than juice. (hot)",
+    "a": [
+     "hotter"
+    ],
+    "why": "hot نكرر t → hotter.",
+    "rule": "المقارنة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "This test is ___ than the last one.",
+    "a": "easier",
+    "why": "easy → easier.",
+    "rule": "المقارنة",
+    "opts": [
+     "easyer",
+     "easier",
+     "more easy"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "phone",
+     "is",
+     "more",
+     "expensive",
+     "than",
+     "yours."
+    ],
+    "why": "more + الصفة الطويلة + than.",
+    "rule": "المقارنة"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"Nora is more young than Huda.\" is correct.",
+    "a": "False",
+    "why": "young قصيرة → younger.",
+    "rule": "المقارنة",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Today is more good than yesterday.\"",
+    "a": [
+     "Today is better than yesterday."
+    ],
+    "why": "good شاذة → better.",
+    "rule": "المقارنة"
+   }
+  ],
+  "exit": {
+   "q": "Compare yourself with a family member. (قارني نفسك بأحد أفراد عائلتك)",
+   "model": "My brother is older than me, but I am taller than him."
+  }
+ },
+ {
+  "id": "L4-09",
+  "lvl": 4,
+  "n": 9,
+  "title": "Superlatives",
+  "titleAr": "صيغة التفضيل",
+  "skill": "grammar",
+  "goal": "أن تتمكني من التعبير عن الأعلى درجة في مجموعة باستخدام the + est و the most.",
+  "warm": "ما أطول برج في السعودية؟ ومن أكبر شخص في عائلتك؟",
+  "explain": "نستخدم صيغة التفضيل لمقارنة شيء بمجموعة (ثلاثة فأكثر).\nthe + صفة قصيرة + est: tall → the tallest.\nnice → the nicest، easy → the easiest، big → the biggest.\nصفة طويلة: the most + الصفة → the most beautiful.\nشاذة: good → the best، bad → the worst.\nغالبًا تأتي بعدها in أو of: the tallest girl in my class.",
+  "simple": "التفضيل = \"الأكثر على الإطلاق\". لا تنسي the قبلها دائمًا، ثم est للقصيرة أو most للطويلة.",
+  "examples": [
+   {
+    "en": "Kingdom Centre is one of the tallest towers in Riyadh.",
+    "ar": "برج المملكة من أطول الأبراج في الرياض.",
+    "pic": "🏙️",
+    "parts": [
+     [
+      "Kingdom",
+      "s"
+     ],
+     [
+      "Centre",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "one",
+      "x"
+     ],
+     [
+      "of",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "tallest",
+      "o"
+     ],
+     [
+      "towers",
+      "o"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "Riyadh.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "She is the best student in our class.",
+    "ar": "هي أفضل طالبة في فصلنا.",
+    "pic": "🏆",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "best",
+      "o"
+     ],
+     [
+      "student",
+      "o"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "our",
+      "x"
+     ],
+     [
+      "class.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "This is the most beautiful beach.",
+    "ar": "هذا أجمل شاطئ.",
+    "pic": "🏖️",
+    "parts": [
+     [
+      "This",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "most",
+      "x"
+     ],
+     [
+      "beautiful",
+      "o"
+     ],
+     [
+      "beach.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Winter is the coldest season.",
+    "ar": "الشتاء أبرد الفصول.",
+    "pic": "❄️",
+    "parts": [
+     [
+      "Winter",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "coldest",
+      "o"
+     ],
+     [
+      "season.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "That was the worst day of the week.",
+    "ar": "كان ذلك أسوأ يوم في الأسبوع.",
+    "pic": "😣",
+    "parts": [
+     [
+      "That",
+      "s"
+     ],
+     [
+      "was",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "worst",
+      "o"
+     ],
+     [
+      "day",
+      "o"
+     ],
+     [
+      "of",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "week.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She is tallest girl in the class.",
+    "right": "She is the tallest girl in the class.",
+    "why": "نحتاج the قبل صيغة التفضيل."
+   },
+   {
+    "wrong": "It is the most big room.",
+    "right": "It is the biggest room.",
+    "why": "big قصيرة → the biggest."
+   },
+   {
+    "wrong": "He is the goodest player.",
+    "right": "He is the best player.",
+    "why": "good شاذة → the best."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Superlative of \"long\":",
+    "a": "the longest",
+    "why": "قصيرة → the + est.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "the longer",
+     "the longest",
+     "the most long"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Superlative of \"important\":",
+    "a": "the most important",
+    "why": "طويلة → the most.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "the importantest",
+     "the most important",
+     "the more important"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Superlative of \"bad\":",
+    "a": "the worst",
+    "why": "bad شاذة → the worst.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "the baddest",
+     "the worst",
+     "the worse"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Ramadan is the most happy month for me.\"",
+    "a": "the most happy",
+    "why": "happy → the happiest.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "Ramadan",
+     "is",
+     "the most happy",
+     "month for me"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"Asia is the bigger continent in the world.\"",
+    "a": [
+     "Asia is the biggest continent in the world."
+    ],
+    "why": "مقارنة بمجموعة → the biggest.",
+    "rule": "صيغة التفضيل"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Mount Everest is the ___ mountain in the world. (high)",
+    "a": [
+     "highest"
+    ],
+    "why": "high → the highest.",
+    "rule": "صيغة التفضيل"
+   }
+  ],
+  "pairs": [
+   [
+    "the biggest",
+    "الأكبر"
+   ],
+   [
+    "the tallest",
+    "الأطول"
+   ],
+   [
+    "the best",
+    "الأفضل"
+   ],
+   [
+    "the worst",
+    "الأسوأ"
+   ],
+   [
+    "the most beautiful",
+    "الأجمل"
+   ],
+   [
+    "the easiest",
+    "الأسهل"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My grandfather is the ___ person in my family. (old)",
+    "a": [
+     "oldest"
+    ],
+    "why": "old → the oldest.",
+    "rule": "صيغة التفضيل"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "This is the ___ book I have ever read.",
+    "a": "most interesting",
+    "why": "طويلة → the most interesting.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "interestingest",
+     "most interesting",
+     "more interesting"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Lama",
+     "is",
+     "the",
+     "youngest",
+     "girl",
+     "in",
+     "my",
+     "family."
+    ],
+    "why": "الفاعل + is + the + est + الاسم + in + المجموعة.",
+    "rule": "صيغة التفضيل"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"The Rub' al Khali is the largest sand desert in the world.\" uses the superlative correctly.",
+    "a": "True",
+    "why": "large → the largest، والمقارنة بمجموعة.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"July is the hotter month.\"",
+    "a": [
+     "July is the hottest month."
+    ],
+    "why": "مقارنة بالمجموعة → the hottest.",
+    "rule": "صيغة التفضيل"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Math is the ___ subject for me. (difficult)",
+    "a": [
+     "most difficult"
+    ],
+    "why": "difficult طويلة → the most difficult.",
+    "rule": "صيغة التفضيل"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She is the ___ cook in our family.",
+    "a": "best",
+    "why": "good → the best.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "goodest",
+     "better",
+     "best"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "This",
+     "is",
+     "the",
+     "cheapest",
+     "shop",
+     "in",
+     "the",
+     "mall."
+    ],
+    "why": "the + est + الاسم + in + المكان.",
+    "rule": "صيغة التفضيل"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"He is the most tall boy in class.\" is correct.",
+    "a": "False",
+    "why": "tall قصيرة → the tallest.",
+    "rule": "صيغة التفضيل",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"It was the baddest day.\"",
+    "a": [
+     "It was the worst day."
+    ],
+    "why": "bad → the worst.",
+    "rule": "صيغة التفضيل"
+   }
+  ],
+  "exit": {
+   "q": "Write about the best day of your year. (اكتبي عن أفضل يوم في عامك)",
+   "model": "Eid is the best day of the year for me."
+  }
+ },
+ {
+  "id": "L4-10",
+  "lvl": 4,
+  "n": 10,
+  "title": "Shopping",
+  "titleAr": "التسوق",
+  "skill": "vocab",
+  "goal": "أن تتمكني من استخدام عبارات التسوق للسؤال عن السعر والمقاس واللون والشراء بأدب.",
+  "warm": "أنتِ في متجر ملابس في الرياض بارك... كيف تسألين عن سعر عباءة أو مقاس حذاء بالإنجليزية؟",
+  "explain": "للسؤال عن السعر: How much is this? (للمفرد) / How much are these? (للجمع).\nللطلب بأدب: I'd like... / Can I have...?\nللمقاس: What size are you? — Medium / Small / Large.\nللتجربة: Can I try it on?\nللدفع: Can I pay by card? / in cash.\nالبائعة تقول: Can I help you? / Here you are.",
+  "simple": "احفظي ثلاث جمل ذهبية: How much is it? و Can I try it on? و I'll take it. بها تستطيعين إتمام أي عملية شراء.",
+  "examples": [
+   {
+    "en": "How much is this abaya?",
+    "ar": "بكم هذه العباءة؟",
+    "pic": "🧥",
+    "parts": [
+     [
+      "How",
+      "x"
+     ],
+     [
+      "much",
+      "x"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "this",
+      "x"
+     ],
+     [
+      "abaya?",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "I'd like a medium size.",
+    "ar": "أريد مقاسًا متوسطًا.",
+    "pic": "👕",
+    "parts": [
+     [
+      "I'd",
+      "s"
+     ],
+     [
+      "like",
+      "v"
+     ],
+     [
+      "a",
+      "x"
+     ],
+     [
+      "medium",
+      "x"
+     ],
+     [
+      "size.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Can I try it on?",
+    "ar": "هل يمكنني تجربتها؟",
+    "pic": "🪞",
+    "parts": [
+     [
+      "Can",
+      "a"
+     ],
+     [
+      "I",
+      "s"
+     ],
+     [
+      "try",
+      "v"
+     ],
+     [
+      "it",
+      "o"
+     ],
+     [
+      "on?",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "Can I pay by card?",
+    "ar": "هل يمكنني الدفع بالبطاقة؟",
+    "pic": "💳",
+    "parts": [
+     [
+      "Can",
+      "a"
+     ],
+     [
+      "I",
+      "s"
+     ],
+     [
+      "pay",
+      "v"
+     ],
+     [
+      "by",
+      "x"
+     ],
+     [
+      "card?",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "I'll take it.",
+    "ar": "سآخذها.",
+    "pic": "🛍️",
+    "parts": [
+     [
+      "I'll",
+      "s"
+     ],
+     [
+      "take",
+      "v"
+     ],
+     [
+      "it.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "How much is these shoes?",
+    "right": "How much are these shoes?",
+    "why": "shoes جمع → are."
+   },
+   {
+    "wrong": "How many is this bag?",
+    "right": "How much is this bag?",
+    "why": "للسعر نستخدم How much."
+   },
+   {
+    "wrong": "I want try it.",
+    "right": "Can I try it on?",
+    "why": "للطلب بأدب نستخدم Can I...? والصيغة try it on."
+   }
+  ],
+  "guided": [
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"wallet\".",
+    "a": "👛",
+    "why": "wallet / purse = محفظة.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "👛",
+     "👟",
+     "🧢",
+     "🧣"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Shop assistant: \"Can I help you?\" — You: \"___\"",
+    "a": "Yes, I'm looking for a dress.",
+    "why": "نرد بتوضيح ما نبحث عنه.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "Yes, I'm looking for a dress.",
+     "Yes, I am a dress.",
+     "No, help."
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "To ask the price of one thing: ___",
+    "a": "How much is it?",
+    "why": "How much للسؤال عن السعر.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "How much is it?",
+     "How many is it?",
+     "What much is it?"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen and choose the sentence you hear. (استمعي واختاري)",
+    "a": "These shoes are two hundred riyals.",
+    "why": "سمعتِ: الحذاء بمئتي ريال.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "These shoes are two hundred riyals.",
+     "These shoes are twelve riyals.",
+     "This shirt is two hundred riyals."
+    ],
+    "say": "These shoes are two hundred riyals."
+   },
+   {
+    "type": "write",
+    "skill": "vocab",
+    "q": "Ask politely to try a jacket. (اطلبي تجربة سترة بأدب)",
+    "a": [
+     "Can I try it on?",
+     "Can I try this jacket on?",
+     "Can I try on this jacket?",
+     "Can I try the jacket on?",
+     "Could I try it on?",
+     "May I try it on?",
+     "Can I try this on?"
+    ],
+    "why": "نستخدم Can I try it on? للطلب بأدب.",
+    "rule": "لغة التسوق"
+   },
+   {
+    "type": "order",
+    "skill": "vocab",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Can",
+     "I",
+     "pay",
+     "in",
+     "cash?"
+    ],
+    "why": "Can + I + الفعل + طريقة الدفع؟",
+    "rule": "لغة التسوق"
+   }
+  ],
+  "pairs": [
+   [
+    "price",
+    "السعر"
+   ],
+   [
+    "size",
+    "المقاس"
+   ],
+   [
+    "cheap",
+    "رخيص"
+   ],
+   [
+    "expensive",
+    "غالٍ"
+   ],
+   [
+    "cash",
+    "نقدًا"
+   ],
+   [
+    "receipt",
+    "إيصال"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "How ___ are these sunglasses?",
+    "a": [
+     "much"
+    ],
+    "why": "للسعر: How much.",
+    "rule": "لغة التسوق"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "\"What size are you?\" — \"___\"",
+    "a": "Medium, please.",
+    "why": "السؤال عن المقاس.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "Medium, please.",
+     "Fifty riyals.",
+     "Blue."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "vocab",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "I'd",
+     "like",
+     "this",
+     "scarf,",
+     "please."
+    ],
+    "why": "I'd like + الشيء + please.",
+    "rule": "لغة التسوق"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"This bag is too expensive\" means the price is very high.",
+    "a": "True",
+    "why": "too expensive = غالٍ جدًا.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen and choose the sentence you hear. (استمعي واختاري)",
+    "a": "Can I have a receipt, please?",
+    "why": "receipt = إيصال الشراء.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "Can I have a receipt, please?",
+     "Can I have a recipe, please?",
+     "Can I have a seat, please?"
+    ],
+    "say": "Can I have a receipt, please?"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "Can I ___ it on? (جرّب)",
+    "a": [
+     "try"
+    ],
+    "why": "try it on = جرّبه.",
+    "rule": "لغة التسوق"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "\"Here you are.\" means:",
+    "a": "تفضلي",
+    "why": "Here you are تقال عند إعطاء شيء.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "تفضلي",
+     "أين أنتِ؟",
+     "هل أنتِ هنا؟"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "vocab",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "How",
+     "much",
+     "are",
+     "these",
+     "dates?"
+    ],
+    "why": "How much + are + الجمع؟",
+    "rule": "لغة التسوق"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"How many is this abaya?\" is the correct way to ask the price.",
+    "a": "False",
+    "why": "الصحيح How much is this abaya?",
+    "rule": "لغة التسوق",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"shopping bag\".",
+    "a": "🛍️",
+    "why": "shopping bag = كيس التسوق.",
+    "rule": "لغة التسوق",
+    "opts": [
+     "🛍️",
+     "🎒",
+     "💼",
+     "🧳"
+    ]
+   }
+  ],
+  "exit": {
+   "q": "Write a short dialogue: ask the price and buy something. (اكتبي حوارًا قصيرًا لشراء شيء)",
+   "model": "How much is this bag? — It is 90 riyals. — OK, I'll take it."
+  }
+ },
+ {
+  "id": "L4-11",
+  "lvl": 4,
+  "n": 11,
+  "title": "Everyday Conversations",
+  "titleAr": "المحادثات اليومية",
+  "skill": "speaking",
+  "goal": "أن تتمكني من استخدام عبارات المحادثة اليومية للتحية والتعارف والطلب والشكر والاعتذار.",
+  "warm": "قابلتِ ضيفة أجنبية في معرض الكتاب... كيف تبدئين الحديث معها؟",
+  "explain": "التحية: Hello! / Good morning! والرد: Good morning!\nالسؤال عن الحال: How are you? — I'm fine, thank you. And you?\nالتعارف: Nice to meet you. — Nice to meet you too.\nالطلب بأدب: Could you help me, please? / Can I borrow your pen?\nالشكر: Thank you so much! — You're welcome.\nالاعتذار: I'm sorry. — That's OK. / No problem.",
+  "simple": "لكل عبارة رد جاهز مثل التوائم: Thank you ↔ You're welcome، Sorry ↔ That's OK، Nice to meet you ↔ Nice to meet you too.",
+  "examples": [
+   {
+    "en": "Good morning, Miss Taghreed!",
+    "ar": "صباح الخير يا أستاذة تغريد!",
+    "pic": "🌅",
+    "parts": [
+     [
+      "Good",
+      "x"
+     ],
+     [
+      "morning,",
+      "x"
+     ],
+     [
+      "Miss",
+      "x"
+     ],
+     [
+      "Taghreed!",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "I'm fine, thank you.",
+    "ar": "أنا بخير، شكرًا.",
+    "pic": "😊",
+    "parts": [
+     [
+      "I'm",
+      "s"
+     ],
+     [
+      "fine,",
+      "o"
+     ],
+     [
+      "thank",
+      "x"
+     ],
+     [
+      "you.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "Nice to meet you.",
+    "ar": "سعيدة بلقائك.",
+    "pic": "🤝",
+    "parts": [
+     [
+      "Nice",
+      "o"
+     ],
+     [
+      "to",
+      "x"
+     ],
+     [
+      "meet",
+      "v"
+     ],
+     [
+      "you.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "Could you help me, please?",
+    "ar": "هل يمكنك مساعدتي من فضلك؟",
+    "pic": "🙏",
+    "parts": [
+     [
+      "Could",
+      "a"
+     ],
+     [
+      "you",
+      "s"
+     ],
+     [
+      "help",
+      "v"
+     ],
+     [
+      "me,",
+      "o"
+     ],
+     [
+      "please?",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "You're welcome.",
+    "ar": "على الرحب والسعة.",
+    "pic": "💐",
+    "parts": [
+     [
+      "You're",
+      "s"
+     ],
+     [
+      "welcome.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Thank you. — Welcome you.",
+    "right": "Thank you. — You're welcome.",
+    "why": "الرد الصحيح على الشكر هو You're welcome."
+   },
+   {
+    "wrong": "How are you? — I am 16.",
+    "right": "How are you? — I'm fine, thanks.",
+    "why": "How are you تسأل عن الحال وليس العمر."
+   },
+   {
+    "wrong": "Give me your pen.",
+    "right": "Can I borrow your pen, please?",
+    "why": "للطلب بأدب نستخدم Can I... please."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "speaking",
+    "q": "\"Thank you!\" — \"___\"",
+    "a": "You're welcome.",
+    "why": "الرد المناسب على الشكر.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "You're welcome.",
+     "Yes, please.",
+     "Good night."
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "speaking",
+    "q": "\"How are you?\" — \"___\"",
+    "a": "I'm fine, thanks.",
+    "why": "السؤال عن الحال.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "I'm fine, thanks.",
+     "I'm a student.",
+     "I'm from Arar."
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "speaking",
+    "q": "\"I'm sorry I'm late.\" — \"___\"",
+    "a": "That's OK.",
+    "why": "الرد على الاعتذار.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "That's OK.",
+     "Nice to meet you.",
+     "You're welcome."
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen and choose the sentence you hear. (استمعي واختاري)",
+    "a": "Excuse me, where is the library?",
+    "why": "سمعتِ سؤالًا عن مكان المكتبة.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "Excuse me, where is the library?",
+     "Excuse me, where is the bakery?",
+     "Excuse me, what is the time?"
+    ],
+    "say": "Excuse me, where is the library?"
+   },
+   {
+    "type": "write",
+    "skill": "speaking",
+    "q": "Ask politely to borrow a ruler. (اطلبي مسطرة بأدب)",
+    "a": [
+     "Can I borrow your ruler, please?",
+     "Could I borrow your ruler, please?",
+     "May I borrow your ruler, please?",
+     "Can I borrow your ruler?",
+     "Could I borrow your ruler?",
+     "May I borrow your ruler?",
+     "Can I have your ruler, please?"
+    ],
+    "why": "نستخدم Can/Could/May I borrow... please?",
+    "rule": "المحادثات اليومية"
+   },
+   {
+    "type": "order",
+    "skill": "speaking",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Nice",
+     "to",
+     "meet",
+     "you",
+     "too."
+    ],
+    "why": "الرد على Nice to meet you.",
+    "rule": "المحادثات اليومية"
+   }
+  ],
+  "pairs": [
+   [
+    "Excuse me",
+    "عفوًا / لو سمحتِ"
+   ],
+   [
+    "You're welcome",
+    "على الرحب والسعة"
+   ],
+   [
+    "Nice to meet you",
+    "سعيدة بلقائك"
+   ],
+   [
+    "That's OK",
+    "لا بأس"
+   ],
+   [
+    "See you later",
+    "أراكِ لاحقًا"
+   ],
+   [
+    "borrow",
+    "يستعير"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "speaking",
+    "q": "Nice to ___ you. (meet)",
+    "a": [
+     "meet"
+    ],
+    "why": "Nice to meet you = سعيدة بلقائك.",
+    "rule": "المحادثات اليومية"
+   },
+   {
+    "type": "mc",
+    "skill": "speaking",
+    "q": "You want to pass someone in a crowded place. You say: \"___\"",
+    "a": "Excuse me.",
+    "why": "Excuse me لطلب المرور أو لفت الانتباه.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "Excuse me.",
+     "Thank you.",
+     "Good night."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "speaking",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Could",
+     "you",
+     "open",
+     "the",
+     "window,",
+     "please?"
+    ],
+    "why": "Could + you + الفعل + المفعول + please؟",
+    "rule": "المحادثات اليومية"
+   },
+   {
+    "type": "tf",
+    "skill": "speaking",
+    "q": "\"See you later!\" is said when you leave.",
+    "a": "True",
+    "why": "تقال عند المغادرة.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen and choose the sentence you hear. (استمعي واختاري)",
+    "a": "Good evening. How can I help you?",
+    "why": "سمعتِ تحية المساء وعرض المساعدة.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "Good evening. How can I help you?",
+     "Good morning. How can I help you?",
+     "Good evening. How old are you?"
+    ],
+    "say": "Good evening. How can I help you?"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "speaking",
+    "q": "\"Thank you very much!\" — \"You're ___.\"",
+    "a": [
+     "welcome"
+    ],
+    "why": "الرد على الشكر هو You're welcome.",
+    "rule": "المحادثات اليومية"
+   },
+   {
+    "type": "mc",
+    "skill": "speaking",
+    "q": "A guest arrives at your house. You say: \"___\"",
+    "a": "Welcome! Please come in.",
+    "why": "نرحب بالضيف.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "Welcome! Please come in.",
+     "Goodbye!",
+     "I'm sorry."
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "speaking",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Can",
+     "I",
+     "ask",
+     "a",
+     "question,",
+     "please?"
+    ],
+    "why": "Can + I + الفعل + المفعول + please؟",
+    "rule": "المحادثات اليومية"
+   },
+   {
+    "type": "tf",
+    "skill": "speaking",
+    "q": "\"Nice to meet you\" is the right answer to \"Thank you\".",
+    "a": "False",
+    "why": "الرد على Thank you هو You're welcome.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen and choose the sentence you hear. (استمعي واختاري)",
+    "a": "I am sorry, I don't understand.",
+    "why": "سمعتِ: آسفة، لا أفهم.",
+    "rule": "المحادثات اليومية",
+    "opts": [
+     "I am sorry, I don't understand.",
+     "I am sorry, I don't remember.",
+     "I am happy, I understand."
+    ],
+    "say": "I am sorry, I don't understand."
+   }
+  ],
+  "exit": {
+   "q": "Write a short conversation (3 lines) meeting a new student. (اكتبي حوارًا من 3 أسطر للتعارف)",
+   "model": "Hello, I'm Lama. — Hi, I'm Rawan. — Nice to meet you!"
+  }
+ },
+ {
+  "id": "L4-12",
+  "lvl": 4,
+  "n": 12,
+  "title": "Review and Assessment",
+  "titleAr": "مراجعة وتقويم",
+  "skill": "mixed",
+  "goal": "أن تتمكني من استخدام الأزمنة (المضارع البسيط والمستمر والماضي والمستقبل) وأدوات الاستفهام والمقارنة ولغة الحياة اليومية بثقة.",
+  "warm": "أحسنتِ! وصلتِ إلى نهاية المستوى الرابع. لنختبر كيف تستخدمين الإنجليزية في حياتك اليومية.",
+  "explain": "المضارع البسيط للعادات: She studies every day. والنفي بـ don't/doesn't.\nالمضارع المستمر لما يحدث الآن: She is studying now.\nالماضي البسيط لما انتهى: She studied yesterday. والنفي بـ didn't + الفعل الأساسي.\nالمستقبل للخطط: She is going to study tomorrow.\nالمقارنة: taller than / more beautiful than، والتفضيل: the tallest / the most beautiful.\nانتبهي للكلمات الدالة: every day، now، yesterday، tomorrow.",
+  "simple": "ابحثي عن \"كلمة الزمن\" في الجملة أولًا: every day → مضارع بسيط، now → مستمر، yesterday → ماضٍ، tomorrow → going to.",
+  "examples": [
+   {
+    "en": "She usually drinks tea in the morning.",
+    "ar": "هي عادةً تشرب الشاي صباحًا.",
+    "pic": "🍵",
+    "parts": [
+     [
+      "She",
+      "s"
+     ],
+     [
+      "usually",
+      "x"
+     ],
+     [
+      "drinks",
+      "v"
+     ],
+     [
+      "tea",
+      "o"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "morning.",
+      "o"
+     ]
+    ]
+   },
+   {
+    "en": "They are playing basketball now.",
+    "ar": "هن يلعبن كرة السلة الآن.",
+    "pic": "🏀",
+    "parts": [
+     [
+      "They",
+      "s"
+     ],
+     [
+      "are",
+      "a"
+     ],
+     [
+      "playing",
+      "v"
+     ],
+     [
+      "basketball",
+      "o"
+     ],
+     [
+      "now.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "I visited Al-Ula last year.",
+    "ar": "زرت العُلا العام الماضي.",
+    "pic": "🏜️",
+    "parts": [
+     [
+      "I",
+      "s"
+     ],
+     [
+      "visited",
+      "v"
+     ],
+     [
+      "Al-Ula",
+      "o"
+     ],
+     [
+      "last",
+      "x"
+     ],
+     [
+      "year.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "We are going to travel next week.",
+    "ar": "سوف نسافر الأسبوع القادم.",
+    "pic": "✈️",
+    "parts": [
+     [
+      "We",
+      "s"
+     ],
+     [
+      "are",
+      "a"
+     ],
+     [
+      "going",
+      "a"
+     ],
+     [
+      "to",
+      "a"
+     ],
+     [
+      "travel",
+      "v"
+     ],
+     [
+      "next",
+      "x"
+     ],
+     [
+      "week.",
+      "x"
+     ]
+    ]
+   },
+   {
+    "en": "Riyadh is the biggest city in Saudi Arabia.",
+    "ar": "الرياض أكبر مدينة في السعودية.",
+    "pic": "🏙️",
+    "parts": [
+     [
+      "Riyadh",
+      "s"
+     ],
+     [
+      "is",
+      "v"
+     ],
+     [
+      "the",
+      "x"
+     ],
+     [
+      "biggest",
+      "o"
+     ],
+     [
+      "city",
+      "o"
+     ],
+     [
+      "in",
+      "x"
+     ],
+     [
+      "Saudi",
+      "o"
+     ],
+     [
+      "Arabia.",
+      "o"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Yesterday I go to the market.",
+    "right": "Yesterday I went to the market.",
+    "why": "yesterday تدل على الماضي → went."
+   },
+   {
+    "wrong": "Look! She cooks now.",
+    "right": "Look! She is cooking now.",
+    "why": "now و Look تدلان على المستمر."
+   },
+   {
+    "wrong": "He is more tall than his brother.",
+    "right": "He is taller than his brother.",
+    "why": "tall قصيرة → taller."
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She ___ to school every day.",
+    "a": "walks",
+    "why": "every day + She → walks.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "walk",
+     "walks",
+     "walking"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Last night, we ___ a movie.",
+    "a": "watched",
+    "why": "Last night تدل على الماضي.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "watch",
+     "watched",
+     "are watching"
+    ]
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Tomorrow I ___ visit my aunt.",
+    "a": "am going to",
+    "why": "Tomorrow تدل على المستقبل.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "am going to",
+     "went",
+     "visits"
+    ]
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Find the error. (اختاري الجزء الخطأ): \"Did you went to the party?\"",
+    "a": "went",
+    "why": "بعد Did نستخدم الفعل الأساسي go.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "Did",
+     "you",
+     "went",
+     "to the party"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make a yes/no question. (كوّني سؤالًا): \"Your sister likes reading.\"",
+    "a": [
+     "Does your sister like reading?"
+    ],
+    "why": "Does + الفاعل + like بدون s.",
+    "rule": "مراجعة المستوى الرابع"
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Write a sentence about what you are doing now. (اكتبي جملة عما تفعلينه الآن)",
+    "a": [
+     "I am studying English.",
+     "I'm studying English.",
+     "I am learning English.",
+     "I'm learning English.",
+     "I am doing my homework.",
+     "I'm doing my homework.",
+     "I am reading.",
+     "I'm reading.",
+     "I am writing.",
+     "I'm writing.",
+     "I am answering questions.",
+     "I'm answering questions."
+    ],
+    "why": "الصيغة: I am + فعل + ing.",
+    "rule": "مراجعة المستوى الرابع"
+   }
+  ],
+  "pairs": [
+   [
+    "every day",
+    "كل يوم (مضارع بسيط)"
+   ],
+   [
+    "now",
+    "الآن (مستمر)"
+   ],
+   [
+    "yesterday",
+    "أمس (ماضٍ)"
+   ],
+   [
+    "tomorrow",
+    "غدًا (مستقبل)"
+   ],
+   [
+    "than",
+    "من (للمقارنة)"
+   ],
+   [
+    "How much",
+    "بكم"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My father ___ to Riyadh last week. (fly)",
+    "a": [
+     "flew"
+    ],
+    "why": "fly فعل شاذ ماضيه flew.",
+    "rule": "مراجعة المستوى الرابع"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Listen! Someone ___ at the door.",
+    "a": "is knocking",
+    "why": "Listen! تدل على المستمر.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "knocks",
+     "is knocking",
+     "knocked"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "Are",
+     "you",
+     "going",
+     "to",
+     "study",
+     "tonight?"
+    ],
+    "why": "Are + الفاعل + going to + الفعل + الزمن؟",
+    "rule": "مراجعة المستوى الرابع"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"This is the most good restaurant in town.\" is correct.",
+    "a": "False",
+    "why": "good → the best.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Make the sentence negative. (حوّلي الجملة إلى النفي): \"She went to the gym.\"",
+    "a": [
+     "She didn't go to the gym.",
+     "She did not go to the gym."
+    ],
+    "why": "didn't + go.",
+    "rule": "مراجعة المستوى الرابع"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "We ___ lunch at 2 o'clock every day. (have)",
+    "a": [
+     "have"
+    ],
+    "why": "We + عادة → have.",
+    "rule": "مراجعة المستوى الرابع"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ do you live? — In Arar.",
+    "a": "Where",
+    "why": "الإجابة مكان.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "When",
+     "Where",
+     "Who"
+    ]
+   },
+   {
+    "type": "order",
+    "skill": "grammar",
+    "q": "Put the words in the correct order. (رتّبي الكلمات)",
+    "a": [
+     "My",
+     "sister",
+     "is",
+     "older",
+     "than",
+     "me."
+    ],
+    "why": "الفاعل + is + الصفة er + than + المقارن به.",
+    "rule": "مراجعة المستوى الرابع"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I'm going to visit Makkah next month.\" is correct.",
+    "a": "True",
+    "why": "خطة مستقبلية بصيغة going to.",
+    "rule": "مراجعة المستوى الرابع",
+    "opts": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "type": "write",
+    "skill": "grammar",
+    "q": "Correct the sentence. (صحّحي الجملة): \"He don't like coffee.\"",
+    "a": [
+     "He doesn't like coffee.",
+     "He does not like coffee."
+    ],
+    "why": "مع He نستخدم doesn't.",
+    "rule": "مراجعة المستوى الرابع"
+   }
+  ],
+  "exit": {
+   "q": "Write 3 sentences: one about yesterday, one about now, one about tomorrow. (اكتبي ثلاث جمل عن الأمس والآن والغد)",
+   "model": "Yesterday I visited my aunt. Now I am studying. Tomorrow I am going to read a story."
+  }
+ }
+]

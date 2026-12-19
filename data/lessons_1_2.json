@@ -1,0 +1,7011 @@
+[
+ {
+  "id": "L1-01",
+  "lvl": 1,
+  "n": 1,
+  "title": "English Alphabet",
+  "titleAr": "الحروف الإنجليزية",
+  "skill": "phonics",
+  "goal": "أن تتمكني من التعرّف على الحروف الإنجليزية الستة والعشرين وترتيبها ونطق أسمائها بثقة.",
+  "warm": "هل تعلمين أن كل كلمة إنجليزية تقرئينها مكوّنة من 26 حرفًا فقط؟ كم حرفًا تستطيعين تسميته الآن؟",
+  "explain": "تتكوّن الأبجدية الإنجليزية من 26 حرفًا.\nتبدأ بالحرف A وتنتهي بالحرف Z.\nلكل حرف اسم نقوله عند التهجئة، مثل: A (إيه)، B (بي)، C (سي).\nترتيب الحروف مهم جدًا لاستخدام القاموس وترتيب الأسماء.\nنقسّم الحروف إلى مجموعات صغيرة لحفظها: A B C D E F G / H I J K L M N / O P Q R S T U / V W X Y Z.\nعند تهجئة كلمة نقول أسماء حروفها: cat = C - A - T.",
+  "simple": "تخيّلي الحروف كقطار من 26 عربة يبدأ بـ A وينتهي بـ Z. احفظي كل مرة مجموعة من 7 حروف فقط ورددّيها ثلاث مرات قبل الانتقال للمجموعة التالية.",
+  "examples": [
+   {
+    "en": "A - apple",
+    "ar": "A - تفاحة",
+    "pic": "🍎",
+    "say": "A, apple"
+   },
+   {
+    "en": "B - book",
+    "ar": "B - كتاب",
+    "pic": "📘",
+    "say": "B, book"
+   },
+   {
+    "en": "D - date",
+    "ar": "D - تمرة",
+    "pic": "🌴",
+    "say": "D, date"
+   },
+   {
+    "en": "M - moon",
+    "ar": "M - قمر",
+    "pic": "🌙",
+    "say": "M, moon"
+   },
+   {
+    "en": "S - school",
+    "ar": "S - مدرسة",
+    "pic": "🏫",
+    "say": "S, school"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter comes after B? (أي حرف يأتي بعد B؟)",
+    "opts": [
+     "A",
+     "C",
+     "D",
+     "E"
+    ],
+    "a": "C",
+    "why": "ترتيب الحروف: A ثم B ثم C، لذلك يأتي C بعد B مباشرة.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "How many letters are in the English alphabet? (كم عدد الحروف؟)",
+    "opts": [
+     "24",
+     "26",
+     "28",
+     "20"
+    ],
+    "a": "26",
+    "why": "الأبجدية الإنجليزية فيها 26 حرفًا من A إلى Z.",
+    "rule": "عدد الحروف الإنجليزية"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "The English alphabet starts with A and ends with Z.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، أول حرف هو A وآخر حرف هو Z.",
+    "rule": "بداية الأبجدية ونهايتها"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete the sequence: K, L, ___, N",
+    "a": [
+     "M",
+     "m"
+    ],
+    "why": "الترتيب الصحيح هو K L M N، فالحرف الناقص هو M.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "order",
+    "skill": "phonics",
+    "q": "Put the letters in alphabetical order. (رتّبي الحروف أبجديًا)",
+    "a": [
+     "D",
+     "F",
+     "H",
+     "K"
+    ],
+    "why": "الترتيب الأبجدي: D يأتي قبل F، ثم H، ثم K.",
+    "rule": "الترتيب الأبجدي"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "B, O, O, K",
+    "q": "Listen to the spelling. Which word is it? (استمعي للتهجئة)",
+    "opts": [
+     "book",
+     "look",
+     "cook",
+     "boot"
+    ],
+    "a": "book",
+    "why": "الحروف التي سمعتِها هي B-O-O-K وهي تكوّن كلمة book.",
+    "rule": "تهجئة الكلمات"
+   }
+  ],
+  "pairs": [
+   [
+    "A",
+    "إيه"
+   ],
+   [
+    "B",
+    "بي"
+   ],
+   [
+    "H",
+    "إتش"
+   ],
+   [
+    "J",
+    "جيه"
+   ],
+   [
+    "R",
+    "آر"
+   ],
+   [
+    "Y",
+    "واي"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter comes before G?",
+    "opts": [
+     "E",
+     "F",
+     "H",
+     "I"
+    ],
+    "a": "F",
+    "why": "الترتيب: E F G، فالحرف الذي يسبق G هو F.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "M",
+    "q": "Listen. Which letter do you hear? (أي حرف تسمعين؟)",
+    "opts": [
+     "N",
+     "M",
+     "W",
+     "H"
+    ],
+    "a": "M",
+    "why": "سمعتِ اسم الحرف M (إم).",
+    "rule": "أسماء الحروف"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete: W, X, ___, Z",
+    "a": [
+     "Y",
+     "y"
+    ],
+    "why": "الحروف الأخيرة هي W X Y Z، فالناقص Y.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "The letter Q comes after R.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، الحرف Q يأتي قبل R: P Q R S.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "order",
+    "skill": "phonics",
+    "q": "Put these letters in alphabetical order.",
+    "a": [
+     "B",
+     "E",
+     "L",
+     "T"
+    ],
+    "why": "B ثم E ثم L ثم T حسب ترتيب الأبجدية.",
+    "rule": "الترتيب الأبجدي"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter comes after P?",
+    "opts": [
+     "O",
+     "Q",
+     "R",
+     "S"
+    ],
+    "a": "Q",
+    "why": "الترتيب: O P Q، فالحرف بعد P هو Q.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "G",
+    "q": "Listen. Which letter do you hear?",
+    "opts": [
+     "J",
+     "G",
+     "Z",
+     "C"
+    ],
+    "a": "G",
+    "why": "سمعتِ اسم الحرف G (جي).",
+    "rule": "أسماء الحروف"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete: D, E, ___, G",
+    "a": [
+     "F",
+     "f"
+    ],
+    "why": "الترتيب D E F G، فالناقص F.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "The letter J comes between I and K.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح: I J K.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "order",
+    "skill": "phonics",
+    "q": "Put these letters in alphabetical order.",
+    "a": [
+     "C",
+     "H",
+     "N",
+     "W"
+    ],
+    "why": "C ثم H ثم N ثم W حسب ترتيب الأبجدية.",
+    "rule": "الترتيب الأبجدي"
+   }
+  ],
+  "exit": {
+   "q": "Write the letters from A to G in order. (اكتبي الحروف من A إلى G بالترتيب)",
+   "model": "A B C D E F G"
+  }
+ },
+ {
+  "id": "L1-02",
+  "lvl": 1,
+  "n": 2,
+  "title": "Capital and Small Letters",
+  "titleAr": "الحروف الكبيرة والصغيرة",
+  "skill": "writing",
+  "goal": "أن تتمكني من التمييز بين الحروف الكبيرة والصغيرة ومعرفة متى نستخدم الحرف الكبير.",
+  "warm": "انظري إلى اسم مدينتكِ بالإنجليزية: Arar. لماذا تظنين أن الحرف الأول كُتب بشكل مختلف؟",
+  "explain": "لكل حرف إنجليزي شكلان: كبير (Capital) وصغير (small)، مثل A و a.\nنستخدم الحرف الكبير في بداية الجملة: My name is Sara.\nونستخدمه في أسماء الأشخاص والمدن والدول: Noura, Arar, Saudi Arabia.\nوالضمير I (أنا) يُكتب دائمًا كبيرًا.\nأيام الأسبوع والأشهر تبدأ بحرف كبير: Monday, March.\nباقي الكلمات داخل الجملة تُكتب بحروف صغيرة.",
+  "simple": "تذكّري القاعدة الذهبية: البداية والأسماء = حرف كبير. إذا كانت الكلمة أول الجملة، أو اسم شخص أو مكان، أو كلمة I، فابدئيها بحرف كبير.",
+  "examples": [
+   {
+    "en": "A a",
+    "ar": "حرف A كبير وصغير",
+    "pic": "🔠",
+    "say": "A"
+   },
+   {
+    "en": "My name is Huda.",
+    "ar": "اسمي هدى.",
+    "pic": "👩‍🎓"
+   },
+   {
+    "en": "I live in Arar.",
+    "ar": "أعيش في عرعر.",
+    "pic": "🏙️"
+   },
+   {
+    "en": "Riyadh",
+    "ar": "الرياض",
+    "pic": "🕌"
+   },
+   {
+    "en": "Saudi Arabia",
+    "ar": "السعودية",
+    "pic": "🇸🇦"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which is the small letter of G?",
+    "opts": [
+     "q",
+     "g",
+     "j",
+     "y"
+    ],
+    "a": "g",
+    "why": "الحرف G الكبير يقابله g الصغير.",
+    "rule": "الحروف الكبيرة والصغيرة"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which word is written correctly?",
+    "opts": [
+     "riyadh",
+     "Riyadh",
+     "rIyadh",
+     "riYadh"
+    ],
+    "a": "Riyadh",
+    "why": "Riyadh اسم مدينة، وأسماء المدن تبدأ بحرف كبير.",
+    "rule": "الحرف الكبير في أسماء الأماكن"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "The word \"I\" (أنا) is always a capital letter.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، الضمير I يُكتب كبيرًا دائمًا حتى في وسط الجملة.",
+    "rule": "كتابة الضمير I"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which sentence is correct?",
+    "opts": [
+     "my sister is nice.",
+     "My sister is nice.",
+     "My Sister Is Nice.",
+     "my Sister is nice."
+    ],
+    "a": "My sister is nice.",
+    "why": "تبدأ الجملة بحرف كبير، وبقية الكلمات العادية صغيرة.",
+    "rule": "الحرف الكبير في بداية الجملة"
+   },
+   {
+    "type": "match",
+    "skill": "writing",
+    "q": "Match each capital letter with its small letter.",
+    "a": [
+     [
+      "B",
+      "b"
+     ],
+     [
+      "D",
+      "d"
+     ],
+     [
+      "Q",
+      "q"
+     ],
+     [
+      "R",
+      "r"
+     ]
+    ],
+    "why": "لكل حرف كبير شكل صغير يقابله.",
+    "rule": "الحروف الكبيرة والصغيرة"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Rewrite correctly: my name is noura. (أعيدي الكتابة بشكل صحيح)",
+    "a": [
+     "My name is Noura.",
+     "My name is Noura"
+    ],
+    "why": "نبدأ الجملة بحرف كبير، واسم Noura يبدأ بحرف كبير لأنه اسم شخص.",
+    "rule": "الحرف الكبير في البداية والأسماء"
+   }
+  ],
+  "pairs": [
+   [
+    "A",
+    "a"
+   ],
+   [
+    "E",
+    "e"
+   ],
+   [
+    "H",
+    "h"
+   ],
+   [
+    "N",
+    "n"
+   ],
+   [
+    "T",
+    "t"
+   ],
+   [
+    "L",
+    "l"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which is the capital letter of e?",
+    "opts": [
+     "F",
+     "E",
+     "B",
+     "C"
+    ],
+    "a": "E",
+    "why": "الحرف e الصغير يقابله E الكبير.",
+    "rule": "الحروف الكبيرة والصغيرة"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "We write \"saudi arabia\" with small letters.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، أسماء الدول تبدأ بحرف كبير: Saudi Arabia.",
+    "rule": "الحرف الكبير في أسماء الأماكن"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which sentence is correct?",
+    "opts": [
+     "i am a student.",
+     "I am a student.",
+     "I Am A Student.",
+     "i Am a student."
+    ],
+    "a": "I am a student.",
+    "why": "الجملة تبدأ بحرف كبير، والضمير I كبير دائمًا.",
+    "rule": "كتابة الضمير I"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Rewrite correctly: she lives in jeddah.",
+    "a": [
+     "She lives in Jeddah.",
+     "She lives in Jeddah"
+    ],
+    "why": "She بحرف كبير لأنها أول الجملة، وJeddah اسم مدينة.",
+    "rule": "الحرف الكبير في البداية والأسماء"
+   },
+   {
+    "type": "match",
+    "skill": "writing",
+    "q": "Match the capital and small letters.",
+    "a": [
+     [
+      "G",
+      "g"
+     ],
+     [
+      "M",
+      "m"
+     ],
+     [
+      "Y",
+      "y"
+     ],
+     [
+      "F",
+      "f"
+     ]
+    ],
+    "why": "كل حرف كبير وشكله الصغير.",
+    "rule": "الحروف الكبيرة والصغيرة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which is the small letter of B?",
+    "opts": [
+     "d",
+     "b",
+     "p",
+     "q"
+    ],
+    "a": "b",
+    "why": "الحرف B الكبير يقابله b الصغير؛ انتبهي لعدم الخلط مع d.",
+    "rule": "الحروف الكبيرة والصغيرة"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "\"Friday\" starts with a capital letter.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، أيام الأسبوع تبدأ بحرف كبير.",
+    "rule": "الحرف الكبير في الأيام والأشهر"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which word needs a capital letter?",
+    "opts": [
+     "school",
+     "mecca",
+     "book",
+     "pen"
+    ],
+    "a": "mecca",
+    "why": "Mecca (مكة) اسم مدينة فيجب أن تبدأ بحرف كبير.",
+    "rule": "الحرف الكبير في أسماء الأماكن"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Rewrite correctly: my friend is reem.",
+    "a": [
+     "My friend is Reem.",
+     "My friend is Reem"
+    ],
+    "why": "My أول الجملة، وReem اسم شخص، فكلاهما بحرف كبير.",
+    "rule": "الحرف الكبير في البداية والأسماء"
+   },
+   {
+    "type": "match",
+    "skill": "writing",
+    "q": "Match the capital and small letters.",
+    "a": [
+     [
+      "A",
+      "a"
+     ],
+     [
+      "H",
+      "h"
+     ],
+     [
+      "J",
+      "j"
+     ],
+     [
+      "N",
+      "n"
+     ]
+    ],
+    "why": "كل حرف كبير وشكله الصغير.",
+    "rule": "الحروف الكبيرة والصغيرة"
+   }
+  ],
+  "exit": {
+   "q": "Write your city name and one sentence about it with correct capital letters. (اكتبي اسم مدينتكِ وجملة عنها)",
+   "model": "Arar. I live in Arar."
+  }
+ },
+ {
+  "id": "L1-03",
+  "lvl": 1,
+  "n": 3,
+  "title": "Letter Sounds",
+  "titleAr": "أصوات الحروف",
+  "skill": "phonics",
+  "goal": "أن تتمكني من ربط كل حرف بصوته داخل الكلمة، والتعرّف على الصوت الأول في الكلمات.",
+  "warm": "اسم الحرف B هو (بي)، لكن هل نقول (بي-آت) عند قراءة كلمة bat؟ ما الفرق بين اسم الحرف وصوته؟",
+  "explain": "لكل حرف اسم وصوت. الاسم نستخدمه في التهجئة، والصوت نستخدمه في القراءة.\nالحرف b صوته (بـ) كما في bag.\nالحرف m صوته (مـ) كما في milk.\nالحرف s صوته (سـ) كما في sun.\nالحرف c غالبًا صوته (كـ) كما في cup، والحرف g غالبًا صوته (جـ مصرية) كما في girl.\nعندما تعرفين أصوات الحروف تستطيعين قراءة كلمات جديدة بنفسكِ.",
+  "simple": "لا تقولي اسم الحرف عند القراءة، بل قولي أول صوت تسمعينه في كلمة مألوفة: f مثل fish = (فـ)، t مثل tea = (تـ). اربطي كل حرف بكلمة تحبينها.",
+  "examples": [
+   {
+    "en": "b - bag",
+    "ar": "حقيبة",
+    "pic": "👜",
+    "say": "bag"
+   },
+   {
+    "en": "f - fish",
+    "ar": "سمكة",
+    "pic": "🐟",
+    "say": "fish"
+   },
+   {
+    "en": "m - milk",
+    "ar": "حليب",
+    "pic": "🥛",
+    "say": "milk"
+   },
+   {
+    "en": "s - sun",
+    "ar": "شمس",
+    "pic": "☀️",
+    "say": "sun"
+   },
+   {
+    "en": "t - tea",
+    "ar": "شاي",
+    "pic": "🍵",
+    "say": "tea"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "What is the first sound in \"pen\"?",
+    "opts": [
+     "/b/",
+     "/p/",
+     "/f/",
+     "/m/"
+    ],
+    "a": "/p/",
+    "why": "كلمة pen تبدأ بالحرف p وصوته (پ).",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "map",
+    "q": "Listen. What is the first letter of the word? (ما أول حرف؟)",
+    "opts": [
+     "n",
+     "m",
+     "w",
+     "b"
+    ],
+    "a": "m",
+    "why": "الكلمة map تبدأ بصوت (مـ) وهو صوت الحرف m.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Which picture starts with the sound /s/?",
+    "opts": [
+     "☀️",
+     "🐟",
+     "🍎",
+     "📘"
+    ],
+    "a": "☀️",
+    "why": "sun (شمس) تبدأ بصوت (سـ).",
+    "rule": "الصوت الأول في الكلمة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "desk",
+    "q": "Listen. What is the first letter?",
+    "opts": [
+     "b",
+     "d",
+     "t",
+     "p"
+    ],
+    "a": "d",
+    "why": "desk تبدأ بصوت (د) وهو صوت الحرف d.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word starts with the same sound as \"fan\"?",
+    "opts": [
+     "van",
+     "fox",
+     "pan",
+     "man"
+    ],
+    "a": "fox",
+    "why": "fan و fox كلاهما يبدأ بصوت (فـ) للحرف f.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "The word for 🐟 is ___ish. Write the missing first letter.",
+    "a": [
+     "f",
+     "F"
+    ],
+    "why": "كلمة fish تبدأ بالحرف f.",
+    "rule": "الصوت الأول في الكلمة"
+   }
+  ],
+  "pairs": [
+   [
+    "bag",
+    "حقيبة"
+   ],
+   [
+    "fish",
+    "سمكة"
+   ],
+   [
+    "milk",
+    "حليب"
+   ],
+   [
+    "sun",
+    "شمس"
+   ],
+   [
+    "tea",
+    "شاي"
+   ],
+   [
+    "desk",
+    "مكتب"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "lamp",
+    "q": "Listen. What is the first letter?",
+    "opts": [
+     "l",
+     "r",
+     "n",
+     "i"
+    ],
+    "a": "l",
+    "why": "lamp تبدأ بصوت (لـ) للحرف l.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "What is the first sound in \"girl\"?",
+    "opts": [
+     "/j/",
+     "/g/",
+     "/k/",
+     "/d/"
+    ],
+    "a": "/g/",
+    "why": "girl تبدأ بصوت (g) مثل الجيم المصرية.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Which picture starts with the sound /b/?",
+    "opts": [
+     "🍵",
+     "👜",
+     "🐟",
+     "☀️"
+    ],
+    "a": "👜",
+    "why": "bag (حقيبة) تبدأ بصوت (بـ).",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Write the first letter: ___ea (🍵)",
+    "a": [
+     "t",
+     "T"
+    ],
+    "why": "كلمة tea تبدأ بصوت (تـ) للحرف t.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "The word \"cup\" starts with the sound /k/.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، الحرف c في cup صوته (كـ).",
+    "rule": "صوت الحرف c"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "nose",
+    "q": "Listen. What is the first letter?",
+    "opts": [
+     "m",
+     "n",
+     "h",
+     "l"
+    ],
+    "a": "n",
+    "why": "nose تبدأ بصوت (نـ) للحرف n.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word starts with the same sound as \"red\"?",
+    "opts": [
+     "rice",
+     "leg",
+     "wet",
+     "bed"
+    ],
+    "a": "rice",
+    "why": "red و rice كلاهما يبدأ بصوت الحرف r.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Which picture starts with the sound /m/?",
+    "opts": [
+     "🌙",
+     "🍎",
+     "📘",
+     "🐟"
+    ],
+    "a": "🌙",
+    "why": "moon (قمر) تبدأ بصوت (مـ).",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Write the first letter: ___ilk (🥛)",
+    "a": [
+     "m",
+     "M"
+    ],
+    "why": "كلمة milk تبدأ بصوت (مـ) للحرف m.",
+    "rule": "الصوت الأول في الكلمة"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "The word \"hat\" starts with the sound /t/.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، hat تبدأ بصوت (هـ) للحرف h.",
+    "rule": "الصوت الأول في الكلمة"
+   }
+  ],
+  "exit": {
+   "q": "Write 3 words that start with the sound /b/. (اكتبي 3 كلمات تبدأ بصوت b)",
+   "model": "bag, book, bed"
+  }
+ },
+ {
+  "id": "L1-04",
+  "lvl": 1,
+  "n": 4,
+  "title": "Vowels and Consonants",
+  "titleAr": "الحروف المتحركة والساكنة",
+  "skill": "phonics",
+  "goal": "أن تتمكني من التمييز بين الحروف المتحركة (Vowels) والحروف الساكنة (Consonants) في الكلمات.",
+  "warm": "هل يمكنكِ نطق كلمة مكتوبة هكذا: ct؟ ماذا ينقصها لتصبح cat؟",
+  "explain": "الحروف الإنجليزية نوعان: متحركة (Vowels) وساكنة (Consonants).\nالحروف المتحركة خمسة فقط: a, e, i, o, u.\nبقية الحروف الـ21 ساكنة، مثل b, c, d, f, m, s, t.\nكل كلمة إنجليزية تقريبًا تحتوي على حرف متحرك واحد على الأقل.\nالحرف المتحرك يشبه الحركات في العربية (الفتحة والكسرة والضمة) لأنه يساعدنا على النطق.\nمثال: في كلمة bed الحرف المتحرك هو e، والحرفان b و d ساكنان.",
+  "simple": "احفظي الحروف المتحركة بجملة قصيرة: a, e, i, o, u. أي حرف ليس من هذه الخمسة فهو ساكن. ابحثي في كل كلمة عن هذه الخمسة أولًا.",
+  "examples": [
+   {
+    "en": "a - bag",
+    "ar": "a حرف متحرك",
+    "pic": "👜",
+    "say": "bag"
+   },
+   {
+    "en": "e - pen",
+    "ar": "e حرف متحرك",
+    "pic": "🖊️",
+    "say": "pen"
+   },
+   {
+    "en": "i - pin",
+    "ar": "i حرف متحرك",
+    "pic": "📌",
+    "say": "pin"
+   },
+   {
+    "en": "o - box",
+    "ar": "o حرف متحرك",
+    "pic": "📦",
+    "say": "box"
+   },
+   {
+    "en": "u - cup",
+    "ar": "u حرف متحرك",
+    "pic": "☕",
+    "say": "cup"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter is a vowel?",
+    "opts": [
+     "b",
+     "o",
+     "t",
+     "m"
+    ],
+    "a": "o",
+    "why": "o من الحروف المتحركة الخمسة: a e i o u.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "There are five vowels in English: a, e, i, o, u.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، الحروف المتحركة هي a e i o u.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter is a consonant?",
+    "opts": [
+     "a",
+     "e",
+     "s",
+     "u"
+    ],
+    "a": "s",
+    "why": "s ليس من الحروف المتحركة الخمسة، إذًا هو ساكن.",
+    "rule": "الحروف الساكنة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "What is the vowel in the word \"sun\"?",
+    "opts": [
+     "s",
+     "u",
+     "n",
+     "none"
+    ],
+    "a": "u",
+    "why": "في كلمة sun الحرف المتحرك الوحيد هو u.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add the missing vowel: c___p (☕)",
+    "a": [
+     "u",
+     "U"
+    ],
+    "why": "الكلمة cup والحرف المتحرك فيها u.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "match",
+    "skill": "phonics",
+    "q": "Match each word with its vowel.",
+    "a": [
+     [
+      "hat",
+      "a"
+     ],
+     [
+      "bed",
+      "e"
+     ],
+     [
+      "pin",
+      "i"
+     ],
+     [
+      "hot",
+      "o"
+     ]
+    ],
+    "why": "لكل كلمة حرف متحرك واحد في وسطها.",
+    "rule": "الحروف المتحركة"
+   }
+  ],
+  "pairs": [
+   [
+    "bag",
+    "حقيبة"
+   ],
+   [
+    "pen",
+    "قلم"
+   ],
+   [
+    "pin",
+    "دبوس"
+   ],
+   [
+    "box",
+    "صندوق"
+   ],
+   [
+    "cup",
+    "كوب"
+   ],
+   [
+    "bed",
+    "سرير"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which group has only vowels?",
+    "opts": [
+     "a, e, i",
+     "a, b, c",
+     "o, p, u",
+     "e, t, i"
+    ],
+    "a": "a, e, i",
+    "why": "a و e و i كلها حروف متحركة.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "The letter \"k\" is a vowel.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، k حرف ساكن، والمتحركة فقط a e i o u.",
+    "rule": "الحروف الساكنة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "box",
+    "q": "Listen. What is the vowel in the word?",
+    "opts": [
+     "a",
+     "e",
+     "o",
+     "u"
+    ],
+    "a": "o",
+    "why": "الكلمة box والحرف المتحرك فيها o.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add the missing vowel: p___n (🖊️)",
+    "a": [
+     "e",
+     "E"
+    ],
+    "why": "الكلمة pen والحرف المتحرك فيها e.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "How many consonants are in \"desk\"?",
+    "opts": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": "3",
+    "why": "في desk الحروف d و s و k ساكنة، وe متحرك، فعددها 3.",
+    "rule": "الحروف الساكنة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter is NOT a vowel?",
+    "opts": [
+     "a",
+     "i",
+     "r",
+     "u"
+    ],
+    "a": "r",
+    "why": "r حرف ساكن، أما a و i و u فمتحركة.",
+    "rule": "الحروف الساكنة"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "Every vowel is also a consonant.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، الحرف إما متحرك أو ساكن.",
+    "rule": "الحروف المتحركة والساكنة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "fish",
+    "q": "Listen. What is the vowel in the word?",
+    "opts": [
+     "a",
+     "e",
+     "i",
+     "o"
+    ],
+    "a": "i",
+    "why": "الكلمة fish والحرف المتحرك فيها i.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add the missing vowel: b___g (👜)",
+    "a": [
+     "a",
+     "A"
+    ],
+    "why": "الكلمة bag والحرف المتحرك فيها a.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "What is the vowel in the word \"milk\"?",
+    "opts": [
+     "m",
+     "i",
+     "l",
+     "k"
+    ],
+    "a": "i",
+    "why": "في كلمة milk الحرف المتحرك الوحيد هو i.",
+    "rule": "الحروف المتحركة"
+   }
+  ],
+  "exit": {
+   "q": "Write the 5 vowels and one word for each. (اكتبي الحروف المتحركة وكلمة لكل حرف)",
+   "model": "a - bag, e - pen, i - pin, o - box, u - cup"
+  }
+ },
+ {
+  "id": "L1-05",
+  "lvl": 1,
+  "n": 5,
+  "title": "Short Vowels",
+  "titleAr": "الحروف المتحركة القصيرة",
+  "skill": "phonics",
+  "goal": "أن تتمكني من نطق الأصوات القصيرة للحروف المتحركة وتمييزها في كلمات قصيرة.",
+  "warm": "قولي بصوت مسموع: bat, bet, bit. لاحظي كيف يتغيّر المعنى بتغيّر صوت واحد فقط!",
+  "explain": "لكل حرف متحرك صوت قصير يظهر غالبًا في الكلمات القصيرة.\na القصيرة تشبه الفتحة المفتوحة: cat.\ne القصيرة تشبه (إ) خفيفة: bed.\ni القصيرة تشبه الكسرة القصيرة: sit.\no القصيرة تشبه (أو) مفتوحة: hot.\nu القصيرة تشبه (أ) خفيفة: bus.\nتغيير الحرف المتحرك يغيّر الكلمة: pen ← pin.",
+  "simple": "احفظي خمس كلمات مفتاحية: cat - bed - sit - hot - bus. عند قراءة كلمة جديدة قصيرة قارني الحرف المتحرك فيها بالكلمة المفتاحية وانطقيه بنفس الطريقة.",
+  "examples": [
+   {
+    "en": "cat",
+    "ar": "قطة",
+    "pic": "🐱"
+   },
+   {
+    "en": "bed",
+    "ar": "سرير",
+    "pic": "🛏️"
+   },
+   {
+    "en": "sit",
+    "ar": "يجلس",
+    "pic": "🪑"
+   },
+   {
+    "en": "hot",
+    "ar": "حار",
+    "pic": "🔥"
+   },
+   {
+    "en": "bus",
+    "ar": "حافلة",
+    "pic": "🚌"
+   }
+  ],
+  "guided": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "hat",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "hat",
+     "hot",
+     "hit",
+     "hut"
+    ],
+    "a": "hat",
+    "why": "سمعتِ صوت a القصيرة في hat.",
+    "rule": "صوت a القصير"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has the same vowel sound as \"bed\"?",
+    "opts": [
+     "red",
+     "bad",
+     "bid",
+     "bud"
+    ],
+    "a": "red",
+    "why": "bed و red فيهما صوت e القصيرة.",
+    "rule": "صوت e القصير"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"bus\".",
+    "opts": [
+     "🚌",
+     "🛏️",
+     "🐱",
+     "🔥"
+    ],
+    "a": "🚌",
+    "why": "bus تعني حافلة وفيها صوت u القصيرة.",
+    "rule": "صوت u القصير"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "pin",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "pan",
+     "pen",
+     "pin",
+     "pun"
+    ],
+    "a": "pin",
+    "why": "سمعتِ صوت i القصيرة في pin.",
+    "rule": "صوت i القصير"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete with a short vowel: h___t (🔥 = hot)",
+    "a": [
+     "o",
+     "O"
+    ],
+    "why": "كلمة hot فيها صوت o القصيرة.",
+    "rule": "صوت o القصير"
+   },
+   {
+    "type": "match",
+    "skill": "phonics",
+    "q": "Match each word with its short vowel.",
+    "a": [
+     [
+      "map",
+      "a"
+     ],
+     [
+      "ten",
+      "e"
+     ],
+     [
+      "big",
+      "i"
+     ],
+     [
+      "sun",
+      "u"
+     ]
+    ],
+    "why": "كل كلمة فيها حرف متحرك قصير واحد.",
+    "rule": "الأصوات القصيرة"
+   }
+  ],
+  "pairs": [
+   [
+    "cat",
+    "قطة"
+   ],
+   [
+    "bed",
+    "سرير"
+   ],
+   [
+    "sit",
+    "يجلس"
+   ],
+   [
+    "hot",
+    "حار"
+   ],
+   [
+    "bus",
+    "حافلة"
+   ],
+   [
+    "big",
+    "كبير"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "cup",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "cap",
+     "cop",
+     "cup",
+     "cut"
+    ],
+    "a": "cup",
+    "why": "سمعتِ صوت u القصيرة في cup.",
+    "rule": "صوت u القصير"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a short \"o\" sound?",
+    "opts": [
+     "dog",
+     "dig",
+     "dug",
+     "dag"
+    ],
+    "a": "dog",
+    "why": "dog (كلب) فيها صوت o القصيرة.",
+    "rule": "صوت o القصير"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Change one vowel: pen → p___n (دبوس pin)",
+    "a": [
+     "i",
+     "I"
+    ],
+    "why": "بتغيير e إلى i تصبح الكلمة pin.",
+    "rule": "تغيير الحرف المتحرك"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"cat\".",
+    "opts": [
+     "🐱",
+     "🐟",
+     "🛏️",
+     "🚌"
+    ],
+    "a": "🐱",
+    "why": "cat تعني قطة.",
+    "rule": "صوت a القصير"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "\"Sit\" and \"big\" have the same short vowel sound.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، كلتاهما فيها صوت i القصيرة.",
+    "rule": "صوت i القصير"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "bag",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "bag",
+     "beg",
+     "big",
+     "bug"
+    ],
+    "a": "bag",
+    "why": "سمعتِ صوت a القصيرة في bag.",
+    "rule": "صوت a القصير"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a short \"e\" sound?",
+    "opts": [
+     "net",
+     "nut",
+     "not",
+     "nit"
+    ],
+    "a": "net",
+    "why": "net (شبكة) فيها صوت e القصيرة.",
+    "rule": "صوت e القصير"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Change one vowel: hat → h___t (حار hot)",
+    "a": [
+     "o",
+     "O"
+    ],
+    "why": "بتغيير a إلى o تصبح الكلمة hot.",
+    "rule": "تغيير الحرف المتحرك"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"bed\".",
+    "opts": [
+     "🛏️",
+     "🐱",
+     "🔥",
+     "☕"
+    ],
+    "a": "🛏️",
+    "why": "bed تعني سرير.",
+    "rule": "صوت e القصير"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "\"Bus\" and \"box\" have the same vowel sound.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، bus فيها صوت u وbox فيها صوت o.",
+    "rule": "الأصوات القصيرة"
+   }
+  ],
+  "exit": {
+   "q": "Write one word for each short vowel: a, e, i, o, u.",
+   "model": "cat, bed, sit, hot, bus"
+  }
+ },
+ {
+  "id": "L1-06",
+  "lvl": 1,
+  "n": 6,
+  "title": "Long Vowels",
+  "titleAr": "الحروف المتحركة الطويلة",
+  "skill": "phonics",
+  "goal": "أن تتمكني من التمييز بين الصوت القصير والطويل للحرف المتحرك ومعرفة أثر حرف e الصامت.",
+  "warm": "ما الفرق في النطق بين hat (قبعة) و hate (يكره)؟ حرف واحد غيّر كل شيء!",
+  "explain": "الحرف المتحرك الطويل يُنطق مثل اسمه: a = (إيه)، i = (آي)، o = (أو).\nمن أشهر طرق الصوت الطويل: حرف e في آخر الكلمة لا يُنطق (Silent e).\nالـ e الصامتة تجعل الحرف المتحرك قبلها طويلًا: cap ← cape.\nأمثلة: kit ← kite، hop ← hope، cut ← cute.\nأيضًا حرفان متحركان معًا يعطيان غالبًا صوتًا طويلًا: rain, tree, boat.\nالقاعدة المختصرة: الأول يتكلم والثاني يسكت.",
+  "simple": "إذا رأيتِ e في آخر كلمة قصيرة فلا تنطقيها، وانطقي الحرف المتحرك الذي قبلها باسمه. مثال: bike = (بايك) وليس (بِكي).",
+  "examples": [
+   {
+    "en": "cake",
+    "ar": "كعكة",
+    "pic": "🎂"
+   },
+   {
+    "en": "kite",
+    "ar": "طائرة ورقية",
+    "pic": "🪁"
+   },
+   {
+    "en": "home",
+    "ar": "منزل",
+    "pic": "🏠"
+   },
+   {
+    "en": "rain",
+    "ar": "مطر",
+    "pic": "🌧️"
+   },
+   {
+    "en": "tree",
+    "ar": "شجرة",
+    "pic": "🌳"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a long \"a\" sound?",
+    "opts": [
+     "cap",
+     "cape",
+     "cat",
+     "can"
+    ],
+    "a": "cape",
+    "why": "الـ e في آخر cape تجعل a طويلة تُنطق (إيه).",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "In the word \"kite\", we do not say the final e.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، الـ e في آخر kite صامتة لا تُنطق.",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "note",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "not",
+     "note",
+     "nut",
+     "net"
+    ],
+    "a": "note",
+    "why": "سمعتِ صوت o الطويل في note بسبب e الصامتة.",
+    "rule": "حرف e الصامت"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add silent e to make a new word: kit → ___",
+    "a": [
+     "kite"
+    ],
+    "why": "بإضافة e تصبح kit كلمة kite وi تُنطق طويلة (آي).",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a SHORT vowel sound?",
+    "opts": [
+     "bike",
+     "hope",
+     "cut",
+     "cute"
+    ],
+    "a": "cut",
+    "why": "cut ليس في آخرها e، فالصوت قصير.",
+    "rule": "الأصوات القصيرة والطويلة"
+   },
+   {
+    "type": "match",
+    "skill": "phonics",
+    "q": "Match short and long words.",
+    "a": [
+     [
+      "hop",
+      "hope"
+     ],
+     [
+      "cub",
+      "cube"
+     ],
+     [
+      "pin",
+      "pine"
+     ],
+     [
+      "tap",
+      "tape"
+     ]
+    ],
+    "why": "إضافة e الصامتة تحوّل الصوت القصير إلى طويل.",
+    "rule": "حرف e الصامت"
+   }
+  ],
+  "pairs": [
+   [
+    "cake",
+    "كعكة"
+   ],
+   [
+    "kite",
+    "طائرة ورقية"
+   ],
+   [
+    "home",
+    "منزل"
+   ],
+   [
+    "rain",
+    "مطر"
+   ],
+   [
+    "tree",
+    "شجرة"
+   ],
+   [
+    "boat",
+    "قارب"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "bike",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "big",
+     "bike",
+     "bake",
+     "back"
+    ],
+    "a": "bike",
+    "why": "سمعتِ صوت i الطويل (آي) في bike.",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a long \"o\" sound?",
+    "opts": [
+     "hot",
+     "box",
+     "home",
+     "dog"
+    ],
+    "a": "home",
+    "why": "home فيها e صامتة تجعل o طويلة.",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add silent e: cub → ___",
+    "a": [
+     "cube"
+    ],
+    "why": "بإضافة e تصبح cub كلمة cube (مكعّب).",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"rain\".",
+    "opts": [
+     "🌧️",
+     "🌳",
+     "🎂",
+     "🏠"
+    ],
+    "a": "🌧️",
+    "why": "rain تعني مطر، وai تعطي صوت a طويل.",
+    "rule": "حرفان متحركان معًا"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "\"Cap\" and \"cape\" have the same vowel sound.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، cap فيها a قصيرة وcape فيها a طويلة.",
+    "rule": "الأصوات القصيرة والطويلة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "cake",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "cat",
+     "cake",
+     "cap",
+     "kick"
+    ],
+    "a": "cake",
+    "why": "سمعتِ صوت a الطويل في cake.",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a long \"i\" sound?",
+    "opts": [
+     "pin",
+     "sit",
+     "time",
+     "big"
+    ],
+    "a": "time",
+    "why": "time فيها e صامتة تجعل i طويلة (آي).",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add silent e: hop → ___",
+    "a": [
+     "hope"
+    ],
+    "why": "بإضافة e تصبح hop كلمة hope (أمل).",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"tree\".",
+    "opts": [
+     "🌳",
+     "🌧️",
+     "🪁",
+     "🎂"
+    ],
+    "a": "🌳",
+    "why": "tree تعني شجرة، وee تعطي صوت e طويل.",
+    "rule": "حرفان متحركان معًا"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "In \"rain\", the letters \"ai\" make a long a sound.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، ai معًا تُنطق (إيه) طويلة.",
+    "rule": "حرفان متحركان معًا"
+   }
+  ],
+  "exit": {
+   "q": "Write two pairs of words: short and long (e.g. cap / cape).",
+   "model": "kit / kite, hop / hope"
+  }
+ },
+ {
+  "id": "L1-07",
+  "lvl": 1,
+  "n": 7,
+  "title": "Blending Sounds",
+  "titleAr": "دمج الأصوات",
+  "skill": "phonics",
+  "goal": "أن تتمكني من دمج أصوات الحروف لقراءة كلمات جديدة، وتقطيع الكلمة إلى أصواتها.",
+  "warm": "إذا قلتُ لكِ الأصوات: (س) (أ) (ن)، ما الكلمة التي تتكوّن منها؟",
+  "explain": "الدمج (Blending) هو جمع أصوات الحروف بسرعة لنقرأ الكلمة.\nالخطوة 1: انطقي صوت كل حرف: s - u - n.\nالخطوة 2: كرّري الأصوات بسرعة أكبر.\nالخطوة 3: ادمجيها في كلمة واحدة: sun.\nالعكس اسمه التقطيع (Segmenting): نقسم الكلمة إلى أصواتها لنكتبها: map = m - a - p.\nبالدمج تقرئين، وبالتقطيع تكتبين.",
+  "simple": "تخيّلي الأصوات كحبات خرز في خيط: حرّكي إصبعكِ تحت كل حرف وانطقي صوته، ثم مرّري إصبعكِ بسرعة تحت الكلمة كلها وانطقيها مرة واحدة.",
+  "examples": [
+   {
+    "en": "s - u - n = sun",
+    "ar": "شمس",
+    "pic": "☀️",
+    "say": "sun"
+   },
+   {
+    "en": "m - a - p = map",
+    "ar": "خريطة",
+    "pic": "🗺️",
+    "say": "map"
+   },
+   {
+    "en": "p - e - n = pen",
+    "ar": "قلم",
+    "pic": "🖊️",
+    "say": "pen"
+   },
+   {
+    "en": "f - i - sh = fish",
+    "ar": "سمكة",
+    "pic": "🐟",
+    "say": "fish"
+   },
+   {
+    "en": "b - u - s = bus",
+    "ar": "حافلة",
+    "pic": "🚌",
+    "say": "bus"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Blend the sounds: d - o - g",
+    "opts": [
+     "dig",
+     "dog",
+     "dug",
+     "log"
+    ],
+    "a": "dog",
+    "why": "عند دمج d و o و g نحصل على dog.",
+    "rule": "دمج الأصوات"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "cup",
+    "q": "Listen to the word. How many sounds does it have?",
+    "opts": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "a": "3",
+    "why": "كلمة cup فيها ثلاثة أصوات: c - u - p.",
+    "rule": "تقطيع الكلمة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Blend: s - u - n. Choose the picture.",
+    "opts": [
+     "☀️",
+     "🌙",
+     "🐟",
+     "🚌"
+    ],
+    "a": "☀️",
+    "why": "s-u-n = sun وتعني شمس.",
+    "rule": "دمج الأصوات"
+   }
+  ],
+  "independent": [
+   {
+    "type": "order",
+    "skill": "spelling",
+    "q": "Put the sounds in order to make \"map\".",
+    "a": [
+     "m",
+     "a",
+     "p"
+    ],
+    "why": "map = m ثم a ثم p.",
+    "rule": "تقطيع الكلمة"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "bed"
+    ],
+    "why": "الأصوات b - e - d تكوّن bed.",
+    "rule": "تقطيع الكلمة",
+    "say": "bed"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Blend the sounds: n - e - t",
+    "opts": [
+     "nut",
+     "not",
+     "net",
+     "nit"
+    ],
+    "a": "net",
+    "why": "n-e-t = net وتعني شبكة.",
+    "rule": "دمج الأصوات"
+   }
+  ],
+  "pairs": [
+   [
+    "sun",
+    "شمس"
+   ],
+   [
+    "map",
+    "خريطة"
+   ],
+   [
+    "pen",
+    "قلم"
+   ],
+   [
+    "fish",
+    "سمكة"
+   ],
+   [
+    "bus",
+    "حافلة"
+   ],
+   [
+    "net",
+    "شبكة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Blend the sounds: h - a - t",
+    "opts": [
+     "hit",
+     "hot",
+     "hat",
+     "hut"
+    ],
+    "a": "hat",
+    "why": "h-a-t = hat وتعني قبعة.",
+    "rule": "دمج الأصوات"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "fan",
+    "q": "Listen. Which sounds make this word?",
+    "opts": [
+     "f - a - n",
+     "v - a - n",
+     "f - i - n",
+     "f - u - n"
+    ],
+    "a": "f - a - n",
+    "why": "الكلمة fan تتكوّن من f و a و n.",
+    "rule": "تقطيع الكلمة"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "sun"
+    ],
+    "why": "الأصوات s - u - n تكوّن sun.",
+    "rule": "تقطيع الكلمة",
+    "say": "sun"
+   },
+   {
+    "type": "order",
+    "skill": "spelling",
+    "q": "Put the sounds in order to make \"bus\".",
+    "a": [
+     "b",
+     "u",
+     "s"
+    ],
+    "why": "bus = b ثم u ثم s.",
+    "rule": "تقطيع الكلمة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Blend: b - e - d. Choose the picture.",
+    "opts": [
+     "🛏️",
+     "🚌",
+     "🐱",
+     "🖊️"
+    ],
+    "a": "🛏️",
+    "why": "b-e-d = bed وتعني سرير.",
+    "rule": "دمج الأصوات"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Blend the sounds: r - e - d",
+    "opts": [
+     "rod",
+     "red",
+     "rid",
+     "rad"
+    ],
+    "a": "red",
+    "why": "r-e-d = red وتعني أحمر.",
+    "rule": "دمج الأصوات"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "top",
+    "q": "Listen. Which sounds make this word?",
+    "opts": [
+     "t - o - p",
+     "t - a - p",
+     "d - o - p",
+     "t - o - b"
+    ],
+    "a": "t - o - p",
+    "why": "الكلمة top تتكوّن من t و o و p.",
+    "rule": "تقطيع الكلمة"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "map"
+    ],
+    "why": "الأصوات m - a - p تكوّن map.",
+    "rule": "تقطيع الكلمة",
+    "say": "map"
+   },
+   {
+    "type": "order",
+    "skill": "spelling",
+    "q": "Put the sounds in order to make \"pen\".",
+    "a": [
+     "p",
+     "e",
+     "n"
+    ],
+    "why": "pen = p ثم e ثم n.",
+    "rule": "تقطيع الكلمة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Blend: c - a - t. Choose the picture.",
+    "opts": [
+     "🐱",
+     "🛏️",
+     "☀️",
+     "🐟"
+    ],
+    "a": "🐱",
+    "why": "c-a-t = cat وتعني قطة.",
+    "rule": "دمج الأصوات"
+   }
+  ],
+  "exit": {
+   "q": "Split the word \"lamp\" into sounds. (قطّعي كلمة lamp إلى أصوات)",
+   "model": "l - a - m - p"
+  }
+ },
+ {
+  "id": "L1-08",
+  "lvl": 1,
+  "n": 8,
+  "title": "CVC Words",
+  "titleAr": "كلمات CVC الثلاثية",
+  "skill": "phonics",
+  "goal": "أن تتمكني من قراءة وكتابة الكلمات الثلاثية (ساكن + متحرك + ساكن) بطلاقة.",
+  "warm": "الكلمات: cat, bed, pin, hot, sun. ما الشيء المشترك في شكلها؟",
+  "explain": "كلمات CVC هي كلمات من ثلاثة حروف: ساكن + متحرك + ساكن.\nC = Consonant (ساكن)، V = Vowel (متحرك).\nأمثلة: c-a-t، b-e-d، p-i-n، h-o-t، s-u-n.\nالحرف المتحرك في الوسط يُنطق قصيرًا دائمًا.\nهذه الكلمات أساس القراءة، وتساعدكِ على قراءة كلمات أطول لاحقًا.\nغيّري حرفًا واحدًا لتصنعي كلمة جديدة: cat ← hat ← hit ← sit.",
+  "simple": "ضعي إصبعكِ على الحرف الأوسط أولًا وتذكّري صوته القصير، ثم أضيفي الصوت الأول والأخير. الكلمة الثلاثية = بداية + وسط قصير + نهاية.",
+  "examples": [
+   {
+    "en": "cat",
+    "ar": "قطة",
+    "pic": "🐱"
+   },
+   {
+    "en": "jam",
+    "ar": "مربّى",
+    "pic": "🍓"
+   },
+   {
+    "en": "ten",
+    "ar": "عشرة",
+    "pic": "🔟"
+   },
+   {
+    "en": "pot",
+    "ar": "قِدر",
+    "pic": "🍲"
+   },
+   {
+    "en": "rug",
+    "ar": "سجادة صغيرة",
+    "pic": "🧶"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which is a CVC word?",
+    "opts": [
+     "tree",
+     "cat",
+     "rain",
+     "home"
+    ],
+    "a": "cat",
+    "why": "cat = ساكن c + متحرك a + ساكن t.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "fill",
+    "skill": "spelling",
+    "q": "Complete the CVC word: s___n (☀️)",
+    "a": [
+     "u",
+     "U"
+    ],
+    "why": "sun = s + u + n.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "ten",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "tan",
+     "ten",
+     "tin",
+     "ton"
+    ],
+    "a": "ten",
+    "why": "سمعتِ ten بصوت e القصيرة.",
+    "rule": "كلمات CVC"
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "pot"
+    ],
+    "why": "pot = p + o + t.",
+    "rule": "كلمات CVC",
+    "say": "pot"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Change the first letter: cat → ___ (قبعة)",
+    "opts": [
+     "hat",
+     "cut",
+     "cot",
+     "can"
+    ],
+    "a": "hat",
+    "why": "بتغيير c إلى h تصبح الكلمة hat.",
+    "rule": "تغيير الحرف الأول"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"jam\".",
+    "opts": [
+     "🍓",
+     "🍲",
+     "🔟",
+     "🐱"
+    ],
+    "a": "🍓",
+    "why": "jam تعني مربّى.",
+    "rule": "كلمات CVC"
+   }
+  ],
+  "pairs": [
+   [
+    "cat",
+    "قطة"
+   ],
+   [
+    "jam",
+    "مربّى"
+   ],
+   [
+    "ten",
+    "عشرة"
+   ],
+   [
+    "pot",
+    "قِدر"
+   ],
+   [
+    "rug",
+    "سجادة صغيرة"
+   ],
+   [
+    "bag",
+    "حقيبة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which is NOT a CVC word?",
+    "opts": [
+     "dog",
+     "bed",
+     "boat",
+     "sit"
+    ],
+    "a": "boat",
+    "why": "boat فيها حرفان متحركان (oa)، فليست CVC.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "bag"
+    ],
+    "why": "bag = b + a + g.",
+    "rule": "كلمات CVC",
+    "say": "bag"
+   },
+   {
+    "type": "fill",
+    "skill": "spelling",
+    "q": "Complete: h___t (🔥)",
+    "a": [
+     "o",
+     "O"
+    ],
+    "why": "hot = h + o + t.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "rug",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "rag",
+     "rig",
+     "rug",
+     "rat"
+    ],
+    "a": "rug",
+    "why": "سمعتِ rug بصوت u القصيرة.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"ten\".",
+    "opts": [
+     "🔟",
+     "🍓",
+     "🐱",
+     "🍲"
+    ],
+    "a": "🔟",
+    "why": "ten تعني عشرة.",
+    "rule": "كلمات CVC"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which is a CVC word?",
+    "opts": [
+     "cake",
+     "red",
+     "tree",
+     "rain"
+    ],
+    "a": "red",
+    "why": "red = r + e + d.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "pen"
+    ],
+    "why": "pen = p + e + n.",
+    "rule": "كلمات CVC",
+    "say": "pen"
+   },
+   {
+    "type": "fill",
+    "skill": "spelling",
+    "q": "Complete: b___s (🚌)",
+    "a": [
+     "u",
+     "U"
+    ],
+    "why": "bus = b + u + s.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "jam",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "jam",
+     "gem",
+     "jim",
+     "jog"
+    ],
+    "a": "jam",
+    "why": "سمعتِ jam بصوت a القصيرة.",
+    "rule": "كلمات CVC"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"pot\".",
+    "opts": [
+     "🍲",
+     "🔟",
+     "🧶",
+     "🍓"
+    ],
+    "a": "🍲",
+    "why": "pot تعني قِدر.",
+    "rule": "كلمات CVC"
+   }
+  ],
+  "exit": {
+   "q": "Make 3 new words by changing one letter in \"pin\".",
+   "model": "pen, pan, tin"
+  }
+ },
+ {
+  "id": "L1-09",
+  "lvl": 1,
+  "n": 9,
+  "title": "Common Digraphs",
+  "titleAr": "الحروف المزدوجة الشائعة",
+  "skill": "phonics",
+  "goal": "أن تتمكني من قراءة الحروف المزدوجة sh و ch و th و wh و ph ونطقها بشكل صحيح.",
+  "warm": "كيف نكتب صوت (ش) بالإنجليزية وليس فيها حرف ش؟",
+  "explain": "الحرف المزدوج (Digraph) حرفان يُنطقان صوتًا واحدًا.\nsh = (ش) مثل: ship, fish.\nch = (تش) مثل: chair, lunch.\nth = (ث) أو (ذ) مثل: three, this.\nwh = (و) مثل: what, white.\nph = (ف) مثل: phone.\nلا تنطقي الحرفين منفصلين؛ بل صوتًا واحدًا.",
+  "simple": "اربطي كل حرف مزدوج بكلمة واحدة: sh = shoe (حذاء)، ch = chair (كرسي)، th = three (ثلاثة)، ph = phone (هاتف). عندما تريْنها في كلمة تذكّري الكلمة المفتاحية.",
+  "examples": [
+   {
+    "en": "ship",
+    "ar": "سفينة",
+    "pic": "🚢"
+   },
+   {
+    "en": "chair",
+    "ar": "كرسي",
+    "pic": "🪑"
+   },
+   {
+    "en": "three",
+    "ar": "ثلاثة",
+    "pic": "3️⃣"
+   },
+   {
+    "en": "phone",
+    "ar": "هاتف",
+    "pic": "📱"
+   },
+   {
+    "en": "white",
+    "ar": "أبيض",
+    "pic": "⚪"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letters make the sound /sh/ (ش)?",
+    "opts": [
+     "ch",
+     "sh",
+     "th",
+     "ph"
+    ],
+    "a": "sh",
+    "why": "الحرفان s و h معًا يعطيان صوت (ش).",
+    "rule": "الحرف المزدوج sh"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "In \"phone\", the letters \"ph\" sound like /f/.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، ph تُنطق (ف) مثل phone.",
+    "rule": "الحرف المزدوج ph"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"chair\".",
+    "opts": [
+     "🪑",
+     "🚢",
+     "📱",
+     "⚪"
+    ],
+    "a": "🪑",
+    "why": "chair تعني كرسي وتبدأ بصوت ch.",
+    "rule": "الحرف المزدوج ch"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "shop",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "chop",
+     "shop",
+     "stop",
+     "top"
+    ],
+    "a": "shop",
+    "why": "سمعتِ صوت (ش) في shop.",
+    "rule": "الحرف المزدوج sh"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete with a digraph: fi___ (🐟)",
+    "a": [
+     "sh",
+     "SH"
+    ],
+    "why": "fish تنتهي بـ sh.",
+    "rule": "الحرف المزدوج sh"
+   },
+   {
+    "type": "match",
+    "skill": "phonics",
+    "q": "Match each word with its digraph.",
+    "a": [
+     [
+      "lunch",
+      "ch"
+     ],
+     [
+      "think",
+      "th"
+     ],
+     [
+      "when",
+      "wh"
+     ],
+     [
+      "dish",
+      "sh"
+     ]
+    ],
+    "why": "كل كلمة تحتوي على حرف مزدوج يعطي صوتًا واحدًا.",
+    "rule": "الحروف المزدوجة"
+   }
+  ],
+  "pairs": [
+   [
+    "ship",
+    "سفينة"
+   ],
+   [
+    "chair",
+    "كرسي"
+   ],
+   [
+    "three",
+    "ثلاثة"
+   ],
+   [
+    "phone",
+    "هاتف"
+   ],
+   [
+    "white",
+    "أبيض"
+   ],
+   [
+    "lunch",
+    "غداء"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "cheese",
+    "q": "Listen. What are the first two letters?",
+    "opts": [
+     "sh",
+     "ch",
+     "th",
+     "wh"
+    ],
+    "a": "ch",
+    "why": "cheese تبدأ بصوت (تش) = ch.",
+    "rule": "الحرف المزدوج ch"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has the /th/ sound?",
+    "opts": [
+     "ship",
+     "chin",
+     "thank",
+     "phone"
+    ],
+    "a": "thank",
+    "why": "thank تبدأ بـ th.",
+    "rule": "الحرف المزدوج th"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete: ___one (📱)",
+    "a": [
+     "ph",
+     "PH"
+    ],
+    "why": "phone تبدأ بـ ph وتُنطق (ف).",
+    "rule": "الحرف المزدوج ph"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"ship\".",
+    "opts": [
+     "🚢",
+     "🪑",
+     "3️⃣",
+     "⚪"
+    ],
+    "a": "🚢",
+    "why": "ship تعني سفينة وتبدأ بـ sh.",
+    "rule": "الحرف المزدوج sh"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "A digraph is two letters that make one sound.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، هذا تعريف الحرف المزدوج.",
+    "rule": "الحروف المزدوجة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "thin",
+    "q": "Listen. What are the first two letters?",
+    "opts": [
+     "sh",
+     "ch",
+     "th",
+     "ph"
+    ],
+    "a": "th",
+    "why": "thin تبدأ بصوت (ث) = th.",
+    "rule": "الحرف المزدوج th"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has the /sh/ sound?",
+    "opts": [
+     "chat",
+     "wash",
+     "with",
+     "what"
+    ],
+    "a": "wash",
+    "why": "wash تنتهي بـ sh (ش).",
+    "rule": "الحرف المزدوج sh"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Complete: lun___ (🍽️ غداء)",
+    "a": [
+     "ch",
+     "CH"
+    ],
+    "why": "lunch تنتهي بـ ch.",
+    "rule": "الحرف المزدوج ch"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"phone\".",
+    "opts": [
+     "📱",
+     "🚢",
+     "🪑",
+     "🐟"
+    ],
+    "a": "📱",
+    "why": "phone تعني هاتف.",
+    "rule": "الحرف المزدوج ph"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "In \"white\", we say the /h/ sound clearly.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، wh في white تُنطق (و) ولا نسمع h بوضوح.",
+    "rule": "الحرف المزدوج wh"
+   }
+  ],
+  "exit": {
+   "q": "Write one word for each: sh, ch, th.",
+   "model": "fish, chair, three"
+  }
+ },
+ {
+  "id": "L1-10",
+  "lvl": 1,
+  "n": 10,
+  "title": "Numbers and Colors",
+  "titleAr": "الأرقام والألوان",
+  "skill": "vocab",
+  "goal": "أن تتمكني من قراءة الأرقام من 1 إلى 20 وكتابتها، وتسمية الألوان الأساسية.",
+  "warm": "كم عمركِ؟ وما لونكِ المفضل؟ هل تستطيعين قول ذلك بالإنجليزية؟",
+  "explain": "الأرقام 1-10: one, two, three, four, five, six, seven, eight, nine, ten.\nالأرقام 11-12: eleven, twelve.\nالأرقام 13-19 تنتهي بـ teen: thirteen, fifteen, nineteen.\nالرقم 20 = twenty.\nالألوان: red أحمر، blue أزرق، green أخضر، yellow أصفر، black أسود، white أبيض، pink وردي، brown بني.\nاللون يأتي قبل الاسم: a red bag (حقيبة حمراء).",
+  "simple": "تذكّري أن الأرقام من 13 إلى 19 = الرقم + teen (six + teen = sixteen). وفي الألوان: اللون أولًا ثم الشيء، عكس العربية: a blue pen.",
+  "examples": [
+   {
+    "en": "three",
+    "ar": "ثلاثة",
+    "pic": "3️⃣"
+   },
+   {
+    "en": "fifteen",
+    "ar": "خمسة عشر",
+    "pic": "1️⃣5️⃣"
+   },
+   {
+    "en": "a red apple",
+    "ar": "تفاحة حمراء",
+    "pic": "🍎"
+   },
+   {
+    "en": "a green tree",
+    "ar": "شجرة خضراء",
+    "pic": "🌳"
+   },
+   {
+    "en": "a yellow sun",
+    "ar": "شمس صفراء",
+    "pic": "🌞"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What number is \"seven\"?",
+    "opts": [
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "a": "7",
+    "why": "seven تعني سبعة.",
+    "rule": "الأرقام 1-10"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture that is \"green\".",
+    "opts": [
+     "🍏",
+     "🍎",
+     "🍋",
+     "🍇"
+    ],
+    "a": "🍏",
+    "why": "التفاحة الخضراء لونها green.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Twelve\" means 12.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، twelve = اثنا عشر.",
+    "rule": "الأرقام 11-20"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "fourteen",
+    "q": "Listen. Which number do you hear?",
+    "opts": [
+     "4",
+     "14",
+     "40",
+     "41"
+    ],
+    "a": "14",
+    "why": "سمعتِ fourteen وتعني 14.",
+    "rule": "الأرقام 11-20"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the number 9 in words.",
+    "a": [
+     "nine"
+    ],
+    "why": "9 = nine.",
+    "rule": "كتابة الأرقام"
+   },
+   {
+    "type": "order",
+    "skill": "vocab",
+    "q": "Put the words in order: (حقيبة سوداء)",
+    "a": [
+     "a",
+     "black",
+     "bag"
+    ],
+    "why": "في الإنجليزية يأتي اللون قبل الاسم: a black bag.",
+    "rule": "موقع اللون في الجملة"
+   }
+  ],
+  "pairs": [
+   [
+    "one",
+    "واحد"
+   ],
+   [
+    "five",
+    "خمسة"
+   ],
+   [
+    "twenty",
+    "عشرون"
+   ],
+   [
+    "blue",
+    "أزرق"
+   ],
+   [
+    "yellow",
+    "أصفر"
+   ],
+   [
+    "brown",
+    "بني"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is 10 + 3?",
+    "opts": [
+     "thirty",
+     "thirteen",
+     "three",
+     "twelve"
+    ],
+    "a": "thirteen",
+    "why": "10 + 3 = 13 = thirteen.",
+    "rule": "الأرقام 11-20"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "eight",
+    "q": "Listen. Which number do you hear?",
+    "opts": [
+     "6",
+     "8",
+     "18",
+     "80"
+    ],
+    "a": "8",
+    "why": "سمعتِ eight وتعني 8.",
+    "rule": "الأرقام 1-10"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture that is \"yellow\".",
+    "opts": [
+     "🍋",
+     "🍏",
+     "🍇",
+     "🍎"
+    ],
+    "a": "🍋",
+    "why": "الليمونة لونها أصفر yellow.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "The sky is ___. (السماء زرقاء)",
+    "a": [
+     "blue"
+    ],
+    "why": "اللون الأزرق بالإنجليزية blue.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the number 20 in words.",
+    "a": [
+     "twenty"
+    ],
+    "why": "20 = twenty.",
+    "rule": "كتابة الأرقام"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is 5 + 6?",
+    "opts": [
+     "eleven",
+     "twelve",
+     "seven",
+     "sixteen"
+    ],
+    "a": "eleven",
+    "why": "5 + 6 = 11 = eleven.",
+    "rule": "الأرقام 11-20"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "nineteen",
+    "q": "Listen. Which number do you hear?",
+    "opts": [
+     "9",
+     "19",
+     "90",
+     "17"
+    ],
+    "a": "19",
+    "why": "سمعتِ nineteen وتعني 19.",
+    "rule": "الأرقام 11-20"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture that is \"red\".",
+    "opts": [
+     "🍎",
+     "🍋",
+     "🍏",
+     "🫐"
+    ],
+    "a": "🍎",
+    "why": "التفاحة الحمراء لونها red.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "Snow is ___. (الثلج أبيض)",
+    "a": [
+     "white"
+    ],
+    "why": "اللون الأبيض بالإنجليزية white.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the number 4 in words.",
+    "a": [
+     "four"
+    ],
+    "why": "4 = four.",
+    "rule": "كتابة الأرقام"
+   }
+  ],
+  "exit": {
+   "q": "Write your age and favorite color in English. (اكتبي عمركِ ولونكِ المفضل)",
+   "model": "I am sixteen. My favorite color is blue."
+  }
+ },
+ {
+  "id": "L1-11",
+  "lvl": 1,
+  "n": 11,
+  "title": "Greetings",
+  "titleAr": "التحيات والتعارف",
+  "skill": "speaking",
+  "goal": "أن تتمكني من إلقاء التحية والتعريف بنفسكِ والرد على التحيات الشائعة بالإنجليزية.",
+  "warm": "تقابلين معلمة جديدة تتحدث الإنجليزية في الصباح. ماذا تقولين لها أولًا؟",
+  "explain": "تحيات حسب الوقت: Good morning (صباح الخير)، Good afternoon (مساء الخير بعد الظهر)، Good evening (مساء الخير).\nتحية عامة: Hello / Hi.\nالسؤال عن الحال: How are you? والرد: I'm fine, thank you.\nللتعارف: What's your name? والرد: My name is Sara.\nعند اللقاء الأول: Nice to meet you. والرد: Nice to meet you too.\nعند الوداع: Goodbye / See you later.",
+  "simple": "احفظي هذا الحوار القصير وكرّريه: Hello! - Hi! / How are you? - I'm fine, thank you. / What's your name? - My name is ... / Nice to meet you.",
+  "examples": [
+   {
+    "en": "Good morning!",
+    "ar": "صباح الخير!",
+    "pic": "🌅"
+   },
+   {
+    "en": "How are you?",
+    "ar": "كيف حالكِ؟",
+    "pic": "🙂"
+   },
+   {
+    "en": "I'm fine, thank you.",
+    "ar": "أنا بخير، شكرًا.",
+    "pic": "😊"
+   },
+   {
+    "en": "Nice to meet you.",
+    "ar": "سعيدة بلقائكِ.",
+    "pic": "🤝"
+   },
+   {
+    "en": "Goodbye!",
+    "ar": "مع السلامة!",
+    "pic": "👋"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "It is 8 a.m. What do you say?",
+    "opts": [
+     "Good night",
+     "Good morning",
+     "Good evening",
+     "Goodbye"
+    ],
+    "a": "Good morning",
+    "why": "الساعة الثامنة صباحًا، فنقول Good morning.",
+    "rule": "تحيات حسب الوقت"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "\"How are you?\" — Choose the best answer.",
+    "opts": [
+     "I'm fine, thank you.",
+     "My name is Sara.",
+     "I'm sixteen.",
+     "Goodbye."
+    ],
+    "a": "I'm fine, thank you.",
+    "why": "السؤال عن الحال وجوابه: I'm fine, thank you.",
+    "rule": "السؤال عن الحال"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Goodbye\" means مع السلامة.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، Goodbye تُقال عند الوداع.",
+    "rule": "الوداع"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Nice to meet you.",
+    "q": "Listen. What is the best reply?",
+    "opts": [
+     "Nice to meet you too.",
+     "Good night.",
+     "I'm sixteen.",
+     "Yes, please."
+    ],
+    "a": "Nice to meet you too.",
+    "why": "الرد على Nice to meet you هو Nice to meet you too.",
+    "rule": "التعارف"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "My",
+     "name",
+     "is",
+     "Huda."
+    ],
+    "why": "ترتيب الجملة: My name is Huda.",
+    "rule": "التعريف بالنفس"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "A: What's your ___? B: My name is Reem.",
+    "a": [
+     "name"
+    ],
+    "why": "السؤال عن الاسم: What's your name?",
+    "rule": "التعريف بالنفس"
+   }
+  ],
+  "pairs": [
+   [
+    "Hello",
+    "مرحبًا"
+   ],
+   [
+    "Good morning",
+    "صباح الخير"
+   ],
+   [
+    "Good evening",
+    "مساء الخير"
+   ],
+   [
+    "Thank you",
+    "شكرًا"
+   ],
+   [
+    "Goodbye",
+    "مع السلامة"
+   ],
+   [
+    "See you later",
+    "أراكِ لاحقًا"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "It is 7 p.m. You meet your aunt. What do you say?",
+    "opts": [
+     "Good morning",
+     "Good evening",
+     "Good night",
+     "Good afternoon"
+    ],
+    "a": "Good evening",
+    "why": "في المساء نقول Good evening عند اللقاء.",
+    "rule": "تحيات حسب الوقت"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "What's your name?",
+    "q": "Listen. What is the best reply?",
+    "opts": [
+     "I'm fine.",
+     "My name is Lama.",
+     "Thank you.",
+     "Goodbye."
+    ],
+    "a": "My name is Lama.",
+    "why": "السؤال عن الاسم وجوابه My name is ...",
+    "rule": "التعريف بالنفس"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "How",
+     "are",
+     "you?"
+    ],
+    "why": "ترتيب السؤال: How are you?",
+    "rule": "السؤال عن الحال"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "I'm fine, thank ___.",
+    "a": [
+     "you"
+    ],
+    "why": "العبارة الكاملة: I'm fine, thank you.",
+    "rule": "السؤال عن الحال"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "We say \"Good night\" when we meet someone in the morning.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، Good night تُقال عند النوم أو الوداع ليلًا.",
+    "rule": "تحيات حسب الوقت"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "It is 2 p.m. What do you say?",
+    "opts": [
+     "Good morning",
+     "Good afternoon",
+     "Good night",
+     "Good evening"
+    ],
+    "a": "Good afternoon",
+    "why": "بعد الظهر نقول Good afternoon.",
+    "rule": "تحيات حسب الوقت"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "How are you?",
+    "q": "Listen. What is the best reply?",
+    "opts": [
+     "I'm fine, thank you.",
+     "My name is Sara.",
+     "Nice to meet you too.",
+     "See you."
+    ],
+    "a": "I'm fine, thank you.",
+    "why": "السؤال عن الحال وجوابه I'm fine, thank you.",
+    "rule": "السؤال عن الحال"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "Nice",
+     "to",
+     "meet",
+     "you."
+    ],
+    "why": "العبارة: Nice to meet you.",
+    "rule": "التعارف"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "See you ___! (أراكِ لاحقًا)",
+    "a": [
+     "later"
+    ],
+    "why": "العبارة: See you later.",
+    "rule": "الوداع"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Hi\" is a short way to say \"Hello\".",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، Hi تحية غير رسمية بمعنى Hello.",
+    "rule": "التحية العامة"
+   }
+  ],
+  "exit": {
+   "q": "Write a short greeting to a new classmate: greet, say your name, and say nice to meet you.",
+   "model": "Hello! My name is Sara. Nice to meet you."
+  }
+ },
+ {
+  "id": "L1-12",
+  "lvl": 1,
+  "n": 12,
+  "title": "Review and Assessment",
+  "titleAr": "مراجعة وتقويم المستوى الأول",
+  "skill": "mixed",
+  "goal": "أن تتمكني من مراجعة مهارات المستوى الأول: الحروف، الأصوات، الكلمات الثلاثية، الحروف المزدوجة، الأرقام والألوان والتحيات.",
+  "warm": "تذكّري رحلتكِ في هذا المستوى: ما المهارة التي أصبحتِ أكثر ثقة بها؟",
+  "explain": "الحروف 26 حرفًا، ولكل حرف شكل كبير وصغير.\nالحرف الكبير في بداية الجملة والأسماء والضمير I.\nالمتحركة: a, e, i, o, u، ولها صوت قصير (cat) وطويل (cake).\nالدمج: s-u-n = sun، والكلمات الثلاثية CVC مثل bed و hot.\nالحروف المزدوجة: sh, ch, th, ph.\nالأرقام والألوان والتحيات: thirteen, a blue pen, Good morning.",
+  "simple": "راجعي بخطوات صغيرة: الحروف ← الأصوات ← الدمج ← الكلمات ← العبارات. إذا أخطأتِ في سؤال، ارجعي إلى الدرس المرتبط به ثم حاولي مجددًا.",
+  "examples": [
+   {
+    "en": "Aa Bb Cc",
+    "ar": "حروف كبيرة وصغيرة",
+    "pic": "🔤",
+    "say": "A, B, C"
+   },
+   {
+    "en": "cap → cape",
+    "ar": "قصير ← طويل",
+    "pic": "🧢",
+    "say": "cape"
+   },
+   {
+    "en": "sh - ship",
+    "ar": "سفينة",
+    "pic": "🚢",
+    "say": "ship"
+   },
+   {
+    "en": "fifteen",
+    "ar": "خمسة عشر",
+    "pic": "1️⃣5️⃣"
+   },
+   {
+    "en": "Good evening!",
+    "ar": "مساء الخير!",
+    "pic": "🌆"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter comes after S?",
+    "opts": [
+     "R",
+     "T",
+     "U",
+     "Q"
+    ],
+    "a": "T",
+    "why": "الترتيب: R S T، فالحرف بعد S هو T.",
+    "rule": "ترتيب الحروف الأبجدية"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which letter is a vowel?",
+    "opts": [
+     "d",
+     "u",
+     "k",
+     "s"
+    ],
+    "a": "u",
+    "why": "u من الحروف المتحركة a e i o u.",
+    "rule": "الحروف المتحركة"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "\"arar\" should start with a capital letter.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، أسماء المدن تبدأ بحرف كبير: Arar.",
+    "rule": "الحرف الكبير في أسماء الأماكن"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "chin",
+    "q": "Listen. What are the first two letters?",
+    "opts": [
+     "sh",
+     "ch",
+     "th",
+     "ph"
+    ],
+    "a": "ch",
+    "why": "chin تبدأ بصوت (تش) = ch.",
+    "rule": "الحروف المزدوجة"
+   },
+   {
+    "type": "fill",
+    "skill": "phonics",
+    "q": "Add silent e: tap → ___",
+    "a": [
+     "tape"
+    ],
+    "why": "بإضافة e تصبح tap كلمة tape وa طويلة.",
+    "rule": "حرف e الصامت"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": [
+     "fish"
+    ],
+    "why": "fish = f + i + sh.",
+    "rule": "الدمج والتقطيع",
+    "say": "fish"
+   }
+  ],
+  "pairs": [
+   [
+    "chair",
+    "كرسي"
+   ],
+   [
+    "kite",
+    "طائرة ورقية"
+   ],
+   [
+    "eleven",
+    "أحد عشر"
+   ],
+   [
+    "green",
+    "أخضر"
+   ],
+   [
+    "Good morning",
+    "صباح الخير"
+   ],
+   [
+    "cat",
+    "قطة"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which sentence is correct?",
+    "opts": [
+     "i live in riyadh.",
+     "I live in Riyadh.",
+     "I Live In Riyadh.",
+     "i live in Riyadh."
+    ],
+    "a": "I live in Riyadh.",
+    "why": "I كبير دائمًا، وRiyadh اسم مدينة.",
+    "rule": "الحروف الكبيرة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "kite",
+    "q": "Listen. Which word do you hear?",
+    "opts": [
+     "kit",
+     "kite",
+     "cat",
+     "cut"
+    ],
+    "a": "kite",
+    "why": "سمعتِ kite بصوت i الطويل.",
+    "rule": "الأصوات القصيرة والطويلة"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Choose the picture for \"ship\".",
+    "opts": [
+     "🚢",
+     "🪑",
+     "📱",
+     "🐟"
+    ],
+    "a": "🚢",
+    "why": "ship تعني سفينة وتبدأ بـ sh.",
+    "rule": "الحروف المزدوجة"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "10 + 6 = ___ (write in words)",
+    "a": [
+     "sixteen"
+    ],
+    "why": "10 + 6 = 16 = sixteen.",
+    "rule": "الأرقام 11-20"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "Nice",
+     "to",
+     "meet",
+     "you."
+    ],
+    "why": "العبارة الصحيحة: Nice to meet you.",
+    "rule": "التحيات والتعارف"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Blend the sounds: m - u - g",
+    "opts": [
+     "mag",
+     "mug",
+     "mig",
+     "mog"
+    ],
+    "a": "mug",
+    "why": "m-u-g = mug وتعني كوب.",
+    "rule": "دمج الأصوات"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Good morning!",
+    "q": "Listen. When do we say this?",
+    "opts": [
+     "In the morning",
+     "At night",
+     "In the evening",
+     "At lunch only"
+    ],
+    "a": "In the morning",
+    "why": "Good morning تقال في الصباح.",
+    "rule": "تحيات حسب الوقت"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture that is \"red\".",
+    "opts": [
+     "🍎",
+     "🍋",
+     "🍏",
+     "🫐"
+    ],
+    "a": "🍎",
+    "why": "التفاحة الحمراء لونها red.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "fill",
+    "skill": "writing",
+    "q": "My name ___ Lama.",
+    "a": [
+     "is"
+    ],
+    "why": "التعريف بالنفس: My name is Lama.",
+    "rule": "التعريف بالنفس"
+   },
+   {
+    "type": "tf",
+    "skill": "phonics",
+    "q": "\"Cat\", \"bed\" and \"sun\" are CVC words.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، كل منها ساكن + متحرك + ساكن.",
+    "rule": "كلمات CVC"
+   }
+  ],
+  "exit": {
+   "q": "Write two sentences: greet a friend and say your favorite color.",
+   "model": "Hello, Noura! My favorite color is green."
+  }
+ },
+ {
+  "id": "L2-01",
+  "lvl": 2,
+  "n": 1,
+  "title": "My Family",
+  "titleAr": "عائلتي",
+  "skill": "vocab",
+  "goal": "أن تتمكني من تسمية أفراد العائلة بالإنجليزية ووصف عائلتكِ بجمل بسيطة.",
+  "warm": "كم عدد أفراد عائلتكِ؟ هل تستطيعين تقديم أحدهم بالإنجليزية؟",
+  "explain": "أفراد العائلة: father أب، mother أم، brother أخ، sister أخت.\ngrandfather جد، grandmother جدة.\nuncle عم/خال، aunt عمة/خالة، cousin ابن/بنت العم أو الخال.\nنقدّم فرد العائلة بـ This is my ...: This is my mother.\nلنقول العدد: I have two brothers.\nللجمع نضيف s غالبًا: sister ← sisters.",
+  "simple": "ابدئي بالأقرب إليكِ: mother و father، ثم brother و sister. واستخدمي قالبًا واحدًا: This is my ___. ضعي اسم الفرد في الفراغ.",
+  "examples": [
+   {
+    "en": "This is my mother.",
+    "ar": "هذه أمي.",
+    "pic": "👩"
+   },
+   {
+    "en": "My father is a teacher.",
+    "ar": "أبي معلم.",
+    "pic": "👨‍🏫"
+   },
+   {
+    "en": "I have two sisters.",
+    "ar": "لدي أختان.",
+    "pic": "👭"
+   },
+   {
+    "en": "My grandmother lives with us.",
+    "ar": "جدتي تعيش معنا.",
+    "pic": "👵"
+   },
+   {
+    "en": "My cousin is in Year 11.",
+    "ar": "ابنة خالتي في الصف الثاني الثانوي.",
+    "pic": "👧"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is \"أخت\" in English?",
+    "opts": [
+     "brother",
+     "sister",
+     "mother",
+     "aunt"
+    ],
+    "a": "sister",
+    "why": "أخت = sister.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"grandmother\".",
+    "opts": [
+     "👵",
+     "👴",
+     "👧",
+     "👨"
+    ],
+    "a": "👵",
+    "why": "grandmother تعني جدة.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Uncle\" means عم or خال.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، uncle تُستخدم للعم والخال.",
+    "rule": "أفراد العائلة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "My father's mother is my ___.",
+    "a": [
+     "grandmother",
+     "grandma"
+    ],
+    "why": "أم الأب هي الجدة grandmother.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "have",
+     "three",
+     "brothers."
+    ],
+    "why": "الجملة: I have three brothers.",
+    "rule": "التعبير عن العدد"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "This is my aunt.",
+    "q": "Listen. Who is it?",
+    "opts": [
+     "عمتي/خالتي",
+     "جدتي",
+     "أختي",
+     "أمي"
+    ],
+    "a": "عمتي/خالتي",
+    "why": "aunt تعني عمة أو خالة.",
+    "rule": "أفراد العائلة"
+   }
+  ],
+  "pairs": [
+   [
+    "father",
+    "أب"
+   ],
+   [
+    "mother",
+    "أم"
+   ],
+   [
+    "brother",
+    "أخ"
+   ],
+   [
+    "sister",
+    "أخت"
+   ],
+   [
+    "grandfather",
+    "جد"
+   ],
+   [
+    "cousin",
+    "ابن/بنت العم"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "My mother's sister is my ___.",
+    "opts": [
+     "uncle",
+     "aunt",
+     "cousin",
+     "grandmother"
+    ],
+    "a": "aunt",
+    "why": "أخت الأم هي الخالة aunt.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "grandfather",
+    "q": "Listen. What does the word mean?",
+    "opts": [
+     "جد",
+     "أب",
+     "عم",
+     "أخ"
+    ],
+    "a": "جد",
+    "why": "grandfather تعني جد.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"father\".",
+    "opts": [
+     "👨",
+     "👩",
+     "👵",
+     "👶"
+    ],
+    "a": "👨",
+    "why": "father تعني أب.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "fill",
+    "skill": "sentence",
+    "q": "This ___ my brother, Fahad.",
+    "a": [
+     "is"
+    ],
+    "why": "نستخدم This is لتقديم شخص واحد.",
+    "rule": "تقديم أفراد العائلة"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"أم\".",
+    "a": [
+     "mother",
+     "mom",
+     "mum"
+    ],
+    "why": "أم = mother.",
+    "rule": "أفراد العائلة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "My uncle's daughter is my ___.",
+    "opts": [
+     "sister",
+     "aunt",
+     "cousin",
+     "mother"
+    ],
+    "a": "cousin",
+    "why": "ابنة العم أو الخال = cousin.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "brother",
+    "q": "Listen. What does the word mean?",
+    "opts": [
+     "أخ",
+     "أخت",
+     "أب",
+     "جد"
+    ],
+    "a": "أخ",
+    "why": "brother تعني أخ.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"sisters\".",
+    "opts": [
+     "👭",
+     "👬",
+     "👴",
+     "👨"
+    ],
+    "a": "👭",
+    "why": "sisters تعني أخوات.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "fill",
+    "skill": "sentence",
+    "q": "I ___ two sisters.",
+    "a": [
+     "have"
+    ],
+    "why": "للتعبير عن الملكية والعدد نقول I have.",
+    "rule": "التعبير عن العدد"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"أب\".",
+    "a": [
+     "father",
+     "dad"
+    ],
+    "why": "أب = father.",
+    "rule": "أفراد العائلة"
+   }
+  ],
+  "exit": {
+   "q": "Write 2 sentences about your family. (اكتبي جملتين عن عائلتكِ)",
+   "model": "I have two brothers. My mother is kind."
+  }
+ },
+ {
+  "id": "L2-02",
+  "lvl": 2,
+  "n": 2,
+  "title": "My School",
+  "titleAr": "مدرستي",
+  "skill": "vocab",
+  "goal": "أن تتمكني من تسمية الأدوات والأماكن والمواد المدرسية ووصف مدرستكِ بجمل بسيطة.",
+  "warm": "ما الأشياء الموجودة في حقيبتكِ المدرسية الآن؟ كم منها تعرفين اسمه بالإنجليزية؟",
+  "explain": "أدوات مدرسية: book كتاب، notebook دفتر، pen قلم حبر، pencil قلم رصاص، ruler مسطرة، eraser ممحاة.\nأماكن في المدرسة: classroom فصل، library مكتبة، lab مختبر، canteen مقصف.\nمواد دراسية: English, Math, Science, Arabic.\nنستخدم a قبل الاسم المفرد: a pen، وan قبل الصوت المتحرك: an eraser.\nلنقول ما يوجد: There is a library in my school.",
+  "simple": "قسّمي الكلمات إلى ثلاث سلال: أدوات (pen, book)، أماكن (library, lab)، مواد (Math, Science). وتذكّري: an قبل a e i o u.",
+  "examples": [
+   {
+    "en": "a pencil",
+    "ar": "قلم رصاص",
+    "pic": "✏️"
+   },
+   {
+    "en": "a ruler",
+    "ar": "مسطرة",
+    "pic": "📏"
+   },
+   {
+    "en": "an eraser",
+    "ar": "ممحاة",
+    "pic": "🧽"
+   },
+   {
+    "en": "the library",
+    "ar": "المكتبة",
+    "pic": "📚"
+   },
+   {
+    "en": "I like Science.",
+    "ar": "أحب مادة العلوم.",
+    "pic": "🔬"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is \"مسطرة\" in English?",
+    "opts": [
+     "ruler",
+     "eraser",
+     "pencil",
+     "notebook"
+    ],
+    "a": "ruler",
+    "why": "مسطرة = ruler.",
+    "rule": "الأدوات المدرسية"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"pencil\".",
+    "opts": [
+     "✏️",
+     "📏",
+     "📚",
+     "🎒"
+    ],
+    "a": "✏️",
+    "why": "pencil تعني قلم رصاص.",
+    "rule": "الأدوات المدرسية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose: ___ eraser",
+    "opts": [
+     "a",
+     "an"
+    ],
+    "a": "an",
+    "why": "eraser تبدأ بحرف متحرك e، لذلك نستخدم an.",
+    "rule": "استخدام a و an"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "We borrow books from the ___. (المكتبة)",
+    "a": [
+     "library"
+    ],
+    "why": "المكتبة = library.",
+    "rule": "الأماكن في المدرسة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Let's go to the lab.",
+    "q": "Listen. Where are they going?",
+    "opts": [
+     "المختبر",
+     "المقصف",
+     "المكتبة",
+     "الفصل"
+    ],
+    "a": "المختبر",
+    "why": "lab تعني مختبر.",
+    "rule": "الأماكن في المدرسة"
+   },
+   {
+    "type": "match",
+    "skill": "vocab",
+    "q": "Match the school words.",
+    "a": [
+     [
+      "notebook",
+      "دفتر"
+     ],
+     [
+      "canteen",
+      "مقصف"
+     ],
+     [
+      "classroom",
+      "فصل"
+     ],
+     [
+      "schoolbag",
+      "حقيبة مدرسية"
+     ]
+    ],
+    "why": "هذه كلمات مدرسية شائعة.",
+    "rule": "مفردات المدرسة"
+   }
+  ],
+  "pairs": [
+   [
+    "book",
+    "كتاب"
+   ],
+   [
+    "pen",
+    "قلم"
+   ],
+   [
+    "ruler",
+    "مسطرة"
+   ],
+   [
+    "library",
+    "مكتبة"
+   ],
+   [
+    "classroom",
+    "فصل"
+   ],
+   [
+    "Science",
+    "العلوم"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Where do you buy food at school?",
+    "opts": [
+     "library",
+     "canteen",
+     "lab",
+     "classroom"
+    ],
+    "a": "canteen",
+    "why": "المقصف canteen مكان شراء الطعام.",
+    "rule": "الأماكن في المدرسة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"schoolbag\".",
+    "opts": [
+     "🎒",
+     "📏",
+     "✏️",
+     "📚"
+    ],
+    "a": "🎒",
+    "why": "schoolbag تعني حقيبة مدرسية.",
+    "rule": "الأدوات المدرسية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose: I have ___ notebook.",
+    "opts": [
+     "a",
+     "an"
+    ],
+    "a": "a",
+    "why": "notebook تبدأ بحرف ساكن n، لذلك نستخدم a.",
+    "rule": "استخدام a و an"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "ruler",
+    "q": "Listen. What does the word mean?",
+    "opts": [
+     "مسطرة",
+     "ممحاة",
+     "قلم",
+     "دفتر"
+    ],
+    "a": "مسطرة",
+    "why": "ruler تعني مسطرة.",
+    "rule": "الأدوات المدرسية"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "There",
+     "is",
+     "a",
+     "library",
+     "in",
+     "my",
+     "school."
+    ],
+    "why": "نستخدم There is للتعبير عن وجود شيء مفرد.",
+    "rule": "There is"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Where do you do experiments?",
+    "opts": [
+     "canteen",
+     "lab",
+     "library",
+     "gym"
+    ],
+    "a": "lab",
+    "why": "التجارب العلمية تكون في المختبر lab.",
+    "rule": "الأماكن في المدرسة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"books\".",
+    "opts": [
+     "📚",
+     "🎒",
+     "✏️",
+     "📏"
+    ],
+    "a": "📚",
+    "why": "books تعني كتب.",
+    "rule": "الأدوات المدرسية"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose: She has ___ apple in her bag.",
+    "opts": [
+     "a",
+     "an"
+    ],
+    "a": "an",
+    "why": "apple تبدأ بحرف متحرك a، فنستخدم an.",
+    "rule": "استخدام a و an"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "eraser",
+    "q": "Listen. What does the word mean?",
+    "opts": [
+     "ممحاة",
+     "مسطرة",
+     "قلم رصاص",
+     "كتاب"
+    ],
+    "a": "ممحاة",
+    "why": "eraser تعني ممحاة.",
+    "rule": "الأدوات المدرسية"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"فصل\" (classroom).",
+    "a": [
+     "classroom"
+    ],
+    "why": "فصل دراسي = classroom.",
+    "rule": "الأماكن في المدرسة"
+   }
+  ],
+  "exit": {
+   "q": "Write 2 things in your schoolbag and your favorite subject.",
+   "model": "I have a pen and a notebook. My favorite subject is English."
+  }
+ },
+ {
+  "id": "L2-03",
+  "lvl": 2,
+  "n": 3,
+  "title": "My Home",
+  "titleAr": "منزلي",
+  "skill": "vocab",
+  "goal": "أن تتمكني من تسمية غرف المنزل وأثاثه، ووصف مكان الأشياء باستخدام in و on.",
+  "warm": "ما الغرفة المفضلة لديكِ في منزلكِ؟ ولماذا؟",
+  "explain": "غرف المنزل: living room غرفة المعيشة، bedroom غرفة النوم، kitchen مطبخ، bathroom حمّام، majlis مجلس.\nالأثاث: sofa كنبة، bed سرير، table طاولة، chair كرسي، lamp مصباح.\nللتعبير عن المكان: in = في داخل، on = على.\nThe phone is on the table. (الهاتف على الطاولة)\nThe clothes are in the wardrobe. (الملابس في الخزانة)\nنستخدم There is للمفرد، وThere are للجمع.",
+  "simple": "تخيّلي صندوقًا: إذا كان الشيء داخل الصندوق نقول in، وإذا كان فوقه نقول on. الكوب on الطاولة، والحليب in الثلاجة.",
+  "examples": [
+   {
+    "en": "kitchen",
+    "ar": "مطبخ",
+    "pic": "🍳"
+   },
+   {
+    "en": "bedroom",
+    "ar": "غرفة نوم",
+    "pic": "🛏️"
+   },
+   {
+    "en": "sofa",
+    "ar": "كنبة",
+    "pic": "🛋️"
+   },
+   {
+    "en": "The lamp is on the table.",
+    "ar": "المصباح على الطاولة.",
+    "pic": "💡"
+   },
+   {
+    "en": "The milk is in the fridge.",
+    "ar": "الحليب في الثلاجة.",
+    "pic": "🧊"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Where do we cook?",
+    "opts": [
+     "bedroom",
+     "kitchen",
+     "bathroom",
+     "garden"
+    ],
+    "a": "kitchen",
+    "why": "نطبخ في المطبخ kitchen.",
+    "rule": "غرف المنزل"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"sofa\".",
+    "opts": [
+     "🛋️",
+     "🛏️",
+     "🚪",
+     "🪟"
+    ],
+    "a": "🛋️",
+    "why": "sofa تعني كنبة.",
+    "rule": "أثاث المنزل"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Bedroom\" means غرفة النوم.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، bed (سرير) + room (غرفة).",
+    "rule": "غرف المنزل"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The books are ___ the shelf. (على الرف)",
+    "opts": [
+     "in",
+     "on",
+     "at"
+    ],
+    "a": "on",
+    "why": "نستخدم on عندما يكون الشيء فوق سطح.",
+    "rule": "حرفا الجر in و on"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The milk is ___ the fridge. (في الثلاجة)",
+    "a": [
+     "in"
+    ],
+    "why": "الحليب داخل الثلاجة، فنستخدم in.",
+    "rule": "حرفا الجر in و on"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "There are three bedrooms in my house.",
+    "q": "Listen. How many bedrooms?",
+    "opts": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "a": "3",
+    "why": "سمعتِ three bedrooms أي ثلاث غرف نوم.",
+    "rule": "There are"
+   }
+  ],
+  "pairs": [
+   [
+    "kitchen",
+    "مطبخ"
+   ],
+   [
+    "bedroom",
+    "غرفة نوم"
+   ],
+   [
+    "bathroom",
+    "حمّام"
+   ],
+   [
+    "sofa",
+    "كنبة"
+   ],
+   [
+    "table",
+    "طاولة"
+   ],
+   [
+    "door",
+    "باب"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Where do we sleep?",
+    "opts": [
+     "kitchen",
+     "bedroom",
+     "majlis",
+     "garden"
+    ],
+    "a": "bedroom",
+    "why": "ننام في غرفة النوم bedroom.",
+    "rule": "غرف المنزل"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"door\".",
+    "opts": [
+     "🚪",
+     "🪟",
+     "🛋️",
+     "🛏️"
+    ],
+    "a": "🚪",
+    "why": "door تعني باب.",
+    "rule": "أثاث المنزل"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The cat is ___ the bed. (على السرير)",
+    "a": [
+     "on"
+    ],
+    "why": "فوق السرير نستخدم on.",
+    "rule": "حرفا الجر in و on"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ two chairs in the kitchen.",
+    "opts": [
+     "There is",
+     "There are"
+    ],
+    "a": "There are",
+    "why": "chairs جمع، فنستخدم There are.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "The keys are in the bag.",
+    "q": "Listen. Where are the keys?",
+    "opts": [
+     "في الحقيبة",
+     "على الطاولة",
+     "في المطبخ",
+     "على الكنبة"
+    ],
+    "a": "في الحقيبة",
+    "why": "in the bag تعني في الحقيبة.",
+    "rule": "حرفا الجر in و on"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Where do guests sit in a Saudi home?",
+    "opts": [
+     "majlis",
+     "bathroom",
+     "kitchen",
+     "bedroom"
+    ],
+    "a": "majlis",
+    "why": "المجلس majlis مكان استقبال الضيوف.",
+    "rule": "غرف المنزل"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"bed\".",
+    "opts": [
+     "🛏️",
+     "🛋️",
+     "🚪",
+     "🪑"
+    ],
+    "a": "🛏️",
+    "why": "bed تعني سرير.",
+    "rule": "أثاث المنزل"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My clothes are ___ the wardrobe. (في الخزانة)",
+    "a": [
+     "in"
+    ],
+    "why": "داخل الخزانة نستخدم in.",
+    "rule": "حرفا الجر in و on"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ a lamp in my bedroom.",
+    "opts": [
+     "There is",
+     "There are"
+    ],
+    "a": "There is",
+    "why": "lamp مفرد، فنستخدم There is.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "The phone is on the sofa.",
+    "q": "Listen. Where is the phone?",
+    "opts": [
+     "على الكنبة",
+     "في الحقيبة",
+     "على السرير",
+     "في المطبخ"
+    ],
+    "a": "على الكنبة",
+    "why": "on the sofa تعني على الكنبة.",
+    "rule": "حرفا الجر in و on"
+   }
+  ],
+  "exit": {
+   "q": "Describe your bedroom in 2 sentences using There is / There are.",
+   "model": "There is a bed in my bedroom. There are two lamps."
+  }
+ },
+ {
+  "id": "L2-04",
+  "lvl": 2,
+  "n": 4,
+  "title": "My Body",
+  "titleAr": "جسمي",
+  "skill": "vocab",
+  "goal": "أن تتمكني من تسمية أجزاء الجسم بالإنجليزية والتعبير عن الحواس والألم البسيط.",
+  "warm": "إذا ذهبتِ إلى طبيبة لا تتحدث العربية، كيف تخبرينها أن رأسكِ يؤلمكِ؟",
+  "explain": "أجزاء الوجه: head رأس، eyes عينان، ears أذنان، nose أنف، mouth فم، hair شعر.\nأجزاء الجسم: hand يد، arm ذراع، leg ساق، foot قدم، back ظهر.\nبعض الجموع غير منتظمة: foot ← feet، tooth ← teeth.\nالحواس: I see with my eyes. I hear with my ears.\nللتعبير عن الألم: I have a headache. My hand hurts.",
+  "simple": "المسي كل جزء من جسمكِ وقولي اسمه بصوت: head, eyes, nose, mouth, hand. الحركة تساعد الذاكرة كثيرًا.",
+  "examples": [
+   {
+    "en": "eyes",
+    "ar": "عينان",
+    "pic": "👀"
+   },
+   {
+    "en": "ear",
+    "ar": "أذن",
+    "pic": "👂"
+   },
+   {
+    "en": "hand",
+    "ar": "يد",
+    "pic": "✋"
+   },
+   {
+    "en": "foot / feet",
+    "ar": "قدم / أقدام",
+    "pic": "🦶"
+   },
+   {
+    "en": "I have a headache.",
+    "ar": "لدي صداع.",
+    "pic": "🤕"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "We see with our ___.",
+    "opts": [
+     "ears",
+     "eyes",
+     "nose",
+     "hands"
+    ],
+    "a": "eyes",
+    "why": "نرى بأعيننا eyes.",
+    "rule": "الحواس"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"ear\".",
+    "opts": [
+     "👂",
+     "👃",
+     "👀",
+     "✋"
+    ],
+    "a": "👂",
+    "why": "ear تعني أذن.",
+    "rule": "أجزاء الجسم"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "The plural of \"foot\" is \"foots\".",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، جمع foot غير منتظم وهو feet.",
+    "rule": "الجمع غير المنتظم"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "We smell with our ___.",
+    "a": [
+     "nose"
+    ],
+    "why": "نشم بالأنف nose.",
+    "rule": "الحواس"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "My hand hurts.",
+    "q": "Listen. What hurts?",
+    "opts": [
+     "اليد",
+     "الرأس",
+     "القدم",
+     "الظهر"
+    ],
+    "a": "اليد",
+    "why": "hand تعني يد.",
+    "rule": "التعبير عن الألم"
+   },
+   {
+    "type": "match",
+    "skill": "vocab",
+    "q": "Match the body parts.",
+    "a": [
+     [
+      "mouth",
+      "فم"
+     ],
+     [
+      "leg",
+      "ساق"
+     ],
+     [
+      "hair",
+      "شعر"
+     ],
+     [
+      "back",
+      "ظهر"
+     ]
+    ],
+    "why": "هذه أجزاء من الجسم.",
+    "rule": "أجزاء الجسم"
+   }
+  ],
+  "pairs": [
+   [
+    "head",
+    "رأس"
+   ],
+   [
+    "eyes",
+    "عينان"
+   ],
+   [
+    "nose",
+    "أنف"
+   ],
+   [
+    "mouth",
+    "فم"
+   ],
+   [
+    "hand",
+    "يد"
+   ],
+   [
+    "teeth",
+    "أسنان"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "We hear with our ___.",
+    "opts": [
+     "eyes",
+     "ears",
+     "mouth",
+     "feet"
+    ],
+    "a": "ears",
+    "why": "نسمع بالأذنين ears.",
+    "rule": "الحواس"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"nose\".",
+    "opts": [
+     "👃",
+     "👂",
+     "👄",
+     "🦶"
+    ],
+    "a": "👃",
+    "why": "nose تعني أنف.",
+    "rule": "أجزاء الجسم"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "I brush my ___ every morning. (أسناني)",
+    "a": [
+     "teeth"
+    ],
+    "why": "أسنان = teeth، جمع tooth.",
+    "rule": "الجمع غير المنتظم"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I have a headache.",
+    "q": "Listen. What is the problem?",
+    "opts": [
+     "صداع",
+     "ألم في الظهر",
+     "ألم في القدم",
+     "زكام"
+    ],
+    "a": "صداع",
+    "why": "headache تعني صداع (head + ache).",
+    "rule": "التعبير عن الألم"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"يد\".",
+    "a": [
+     "hand"
+    ],
+    "why": "يد = hand.",
+    "rule": "أجزاء الجسم"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "We walk with our ___.",
+    "opts": [
+     "hands",
+     "feet",
+     "ears",
+     "eyes"
+    ],
+    "a": "feet",
+    "why": "نمشي بأقدامنا feet.",
+    "rule": "أجزاء الجسم"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"mouth\".",
+    "opts": [
+     "👄",
+     "👃",
+     "👀",
+     "👂"
+    ],
+    "a": "👄",
+    "why": "mouth تعني فم.",
+    "rule": "أجزاء الجسم"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "She has long black ___. (شعر)",
+    "a": [
+     "hair"
+    ],
+    "why": "شعر = hair.",
+    "rule": "أجزاء الجسم"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "My back hurts.",
+    "q": "Listen. What hurts?",
+    "opts": [
+     "الظهر",
+     "اليد",
+     "الرأس",
+     "الأذن"
+    ],
+    "a": "الظهر",
+    "why": "back تعني ظهر.",
+    "rule": "التعبير عن الألم"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"رأس\".",
+    "a": [
+     "head"
+    ],
+    "why": "رأس = head.",
+    "rule": "أجزاء الجسم"
+   }
+  ],
+  "exit": {
+   "q": "Write: what do you do with your eyes and your ears?",
+   "model": "I see with my eyes. I hear with my ears."
+  }
+ },
+ {
+  "id": "L2-05",
+  "lvl": 2,
+  "n": 5,
+  "title": "Food and Drinks",
+  "titleAr": "الطعام والمشروبات",
+  "skill": "vocab",
+  "goal": "أن تتمكني من تسمية الأطعمة والمشروبات الشائعة والتعبير عمّا تحبين وما لا تحبين.",
+  "warm": "ماذا تناولتِ على الفطور اليوم؟ هل تعرفين اسمه بالإنجليزية؟",
+  "explain": "أطعمة: bread خبز، rice أرز، chicken دجاج، fish سمك، eggs بيض، dates تمر.\nفواكه وخضار: apple تفاحة، banana موز، orange برتقال، tomato طماطم.\nمشروبات: water ماء، milk حليب، juice عصير، tea شاي، Arabic coffee قهوة عربية.\nللتعبير عن التفضيل: I like dates. / I don't like fish.\nللطلب بلطف: Can I have some water, please?",
+  "simple": "استخدمي قالبين فقط: I like ___. و I don't like ___. ثم ضعي فيهما أطعمة من مائدتكِ اليومية: rice, chicken, dates, tea.",
+  "examples": [
+   {
+    "en": "dates",
+    "ar": "تمر",
+    "pic": "🌴"
+   },
+   {
+    "en": "rice and chicken",
+    "ar": "أرز ودجاج",
+    "pic": "🍗"
+   },
+   {
+    "en": "Arabic coffee",
+    "ar": "قهوة عربية",
+    "pic": "☕"
+   },
+   {
+    "en": "I like orange juice.",
+    "ar": "أحب عصير البرتقال.",
+    "pic": "🧃"
+   },
+   {
+    "en": "I don't like fish.",
+    "ar": "لا أحب السمك.",
+    "pic": "🐟"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is \"خبز\" in English?",
+    "opts": [
+     "rice",
+     "bread",
+     "milk",
+     "egg"
+    ],
+    "a": "bread",
+    "why": "خبز = bread.",
+    "rule": "مفردات الطعام"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"banana\".",
+    "opts": [
+     "🍌",
+     "🍎",
+     "🍊",
+     "🍅"
+    ],
+    "a": "🍌",
+    "why": "banana تعني موز.",
+    "rule": "الفواكه"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Juice\" is a drink.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، juice (عصير) من المشروبات.",
+    "rule": "المشروبات"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ like fish. (لا أحب)",
+    "a": [
+     "don't",
+     "do not"
+    ],
+    "why": "للنفي مع I نستخدم don't قبل الفعل.",
+    "rule": "النفي بـ don't"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Can I have some water, please?",
+    "q": "Listen. What does she want?",
+    "opts": [
+     "ماء",
+     "حليب",
+     "شاي",
+     "عصير"
+    ],
+    "a": "ماء",
+    "why": "water تعني ماء.",
+    "rule": "الطلب بلطف"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "like",
+     "rice",
+     "and",
+     "chicken."
+    ],
+    "why": "الجملة: I like rice and chicken.",
+    "rule": "التعبير عن التفضيل"
+   }
+  ],
+  "pairs": [
+   [
+    "bread",
+    "خبز"
+   ],
+   [
+    "rice",
+    "أرز"
+   ],
+   [
+    "dates",
+    "تمر"
+   ],
+   [
+    "milk",
+    "حليب"
+   ],
+   [
+    "tea",
+    "شاي"
+   ],
+   [
+    "eggs",
+    "بيض"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which one is a drink?",
+    "opts": [
+     "bread",
+     "rice",
+     "milk",
+     "chicken"
+    ],
+    "a": "milk",
+    "why": "milk (حليب) من المشروبات.",
+    "rule": "المشروبات"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"egg\".",
+    "opts": [
+     "🥚",
+     "🍞",
+     "🍚",
+     "🍗"
+    ],
+    "a": "🥚",
+    "why": "egg تعني بيضة.",
+    "rule": "مفردات الطعام"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I like dates with Arabic coffee.",
+    "q": "Listen. What does she like with coffee?",
+    "opts": [
+     "dates",
+     "bread",
+     "cake",
+     "eggs"
+    ],
+    "a": "dates",
+    "why": "سمعتِ dates أي التمر مع القهوة العربية.",
+    "rule": "التعبير عن التفضيل"
+   },
+   {
+    "type": "fill",
+    "skill": "sentence",
+    "q": "Can I have some juice, ___? (من فضلكِ)",
+    "a": [
+     "please"
+    ],
+    "why": "للطلب بأدب نضيف please.",
+    "rule": "الطلب بلطف"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"أرز\".",
+    "a": [
+     "rice"
+    ],
+    "why": "أرز = rice.",
+    "rule": "مفردات الطعام"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which one is a fruit?",
+    "opts": [
+     "tomato juice",
+     "orange",
+     "bread",
+     "fish"
+    ],
+    "a": "orange",
+    "why": "orange (برتقال) فاكهة.",
+    "rule": "الفواكه"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"bread\".",
+    "opts": [
+     "🍞",
+     "🥚",
+     "🍌",
+     "🍗"
+    ],
+    "a": "🍞",
+    "why": "bread تعني خبز.",
+    "rule": "مفردات الطعام"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I don't like tea.",
+    "q": "Listen. What doesn't she like?",
+    "opts": [
+     "tea",
+     "milk",
+     "juice",
+     "water"
+    ],
+    "a": "tea",
+    "why": "سمعتِ I don't like tea أي لا تحب الشاي.",
+    "rule": "النفي بـ don't"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My sister ___ like eggs. (لا تحب)",
+    "a": [
+     "doesn't",
+     "does not"
+    ],
+    "why": "مع She/He نستخدم doesn't للنفي.",
+    "rule": "النفي بـ doesn't"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"ماء\".",
+    "a": [
+     "water"
+    ],
+    "why": "ماء = water.",
+    "rule": "المشروبات"
+   }
+  ],
+  "exit": {
+   "q": "Write what you like and don't like for breakfast.",
+   "model": "I like eggs and bread. I don't like coffee."
+  }
+ },
+ {
+  "id": "L2-06",
+  "lvl": 2,
+  "n": 6,
+  "title": "Clothes",
+  "titleAr": "الملابس",
+  "skill": "vocab",
+  "goal": "أن تتمكني من تسمية الملابس والإكسسوارات ووصف ما ترتدينه مع الألوان.",
+  "warm": "ماذا ترتدين في يوم المدرسة؟ وماذا ترتدين في العيد؟",
+  "explain": "ملابس: dress فستان، skirt تنورة، shirt قميص، coat معطف، abaya عباءة، scarf وشاح.\nأحذية وإكسسوارات: shoes حذاء، socks جوارب، bag حقيبة، watch ساعة.\nبعض الكلمات تأتي دائمًا بالجمع: shoes, socks, trousers, glasses.\nنصف ما نرتديه: I am wearing a black abaya.\nاللون قبل اسم القطعة: a blue dress.",
+  "simple": "صفي نفسكِ الآن بالقالب: I am wearing a ___ ___. ضعي اللون ثم القطعة: I am wearing a white shirt.",
+  "examples": [
+   {
+    "en": "dress",
+    "ar": "فستان",
+    "pic": "👗"
+   },
+   {
+    "en": "shoes",
+    "ar": "حذاء",
+    "pic": "👟"
+   },
+   {
+    "en": "scarf",
+    "ar": "وشاح",
+    "pic": "🧣"
+   },
+   {
+    "en": "watch",
+    "ar": "ساعة يد",
+    "pic": "⌚"
+   },
+   {
+    "en": "I am wearing a black abaya.",
+    "ar": "أرتدي عباءة سوداء.",
+    "pic": "🧕"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is \"فستان\" in English?",
+    "opts": [
+     "skirt",
+     "dress",
+     "coat",
+     "shirt"
+    ],
+    "a": "dress",
+    "why": "فستان = dress.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"shoes\".",
+    "opts": [
+     "👟",
+     "🧣",
+     "👗",
+     "⌚"
+    ],
+    "a": "👟",
+    "why": "shoes تعني حذاء.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "We wear a coat in cold weather.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، المعطف coat يُلبس في الجو البارد.",
+    "rule": "مفردات الملابس"
+   }
+  ],
+  "independent": [
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "She",
+     "is",
+     "wearing",
+     "a",
+     "pink",
+     "dress."
+    ],
+    "why": "اللون يأتي قبل القطعة: a pink dress.",
+    "rule": "وصف الملابس"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "I wear ___ on my feet before shoes. (جوارب)",
+    "a": [
+     "socks"
+    ],
+    "why": "الجوارب = socks.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I need a warm scarf.",
+    "q": "Listen. What does she need?",
+    "opts": [
+     "وشاح",
+     "حذاء",
+     "فستان",
+     "ساعة"
+    ],
+    "a": "وشاح",
+    "why": "scarf تعني وشاح.",
+    "rule": "مفردات الملابس"
+   }
+  ],
+  "pairs": [
+   [
+    "dress",
+    "فستان"
+   ],
+   [
+    "skirt",
+    "تنورة"
+   ],
+   [
+    "coat",
+    "معطف"
+   ],
+   [
+    "shoes",
+    "حذاء"
+   ],
+   [
+    "socks",
+    "جوارب"
+   ],
+   [
+    "watch",
+    "ساعة يد"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which one do we wear on our wrist?",
+    "opts": [
+     "scarf",
+     "watch",
+     "socks",
+     "coat"
+    ],
+    "a": "watch",
+    "why": "الساعة watch تُلبس على المعصم.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"scarf\".",
+    "opts": [
+     "🧣",
+     "👗",
+     "👟",
+     "🧦"
+    ],
+    "a": "🧣",
+    "why": "scarf تعني وشاح.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "My new shoes are white.",
+    "q": "Listen. What color are the shoes?",
+    "opts": [
+     "white",
+     "black",
+     "blue",
+     "brown"
+    ],
+    "a": "white",
+    "why": "سمعتِ white أي أبيض.",
+    "rule": "وصف الملابس"
+   },
+   {
+    "type": "fill",
+    "skill": "sentence",
+    "q": "I am ___ a blue skirt. (أرتدي)",
+    "a": [
+     "wearing"
+    ],
+    "why": "I am wearing = أنا أرتدي الآن.",
+    "rule": "وصف الملابس"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"معطف\".",
+    "a": [
+     "coat"
+    ],
+    "why": "معطف = coat.",
+    "rule": "مفردات الملابس"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which one do we wear on our feet?",
+    "opts": [
+     "socks",
+     "scarf",
+     "watch",
+     "dress"
+    ],
+    "a": "socks",
+    "why": "الجوارب socks تُلبس في القدمين.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"dress\".",
+    "opts": [
+     "👗",
+     "🧣",
+     "⌚",
+     "🧥"
+    ],
+    "a": "👗",
+    "why": "dress تعني فستان.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "She is wearing a green dress.",
+    "q": "Listen. What color is the dress?",
+    "opts": [
+     "green",
+     "red",
+     "pink",
+     "yellow"
+    ],
+    "a": "green",
+    "why": "سمعتِ green أي أخضر.",
+    "rule": "وصف الملابس"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "am",
+     "wearing",
+     "a",
+     "black",
+     "abaya."
+    ],
+    "why": "الجملة: I am wearing a black abaya.",
+    "rule": "وصف الملابس"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"تنورة\".",
+    "a": [
+     "skirt"
+    ],
+    "why": "تنورة = skirt.",
+    "rule": "مفردات الملابس"
+   }
+  ],
+  "exit": {
+   "q": "Write what you are wearing today, with colors.",
+   "model": "I am wearing a black abaya and white shoes."
+  }
+ },
+ {
+  "id": "L2-07",
+  "lvl": 2,
+  "n": 7,
+  "title": "Days and Months",
+  "titleAr": "الأيام والأشهر",
+  "skill": "vocab",
+  "goal": "أن تتمكني من قراءة أيام الأسبوع وأشهر السنة وكتابتها، واستخدام on و in معها.",
+  "warm": "ما اليوم المفضل لديكِ في الأسبوع؟ وفي أي شهر يوافق يوم ميلادكِ؟",
+  "explain": "أيام الأسبوع: Sunday الأحد، Monday الاثنين، Tuesday الثلاثاء، Wednesday الأربعاء، Thursday الخميس، Friday الجمعة، Saturday السبت.\nالأشهر: January, February, March, April, May, June, July, August, September, October, November, December.\nالأيام والأشهر تبدأ دائمًا بحرف كبير.\nنستخدم on مع الأيام: on Friday.\nونستخدم in مع الأشهر: in March.\nفي السعودية عطلة نهاية الأسبوع: Friday and Saturday.",
+  "simple": "قاعدة سهلة: اليوم قصير فنستخدم on (On Monday)، والشهر طويل فنستخدم in (In June). وابدئي الاسم دائمًا بحرف كبير.",
+  "examples": [
+   {
+    "en": "Sunday",
+    "ar": "الأحد",
+    "pic": "📅"
+   },
+   {
+    "en": "on Friday",
+    "ar": "يوم الجمعة",
+    "pic": "🕌"
+   },
+   {
+    "en": "in March",
+    "ar": "في شهر مارس",
+    "pic": "🌼"
+   },
+   {
+    "en": "My birthday is in May.",
+    "ar": "يوم ميلادي في مايو.",
+    "pic": "🎂"
+   },
+   {
+    "en": "We start school on Sunday.",
+    "ar": "نبدأ المدرسة يوم الأحد.",
+    "pic": "🏫"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which day comes after Monday?",
+    "opts": [
+     "Sunday",
+     "Tuesday",
+     "Wednesday",
+     "Friday"
+    ],
+    "a": "Tuesday",
+    "why": "الترتيب: Monday ثم Tuesday.",
+    "rule": "أيام الأسبوع"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "There are twelve months in a year.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، السنة فيها 12 شهرًا.",
+    "rule": "أشهر السنة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose: I visit my grandmother ___ Friday.",
+    "opts": [
+     "in",
+     "on",
+     "at"
+    ],
+    "a": "on",
+    "why": "مع الأيام نستخدم on.",
+    "rule": "on مع الأيام"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The exams are ___ June.",
+    "a": [
+     "in"
+    ],
+    "why": "مع الأشهر نستخدم in.",
+    "rule": "in مع الأشهر"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Thursday",
+    "q": "Listen. Which day do you hear?",
+    "opts": [
+     "Tuesday",
+     "Thursday",
+     "Saturday",
+     "Sunday"
+    ],
+    "a": "Thursday",
+    "why": "سمعتِ Thursday وهو الخميس.",
+    "rule": "أيام الأسبوع"
+   },
+   {
+    "type": "order",
+    "skill": "vocab",
+    "q": "Put the months in order.",
+    "a": [
+     "January",
+     "February",
+     "March",
+     "April"
+    ],
+    "why": "أول أربعة أشهر: January ثم February ثم March ثم April.",
+    "rule": "أشهر السنة"
+   }
+  ],
+  "pairs": [
+   [
+    "Sunday",
+    "الأحد"
+   ],
+   [
+    "Monday",
+    "الاثنين"
+   ],
+   [
+    "Wednesday",
+    "الأربعاء"
+   ],
+   [
+    "Friday",
+    "الجمعة"
+   ],
+   [
+    "January",
+    "يناير"
+   ],
+   [
+    "October",
+    "أكتوبر"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which month comes after August?",
+    "opts": [
+     "July",
+     "September",
+     "October",
+     "June"
+    ],
+    "a": "September",
+    "why": "الترتيب: August ثم September.",
+    "rule": "أشهر السنة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Wednesday",
+    "q": "Listen. Which day do you hear?",
+    "opts": [
+     "Monday",
+     "Wednesday",
+     "Tuesday",
+     "Saturday"
+    ],
+    "a": "Wednesday",
+    "why": "سمعتِ Wednesday وهو الأربعاء.",
+    "rule": "أيام الأسبوع"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My birthday is ___ December.",
+    "a": [
+     "in"
+    ],
+    "why": "مع الأشهر نستخدم in.",
+    "rule": "in مع الأشهر"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "We write \"saturday\" with a small s.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، أيام الأسبوع تبدأ بحرف كبير: Saturday.",
+    "rule": "الحرف الكبير في الأيام"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the day that means \"الجمعة\".",
+    "a": [
+     "Friday",
+     "friday"
+    ],
+    "why": "الجمعة = Friday.",
+    "rule": "أيام الأسبوع"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which day comes before Saturday?",
+    "opts": [
+     "Sunday",
+     "Thursday",
+     "Friday",
+     "Monday"
+    ],
+    "a": "Friday",
+    "why": "الترتيب: Friday ثم Saturday.",
+    "rule": "أيام الأسبوع"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "November",
+    "q": "Listen. Which month do you hear?",
+    "opts": [
+     "September",
+     "November",
+     "December",
+     "October"
+    ],
+    "a": "November",
+    "why": "سمعتِ November وهو نوفمبر.",
+    "rule": "أشهر السنة"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "We have English ___ Monday.",
+    "a": [
+     "on"
+    ],
+    "why": "مع الأيام نستخدم on.",
+    "rule": "on مع الأيام"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Tuesday\" means الثلاثاء.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، Tuesday = الثلاثاء.",
+    "rule": "أيام الأسبوع"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the first month of the year.",
+    "a": [
+     "January",
+     "january"
+    ],
+    "why": "أول شهر هو January.",
+    "rule": "أشهر السنة"
+   }
+  ],
+  "exit": {
+   "q": "Write your favorite day and the month of your birthday using on / in.",
+   "model": "I like Thursday. My birthday is in April."
+  }
+ },
+ {
+  "id": "L2-08",
+  "lvl": 2,
+  "n": 8,
+  "title": "Daily Routines",
+  "titleAr": "الروتين اليومي",
+  "skill": "vocab",
+  "goal": "أن تتمكني من وصف روتينكِ اليومي باستخدام أفعال شائعة والمضارع البسيط.",
+  "warm": "ما أول شيء تفعلينه عندما تستيقظين صباحًا؟",
+  "explain": "أفعال الروتين: wake up يستيقظ، get up ينهض، brush my teeth أفرّش أسناني، have breakfast أتناول الفطور، go to school أذهب للمدرسة، do homework أحل الواجب، go to bed أنام.\nنستخدم المضارع البسيط للعادات: I wake up at 6 o'clock.\nمع He/She نضيف s للفعل: She goes to school.\nكلمات الترتيب: first أولًا، then ثم، after that بعد ذلك.\nللوقت نستخدم at: at 7 o'clock.",
+  "simple": "اكتبي يومكِ كقائمة بالترتيب: wake up ← have breakfast ← go to school ← do homework ← go to bed. ضعي I قبل كل فعل وat مع الساعة.",
+  "examples": [
+   {
+    "en": "I wake up at 5:30.",
+    "ar": "أستيقظ الساعة الخامسة والنصف.",
+    "pic": "⏰"
+   },
+   {
+    "en": "I have breakfast with my family.",
+    "ar": "أتناول الفطور مع عائلتي.",
+    "pic": "🍳"
+   },
+   {
+    "en": "I go to school at 6:45.",
+    "ar": "أذهب للمدرسة الساعة 6:45.",
+    "pic": "🚌"
+   },
+   {
+    "en": "She does her homework.",
+    "ar": "هي تحل واجبها.",
+    "pic": "📝"
+   },
+   {
+    "en": "I go to bed at 10 o'clock.",
+    "ar": "أنام الساعة العاشرة.",
+    "pic": "🌙"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What do you do first in the morning?",
+    "opts": [
+     "go to bed",
+     "wake up",
+     "do homework",
+     "have dinner"
+    ],
+    "a": "wake up",
+    "why": "أول شيء في الصباح هو الاستيقاظ wake up.",
+    "rule": "أفعال الروتين"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"brush my teeth\".",
+    "opts": [
+     "🪥",
+     "🛏️",
+     "📝",
+     "🍳"
+    ],
+    "a": "🪥",
+    "why": "فرشاة الأسنان تعبّر عن brush my teeth.",
+    "rule": "أفعال الروتين"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose: I get up ___ 6 o'clock.",
+    "opts": [
+     "in",
+     "on",
+     "at"
+    ],
+    "a": "at",
+    "why": "مع الساعة نستخدم at.",
+    "rule": "at مع الوقت"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "She ___ to school by bus. (go)",
+    "a": [
+     "goes"
+    ],
+    "why": "مع She نضيف es للفعل go فيصبح goes.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "do",
+     "my",
+     "homework",
+     "after",
+     "lunch."
+    ],
+    "why": "الجملة: I do my homework after lunch.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I go to bed at ten o'clock.",
+    "q": "Listen. When does she go to bed?",
+    "opts": [
+     "9:00",
+     "10:00",
+     "11:00",
+     "8:00"
+    ],
+    "a": "10:00",
+    "why": "سمعتِ at ten o'clock أي الساعة العاشرة.",
+    "rule": "at مع الوقت"
+   }
+  ],
+  "pairs": [
+   [
+    "wake up",
+    "يستيقظ"
+   ],
+   [
+    "have breakfast",
+    "يتناول الفطور"
+   ],
+   [
+    "go to school",
+    "يذهب للمدرسة"
+   ],
+   [
+    "do homework",
+    "يحل الواجب"
+   ],
+   [
+    "go to bed",
+    "ينام"
+   ],
+   [
+    "pray",
+    "يصلي"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "My sister ___ breakfast at 6:30.",
+    "opts": [
+     "have",
+     "has",
+     "having"
+    ],
+    "a": "has",
+    "why": "مع She يتحول have إلى has.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I wake up at half past five.",
+    "q": "Listen. When does she wake up?",
+    "opts": [
+     "5:30",
+     "5:15",
+     "6:30",
+     "5:00"
+    ],
+    "a": "5:30",
+    "why": "half past five تعني الخامسة والنصف.",
+    "rule": "قراءة الوقت"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I go to school ___ 7 o'clock.",
+    "a": [
+     "at"
+    ],
+    "why": "مع الساعة نستخدم at.",
+    "rule": "at مع الوقت"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "First,",
+     "I",
+     "brush",
+     "my",
+     "teeth."
+    ],
+    "why": "الجملة: First, I brush my teeth.",
+    "rule": "كلمات الترتيب"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"He go to school\" is correct.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، الصحيح He goes to school لأن الفاعل He.",
+    "rule": "المضارع البسيط مع He/She"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Fatimah ___ her homework every day.",
+    "opts": [
+     "do",
+     "does",
+     "doing"
+    ],
+    "a": "does",
+    "why": "مع She/Fatimah يتحول do إلى does.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "After school, I have lunch with my family.",
+    "q": "Listen. What does she do after school?",
+    "opts": [
+     "have lunch",
+     "go to bed",
+     "wake up",
+     "go shopping"
+    ],
+    "a": "have lunch",
+    "why": "سمعتِ I have lunch with my family.",
+    "rule": "أفعال الروتين"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "I wake ___ at 6 o'clock.",
+    "a": [
+     "up"
+    ],
+    "why": "الفعل هو wake up.",
+    "rule": "أفعال الروتين"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "She",
+     "goes",
+     "to",
+     "bed",
+     "early."
+    ],
+    "why": "الجملة: She goes to bed early.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"I has breakfast\" is correct.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، مع I نقول have: I have breakfast.",
+    "rule": "المضارع البسيط"
+   }
+  ],
+  "exit": {
+   "q": "Write 3 sentences about your morning routine using first, then, after that.",
+   "model": "First, I wake up at 6. Then, I have breakfast. After that, I go to school."
+  }
+ },
+ {
+  "id": "L2-09",
+  "lvl": 2,
+  "n": 9,
+  "title": "Feelings",
+  "titleAr": "المشاعر",
+  "skill": "vocab",
+  "goal": "أن تتمكني من التعبير عن مشاعركِ والسؤال عن مشاعر الآخرين بالإنجليزية.",
+  "warm": "كيف تشعرين اليوم؟ هل تستطيعين اختيار كلمة إنجليزية تصف شعوركِ؟",
+  "explain": "كلمات المشاعر: happy سعيدة، sad حزينة، tired متعبة، angry غاضبة، excited متحمسة، nervous متوترة، bored تشعر بالملل، proud فخورة.\nنستخدم I am أو I'm قبل الشعور: I'm happy.\nمع She نستخدم is: She is tired.\nلنسأل: How do you feel? / Are you OK?\nولنذكر السبب نستخدم because: I'm happy because I passed the test.",
+  "simple": "القالب السحري: I'm ___ because ___. اختاري الشعور ثم السبب: I'm excited because it's Eid.",
+  "examples": [
+   {
+    "en": "I'm happy.",
+    "ar": "أنا سعيدة.",
+    "pic": "😊"
+   },
+   {
+    "en": "She is tired.",
+    "ar": "هي متعبة.",
+    "pic": "😴"
+   },
+   {
+    "en": "I'm nervous before exams.",
+    "ar": "أشعر بالتوتر قبل الاختبارات.",
+    "pic": "😬"
+   },
+   {
+    "en": "We are excited about Eid.",
+    "ar": "نحن متحمسات للعيد.",
+    "pic": "🤩"
+   },
+   {
+    "en": "I'm proud of my work.",
+    "ar": "أنا فخورة بعملي.",
+    "pic": "🏅"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is \"حزينة\" in English?",
+    "opts": [
+     "happy",
+     "sad",
+     "angry",
+     "bored"
+    ],
+    "a": "sad",
+    "why": "حزينة = sad.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"tired\".",
+    "opts": [
+     "😴",
+     "😊",
+     "😠",
+     "🤩"
+    ],
+    "a": "😴",
+    "why": "tired تعني متعبة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Excited\" means متحمسة.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "صحيح، excited تعني متحمسة.",
+    "rule": "كلمات المشاعر"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "She ___ angry today.",
+    "a": [
+     "is",
+     "'s"
+    ],
+    "why": "مع She نستخدم is.",
+    "rule": "فعل الكون مع He/She/It"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I'm nervous because I have an exam.",
+    "q": "Listen. How does she feel?",
+    "opts": [
+     "nervous",
+     "happy",
+     "bored",
+     "proud"
+    ],
+    "a": "nervous",
+    "why": "سمعتِ nervous أي متوترة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "am",
+     "happy",
+     "because",
+     "it",
+     "is",
+     "Eid."
+    ],
+    "why": "الجملة: I am happy because it is Eid.",
+    "rule": "التعبير عن السبب"
+   }
+  ],
+  "pairs": [
+   [
+    "happy",
+    "سعيدة"
+   ],
+   [
+    "sad",
+    "حزينة"
+   ],
+   [
+    "tired",
+    "متعبة"
+   ],
+   [
+    "angry",
+    "غاضبة"
+   ],
+   [
+    "proud",
+    "فخورة"
+   ],
+   [
+    "bored",
+    "تشعر بالملل"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "You got 100% on your test. How do you feel?",
+    "opts": [
+     "sad",
+     "proud",
+     "bored",
+     "angry"
+    ],
+    "a": "proud",
+    "why": "عند النجاح نشعر بالفخر proud.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"angry\".",
+    "opts": [
+     "😠",
+     "😴",
+     "😊",
+     "😢"
+    ],
+    "a": "😠",
+    "why": "angry تعني غاضبة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "We are excited about the school trip.",
+    "q": "Listen. How do they feel?",
+    "opts": [
+     "excited",
+     "tired",
+     "sad",
+     "nervous"
+    ],
+    "a": "excited",
+    "why": "سمعتِ excited أي متحمسات.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "They ___ tired after the long day.",
+    "a": [
+     "are",
+     "'re"
+    ],
+    "why": "مع They نستخدم are.",
+    "rule": "فعل الكون مع They"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"سعيدة\".",
+    "a": [
+     "happy"
+    ],
+    "why": "سعيدة = happy.",
+    "rule": "كلمات المشاعر"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "You have nothing to do all day. You feel ___.",
+    "opts": [
+     "bored",
+     "proud",
+     "excited",
+     "angry"
+    ],
+    "a": "bored",
+    "why": "عندما لا يوجد ما نفعله نشعر بالملل bored.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"sad\".",
+    "opts": [
+     "😢",
+     "😊",
+     "🤩",
+     "😠"
+    ],
+    "a": "😢",
+    "why": "sad تعني حزينة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "My mother is tired today.",
+    "q": "Listen. How does her mother feel?",
+    "opts": [
+     "tired",
+     "happy",
+     "angry",
+     "bored"
+    ],
+    "a": "tired",
+    "why": "سمعتِ tired أي متعبة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ happy because I finished my project.",
+    "a": [
+     "am",
+     "'m"
+    ],
+    "why": "مع I نستخدم am.",
+    "rule": "فعل الكون مع I"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Write the English word for \"متعبة\".",
+    "a": [
+     "tired"
+    ],
+    "why": "متعبة = tired.",
+    "rule": "كلمات المشاعر"
+   }
+  ],
+  "exit": {
+   "q": "Write how you feel today and why. (اكتبي شعوركِ اليوم والسبب)",
+   "model": "I'm happy because it's the weekend."
+  }
+ },
+ {
+  "id": "L2-10",
+  "lvl": 2,
+  "n": 10,
+  "title": "Common Verbs",
+  "titleAr": "الأفعال الشائعة",
+  "skill": "vocab",
+  "goal": "أن تتمكني من فهم الأفعال الشائعة واستخدامها في جمل بسيطة بالمضارع.",
+  "warm": "فكري في ثلاثة أشياء تفعلينها كل يوم. هل تعرفين أفعالها بالإنجليزية؟",
+  "explain": "الفعل كلمة تدل على حدث: read يقرأ، write يكتب، eat يأكل، drink يشرب، go يذهب، come يأتي.\nأفعال أخرى: speak يتحدث، listen يستمع، open يفتح، close يغلق، help يساعد، study يذاكر.\nمع I / You / We / They يبقى الفعل كما هو: I read.\nمع He / She / It نضيف s: She reads.\nإذا انتهى الفعل بـ y بعد حرف ساكن نحوّلها إلى ies: study ← studies.",
+  "simple": "احفظي الأفعال بأضدادها لتسهل: open ↔ close، come ↔ go، speak ↔ listen. وتذكّري: هي/هو = s في آخر الفعل.",
+  "examples": [
+   {
+    "en": "read a book",
+    "ar": "يقرأ كتابًا",
+    "pic": "📖"
+   },
+   {
+    "en": "write a sentence",
+    "ar": "يكتب جملة",
+    "pic": "✍️"
+   },
+   {
+    "en": "drink water",
+    "ar": "يشرب ماء",
+    "pic": "💧"
+   },
+   {
+    "en": "She speaks English.",
+    "ar": "هي تتحدث الإنجليزية.",
+    "pic": "🗣️"
+   },
+   {
+    "en": "Please open the door.",
+    "ar": "افتحي الباب من فضلكِ.",
+    "pic": "🚪"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is \"يكتب\" in English?",
+    "opts": [
+     "read",
+     "write",
+     "eat",
+     "open"
+    ],
+    "a": "write",
+    "why": "يكتب = write.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"read\".",
+    "opts": [
+     "📖",
+     "💧",
+     "🚪",
+     "🗣️"
+    ],
+    "a": "📖",
+    "why": "read تعني يقرأ، والكتاب رمزه.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is the opposite of \"open\"?",
+    "opts": [
+     "close",
+     "come",
+     "go",
+     "help"
+    ],
+    "a": "close",
+    "why": "عكس open (يفتح) هو close (يغلق).",
+    "rule": "الأضداد"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My brother ___ in the library. (study)",
+    "a": [
+     "studies"
+    ],
+    "why": "study تنتهي بـ y بعد ساكن، فتصبح studies مع He.",
+    "rule": "إضافة ies"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Please listen to the teacher.",
+    "q": "Listen. What should they do?",
+    "opts": [
+     "listen",
+     "write",
+     "open",
+     "eat"
+    ],
+    "a": "listen",
+    "why": "سمعتِ listen أي استمعي.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "match",
+    "skill": "vocab",
+    "q": "Match the verbs.",
+    "a": [
+     [
+      "eat",
+      "يأكل"
+     ],
+     [
+      "help",
+      "يساعد"
+     ],
+     [
+      "come",
+      "يأتي"
+     ],
+     [
+      "speak",
+      "يتحدث"
+     ]
+    ],
+    "why": "هذه أفعال شائعة الاستخدام.",
+    "rule": "الأفعال الشائعة"
+   }
+  ],
+  "pairs": [
+   [
+    "read",
+    "يقرأ"
+   ],
+   [
+    "write",
+    "يكتب"
+   ],
+   [
+    "eat",
+    "يأكل"
+   ],
+   [
+    "drink",
+    "يشرب"
+   ],
+   [
+    "open",
+    "يفتح"
+   ],
+   [
+    "help",
+    "يساعد"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She ___ Arabic and English.",
+    "opts": [
+     "speak",
+     "speaks",
+     "speaking"
+    ],
+    "a": "speaks",
+    "why": "مع She نضيف s: speaks.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"drink\".",
+    "opts": [
+     "🥤",
+     "📖",
+     "✍️",
+     "🚪"
+    ],
+    "a": "🥤",
+    "why": "drink تعني يشرب.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I help my mother in the kitchen.",
+    "q": "Listen. What does she do?",
+    "opts": [
+     "help her mother",
+     "read a book",
+     "go to school",
+     "drink tea"
+    ],
+    "a": "help her mother",
+    "why": "سمعتِ I help my mother أي أساعد أمي.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "The opposite of \"come\" is ___.",
+    "a": [
+     "go"
+    ],
+    "why": "عكس come (يأتي) هو go (يذهب).",
+    "rule": "الأضداد"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "We",
+     "read",
+     "a",
+     "story",
+     "every",
+     "week."
+    ],
+    "why": "الجملة: We read a story every week.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "He ___ milk every morning.",
+    "opts": [
+     "drink",
+     "drinks",
+     "drinking"
+    ],
+    "a": "drinks",
+    "why": "مع He نضيف s: drinks.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"write\".",
+    "opts": [
+     "✍️",
+     "📖",
+     "🥤",
+     "👂"
+    ],
+    "a": "✍️",
+    "why": "write تعني يكتب.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "Please close the window.",
+    "q": "Listen. What should she do?",
+    "opts": [
+     "close the window",
+     "open the door",
+     "write a note",
+     "read a book"
+    ],
+    "a": "close the window",
+    "why": "سمعتِ close the window أي أغلقي النافذة.",
+    "rule": "الأفعال الشائعة"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Sara ___ hard for exams. (study)",
+    "a": [
+     "studies"
+    ],
+    "why": "study تصبح studies مع She.",
+    "rule": "إضافة ies"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "They",
+     "eat",
+     "lunch",
+     "at",
+     "school."
+    ],
+    "why": "الجملة: They eat lunch at school.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "exit": {
+   "q": "Write 2 sentences: one with I and one with She, using common verbs.",
+   "model": "I read every night. She writes in her notebook."
+  }
+ },
+ {
+  "id": "L2-11",
+  "lvl": 2,
+  "n": 11,
+  "title": "Common Adjectives",
+  "titleAr": "الصفات الشائعة",
+  "skill": "vocab",
+  "goal": "أن تتمكني من استخدام الصفات الشائعة لوصف الأشخاص والأشياء والأماكن ومعرفة موقعها في الجملة.",
+  "warm": "صفي غرفتكِ بكلمة واحدة: هل هي كبيرة؟ مرتبة؟ مريحة؟",
+  "explain": "الصفة كلمة تصف الاسم: big كبير، small صغير، long طويل، short قصير، new جديد، old قديم.\nصفات أخرى: beautiful جميل، clean نظيف، hot حار، cold بارد، easy سهل، difficult صعب، kind لطيفة.\nالصفة تأتي قبل الاسم: a big house.\nأو بعد فعل الكون: The house is big.\nالصفة لا تُجمع في الإنجليزية: big houses (وليس bigs).",
+  "simple": "تذكّري: في العربية نقول (بيت كبير)، وفي الإنجليزية نعكس: big house. الصفة دائمًا قبل الاسم ولا تأخذ s أبدًا.",
+  "examples": [
+   {
+    "en": "a big house",
+    "ar": "منزل كبير",
+    "pic": "🏠"
+   },
+   {
+    "en": "a small cup",
+    "ar": "كوب صغير",
+    "pic": "☕"
+   },
+   {
+    "en": "hot weather",
+    "ar": "جو حار",
+    "pic": "🌡️"
+   },
+   {
+    "en": "The test is easy.",
+    "ar": "الاختبار سهل.",
+    "pic": "✅"
+   },
+   {
+    "en": "My teacher is kind.",
+    "ar": "معلمتي لطيفة.",
+    "pic": "👩‍🏫"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is the opposite of \"big\"?",
+    "opts": [
+     "long",
+     "small",
+     "old",
+     "hot"
+    ],
+    "a": "small",
+    "why": "عكس big (كبير) هو small (صغير).",
+    "rule": "الأضداد"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"cold\".",
+    "opts": [
+     "🥶",
+     "🔥",
+     "🌞",
+     "😊"
+    ],
+    "a": "🥶",
+    "why": "cold تعني بارد.",
+    "rule": "الصفات"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"a car red\" is correct in English.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، الصفة قبل الاسم: a red car.",
+    "rule": "موقع الصفة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "She",
+     "has",
+     "a",
+     "new",
+     "phone."
+    ],
+    "why": "الصفة new قبل الاسم phone.",
+    "rule": "موقع الصفة"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "Summer in Arar is very ___. (حار)",
+    "a": [
+     "hot"
+    ],
+    "why": "حار = hot.",
+    "rule": "الصفات"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "They are bigs rooms.",
+     "They are big rooms.",
+     "They are rooms bigs.",
+     "They are room big."
+    ],
+    "a": "They are big rooms.",
+    "why": "الصفة لا تُجمع وتأتي قبل الاسم.",
+    "rule": "الصفة لا تُجمع"
+   }
+  ],
+  "pairs": [
+   [
+    "big",
+    "كبير"
+   ],
+   [
+    "small",
+    "صغير"
+   ],
+   [
+    "new",
+    "جديد"
+   ],
+   [
+    "old",
+    "قديم"
+   ],
+   [
+    "easy",
+    "سهل"
+   ],
+   [
+    "difficult",
+    "صعب"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is the opposite of \"easy\"?",
+    "opts": [
+     "difficult",
+     "clean",
+     "short",
+     "kind"
+    ],
+    "a": "difficult",
+    "why": "عكس easy (سهل) هو difficult (صعب).",
+    "rule": "الأضداد"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"hot\".",
+    "opts": [
+     "🔥",
+     "🥶",
+     "❄️",
+     "🌧️"
+    ],
+    "a": "🔥",
+    "why": "hot تعني حار.",
+    "rule": "الصفات"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "My room is small but clean.",
+    "q": "Listen. How is her room?",
+    "opts": [
+     "small and clean",
+     "big and new",
+     "old and dirty",
+     "long and cold"
+    ],
+    "a": "small and clean",
+    "why": "سمعتِ small but clean أي صغيرة لكن نظيفة.",
+    "rule": "الصفات"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "This",
+     "is",
+     "a",
+     "beautiful",
+     "garden."
+    ],
+    "why": "الصفة beautiful قبل الاسم garden.",
+    "rule": "موقع الصفة"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "The opposite of \"long\" is ___.",
+    "a": [
+     "short"
+    ],
+    "why": "عكس long (طويل) هو short (قصير).",
+    "rule": "الأضداد"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "What is the opposite of \"new\"?",
+    "opts": [
+     "old",
+     "big",
+     "hot",
+     "kind"
+    ],
+    "a": "old",
+    "why": "عكس new (جديد) هو old (قديم).",
+    "rule": "الأضداد"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"happy\" (adjective).",
+    "opts": [
+     "😊",
+     "😠",
+     "😢",
+     "😴"
+    ],
+    "a": "😊",
+    "why": "happy صفة تعني سعيدة.",
+    "rule": "الصفات"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "The book is long and difficult.",
+    "q": "Listen. How is the book?",
+    "opts": [
+     "long and difficult",
+     "short and easy",
+     "new and small",
+     "old and easy"
+    ],
+    "a": "long and difficult",
+    "why": "سمعتِ long and difficult أي طويل وصعب.",
+    "rule": "الصفات"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "I have a black bag.",
+     "I have a bag black.",
+     "I have black a bag.",
+     "I have a blacks bag."
+    ],
+    "a": "I have a black bag.",
+    "why": "الصفة black تأتي بعد a وقبل الاسم bag.",
+    "rule": "موقع الصفة"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "Winter nights in Arar are ___. (بارد)",
+    "a": [
+     "cold"
+    ],
+    "why": "بارد = cold.",
+    "rule": "الصفات"
+   }
+  ],
+  "exit": {
+   "q": "Describe your school using 2 adjectives.",
+   "model": "My school is big and clean."
+  }
+ },
+ {
+  "id": "L2-12",
+  "lvl": 2,
+  "n": 12,
+  "title": "Review and Assessment",
+  "titleAr": "مراجعة وتقويم المستوى الثاني",
+  "skill": "mixed",
+  "goal": "أن تتمكني من مراجعة مفردات المستوى الثاني واستخدامها في جمل صحيحة: العائلة، المدرسة، المنزل، الجسم، الطعام، الملابس، الأيام، الروتين، المشاعر، الأفعال والصفات.",
+  "warm": "كم كلمة جديدة تعلمتِ في هذا المستوى؟ اختاري خمس كلمات تحبينها وقوليها بصوت مسموع.",
+  "explain": "العائلة: mother, sister, cousin / This is my ...\nالمدرسة والمنزل: library, kitchen / a pen, an eraser / in و on.\nالجسم والطعام: eyes, teeth / I like ... / I don't like ...\nالملابس والأيام: I am wearing a black abaya / on Friday / in May.\nالروتين والأفعال: I wake up at 6 / She goes / He studies.\nالمشاعر والصفات: I'm happy because ... / a big house.",
+  "simple": "راجعي كل موضوع بجملة واحدة تحفظينها: This is my sister. / I like dates. / She goes to school at 7. / I'm proud because I tried. كل جملة تذكّركِ بقاعدة.",
+  "examples": [
+   {
+    "en": "This is my cousin.",
+    "ar": "هذه ابنة عمي.",
+    "pic": "👧"
+   },
+   {
+    "en": "The book is on the table.",
+    "ar": "الكتاب على الطاولة.",
+    "pic": "📘"
+   },
+   {
+    "en": "She wakes up at six.",
+    "ar": "هي تستيقظ الساعة السادسة.",
+    "pic": "⏰"
+   },
+   {
+    "en": "I'm excited about Eid.",
+    "ar": "أنا متحمسة للعيد.",
+    "pic": "🤩"
+   },
+   {
+    "en": "a beautiful scarf",
+    "ar": "وشاح جميل",
+    "pic": "🧣"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "My father's brother is my ___.",
+    "opts": [
+     "aunt",
+     "uncle",
+     "cousin",
+     "grandfather"
+    ],
+    "a": "uncle",
+    "why": "أخو الأب هو العم uncle.",
+    "rule": "أفراد العائلة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose: ___ umbrella",
+    "opts": [
+     "a",
+     "an"
+    ],
+    "a": "an",
+    "why": "umbrella تبدأ بحرف متحرك u، فنستخدم an.",
+    "rule": "استخدام a و an"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "We say \"in Monday\".",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "خطأ، مع الأيام نستخدم on: on Monday.",
+    "rule": "on مع الأيام"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "She ___ breakfast at 6:30. (have)",
+    "a": [
+     "has"
+    ],
+    "why": "مع She يتحول have إلى has.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I'm proud because I finished my project.",
+    "q": "Listen. How does she feel?",
+    "opts": [
+     "proud",
+     "bored",
+     "angry",
+     "sad"
+    ],
+    "a": "proud",
+    "why": "سمعتِ proud أي فخورة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "am",
+     "wearing",
+     "a",
+     "white",
+     "scarf."
+    ],
+    "why": "اللون قبل الاسم: a white scarf.",
+    "rule": "وصف الملابس"
+   }
+  ],
+  "pairs": [
+   [
+    "cousin",
+    "ابن/بنت العم"
+   ],
+   [
+    "kitchen",
+    "مطبخ"
+   ],
+   [
+    "teeth",
+    "أسنان"
+   ],
+   [
+    "Thursday",
+    "الخميس"
+   ],
+   [
+    "excited",
+    "متحمسة"
+   ],
+   [
+    "difficult",
+    "صعب"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Where do we borrow books?",
+    "opts": [
+     "kitchen",
+     "library",
+     "canteen",
+     "bedroom"
+    ],
+    "a": "library",
+    "why": "نستعير الكتب من المكتبة library.",
+    "rule": "الأماكن في المدرسة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "My birthday is in October.",
+    "q": "Listen. When is her birthday?",
+    "opts": [
+     "October",
+     "August",
+     "Friday",
+     "November"
+    ],
+    "a": "October",
+    "why": "سمعتِ in October.",
+    "rule": "أشهر السنة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"tired\".",
+    "opts": [
+     "😴",
+     "😊",
+     "😠",
+     "🤩"
+    ],
+    "a": "😴",
+    "why": "tired تعني متعبة.",
+    "rule": "كلمات المشاعر"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My brother ___ to school by car. (go)",
+    "a": [
+     "goes"
+    ],
+    "why": "مع He يصبح go → goes.",
+    "rule": "المضارع البسيط مع He/She"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "The",
+     "milk",
+     "is",
+     "in",
+     "the",
+     "fridge."
+    ],
+    "why": "in تعني داخل: The milk is in the fridge.",
+    "rule": "حرفا الجر in و on"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "___ three bedrooms in our house.",
+    "opts": [
+     "There is",
+     "There are"
+    ],
+    "a": "There are",
+    "why": "bedrooms جمع، فنستخدم There are.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "say": "I don't like coffee, but I like tea.",
+    "q": "Listen. What does she like?",
+    "opts": [
+     "tea",
+     "coffee",
+     "juice",
+     "milk"
+    ],
+    "a": "tea",
+    "why": "قالت: I like tea.",
+    "rule": "التعبير عن التفضيل"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Choose the picture for \"shoes\".",
+    "opts": [
+     "👟",
+     "🧣",
+     "👗",
+     "⌚"
+    ],
+    "a": "👟",
+    "why": "shoes تعني حذاء.",
+    "rule": "مفردات الملابس"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "We hear with our ___.",
+    "a": [
+     "ears"
+    ],
+    "why": "نسمع بالأذنين ears.",
+    "rule": "أجزاء الجسم"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "She has a new phone.",
+     "She has a phone new.",
+     "She have a new phone.",
+     "She has new a phone."
+    ],
+    "a": "She has a new phone.",
+    "why": "has مع She، والصفة new قبل الاسم.",
+    "rule": "موقع الصفة"
+   }
+  ],
+  "exit": {
+   "q": "Write 3 sentences about yourself: your family, your daily routine, and how you feel.",
+   "model": "I have two sisters. I wake up at six. I'm happy today."
+  }
+ }
+]

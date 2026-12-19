@@ -1,0 +1,1116 @@
+{
+ "pre": {
+  "questions": [
+   {
+    "type": "listen",
+    "skill": "phonics",
+    "q": "Listen. Which letter does the word start with?",
+    "say": "bag",
+    "opts": [
+     "b",
+     "d",
+     "p",
+     "g"
+    ],
+    "a": "b",
+    "why": "كلمة bag تبدأ بصوت /b/ وحرف b.",
+    "rule": "الأصوات الأولى"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word starts with the same sound as \"sun\"?",
+    "opts": [
+     "sit",
+     "cat",
+     "map",
+     "ten"
+    ],
+    "a": "sit",
+    "why": "sun وsit تبدآن بصوت /s/.",
+    "rule": "الأصوات الأولى"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Which picture shows a word that rhymes with \"hat\"?",
+    "opts": [
+     "🐱",
+     "🐶",
+     "🐟",
+     "🐦"
+    ],
+    "a": "🐱",
+    "why": "cat تتناغم مع hat (‑at).",
+    "rule": "الكلمات المتناغمة"
+   },
+   {
+    "type": "listen",
+    "skill": "phonics",
+    "q": "Listen. Which word do you hear?",
+    "say": "ship",
+    "opts": [
+     "ship",
+     "sheep",
+     "shop",
+     "chip"
+    ],
+    "a": "ship",
+    "why": "سمعتِ ship بصوت i قصير، وليس sheep بصوت طويل.",
+    "rule": "الأصوات القصيرة والطويلة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has the same vowel sound as \"boat\"?",
+    "opts": [
+     "road",
+     "book",
+     "bat",
+     "bird"
+    ],
+    "a": "road",
+    "why": "oa في road وboat تُنطق /oʊ/.",
+    "rule": "الأصوات الطويلة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Which picture shows \"apple\"?",
+    "opts": [
+     "🍎",
+     "🍌",
+     "🍇",
+     "🍊"
+    ],
+    "a": "🍎",
+    "why": "🍎 هي التفاحة (apple).",
+    "rule": "الفواكه"
+   },
+   {
+    "type": "match",
+    "skill": "vocab",
+    "q": "Match the words with their meanings.",
+    "a": [
+     [
+      "book",
+      "كتاب"
+     ],
+     [
+      "pen",
+      "قلم"
+     ],
+     [
+      "door",
+      "باب"
+     ],
+     [
+      "window",
+      "نافذة"
+     ]
+    ],
+    "why": "هذه كلمات من أشياء الفصل والبيت.",
+    "rule": "أشياء حولنا"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which word is a colour?",
+    "opts": [
+     "green",
+     "chair",
+     "happy",
+     "run"
+    ],
+    "a": "green",
+    "why": "green = أخضر، وهو لون.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Kitchen\" is a room where we cook food.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "kitchen = المطبخ، مكان الطبخ.",
+    "rule": "غرف البيت"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "The opposite of \"hot\" is ___.",
+    "opts": [
+     "cold",
+     "big",
+     "new",
+     "tall"
+    ],
+    "a": "cold",
+    "why": "عكس حار هو بارد (cold).",
+    "rule": "الأضداد"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "We go to the ___ when we are sick. (المستشفى)",
+    "a": "hospital",
+    "why": "hospital = المستشفى.",
+    "rule": "الأماكن"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "I always ___ my teeth before bed.",
+    "opts": [
+     "brush",
+     "comb",
+     "wear",
+     "cook"
+    ],
+    "a": "brush",
+    "why": "نقول brush my teeth أي أفرّش أسناني.",
+    "rule": "الروتين اليومي"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She ___ a student.",
+    "opts": [
+     "is",
+     "am",
+     "are"
+    ],
+    "a": "is",
+    "why": "مع She نستخدم is.",
+    "rule": "فعل الكون مع He/She/It"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I have two ___.",
+    "opts": [
+     "sisters",
+     "sister",
+     "sisteres"
+    ],
+    "a": "sisters",
+    "why": "بعد two نستخدم الجمع بإضافة s.",
+    "rule": "جمع الأسماء"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "This is ___ apple. (a / an)",
+    "a": "an",
+    "why": "apple تبدأ بحرف متحرك، فنستخدم an.",
+    "rule": "a / an"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "They ___ to school every day.",
+    "opts": [
+     "go",
+     "goes",
+     "going"
+    ],
+    "a": "go",
+    "why": "مع They لا نضيف s للفعل.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"He don't like milk.\" is correct.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "الصحيح: He doesn't like milk.",
+    "rule": "النفي مع He/She/It"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Yesterday, we ___ our grandmother.",
+    "opts": [
+     "visited",
+     "visit",
+     "visits"
+    ],
+    "a": "visited",
+    "why": "Yesterday تدل على الماضي.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Riyadh is ___ than Arar.",
+    "opts": [
+     "bigger",
+     "big",
+     "biggest",
+     "more big"
+    ],
+    "a": "bigger",
+    "why": "للمقارنة بين شيئين نستخدم bigger + than.",
+    "rule": "صفة المقارنة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Sara lives in Arar. She is fifteen years old. She has two brothers and one sister. She likes reading and drawing.\" — Where does Sara live?",
+    "opts": [
+     "in Arar",
+     "in Riyadh",
+     "in Jeddah",
+     "in Dammam"
+    ],
+    "a": "in Arar",
+    "why": "النص يقول: Sara lives in Arar.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Sara lives in Arar. She is fifteen years old. She has two brothers and one sister. She likes reading and drawing.\" — Sara has two sisters.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "لدى سارة أخت واحدة وأخوان.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Sara lives in Arar. She is fifteen years old. She has two brothers and one sister. She likes reading and drawing.\" — What does Sara like?",
+    "opts": [
+     "reading and drawing",
+     "cooking and sewing",
+     "running",
+     "shopping"
+    ],
+    "a": "reading and drawing",
+    "why": "النص يقول: She likes reading and drawing.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Last Saturday, Noura went to the market with her mother. They bought fruit, vegetables and a new bag for school. It was very hot, so they drank cold juice. Noura was tired but happy when they got home.\" — When did Noura go to the market?",
+    "opts": [
+     "last Saturday",
+     "last Friday",
+     "last Monday",
+     "yesterday morning"
+    ],
+    "a": "last Saturday",
+    "why": "النص يبدأ بـ Last Saturday.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Last Saturday, Noura went to the market with her mother. They bought fruit, vegetables and a new bag for school. It was very hot, so they drank cold juice. Noura was tired but happy when they got home.\" — Why did they drink cold juice?",
+    "opts": [
+     "Because it was very hot.",
+     "Because they were hungry.",
+     "Because it was free.",
+     "Because Noura was sick."
+    ],
+    "a": "Because it was very hot.",
+    "why": "كلمة so تربط الحرّ بشرب العصير البارد.",
+    "rule": "السبب والنتيجة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Last Saturday, Noura went to the market with her mother. They bought fruit, vegetables and a new bag for school. It was very hot, so they drank cold juice. Noura was tired but happy when they got home.\" — Noura and her mother bought only fruit.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "اشترتا فاكهة وخضارًا وحقيبة مدرسية.",
+    "rule": "فهم التفاصيل"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What is her name?",
+    "say": "Hello. My name is Amal.",
+    "opts": [
+     "Amal",
+     "Asma",
+     "Abeer",
+     "Afnan"
+    ],
+    "a": "Amal",
+    "why": "سمعتِ: My name is Amal.",
+    "rule": "الاستماع للأسماء"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. How old is she?",
+    "say": "I am fourteen years old.",
+    "opts": [
+     "fourteen",
+     "forty",
+     "four",
+     "thirteen"
+    ],
+    "a": "fourteen",
+    "why": "سمعتِ fourteen = 14.",
+    "rule": "الأرقام"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What is her favourite colour?",
+    "say": "My favourite colour is blue.",
+    "opts": [
+     "blue",
+     "green",
+     "red",
+     "black"
+    ],
+    "a": "blue",
+    "why": "سمعتِ: My favourite colour is blue.",
+    "rule": "الألوان"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Where is the cat?",
+    "say": "The cat is under the table.",
+    "opts": [
+     "under the table",
+     "on the table",
+     "next to the table",
+     "behind the table"
+    ],
+    "a": "under the table",
+    "why": "under = تحت.",
+    "rule": "حروف المكان"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What will the girl drink?",
+    "say": "Girl: Can I have some water, please? Mum: Sorry, there is no water. Would you like some juice? Girl: Yes, please.",
+    "opts": [
+     "juice",
+     "water",
+     "milk",
+     "tea"
+    ],
+    "a": "juice",
+    "why": "لا يوجد ماء، فقبلت الفتاة العصير بقولها Yes, please.",
+    "rule": "فهم المحادثة"
+   },
+   {
+    "type": "fill",
+    "skill": "spelling",
+    "q": "Complete the missing letter: c_t (قطة)",
+    "a": "a",
+    "why": "الكلمة cat تُكتب c-a-t.",
+    "rule": "الحروف المتحركة القصيرة"
+   },
+   {
+    "type": "mc",
+    "skill": "spelling",
+    "q": "Choose the correct spelling.",
+    "opts": [
+     "school",
+     "scool",
+     "skool",
+     "shcool"
+    ],
+    "a": "school",
+    "why": "تُكتب school بحرفي ch بعد s.",
+    "rule": "الإملاء"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "book",
+    "why": "تُكتب book بحرفي oo.",
+    "rule": "الإملاء",
+    "say": "book"
+   },
+   {
+    "type": "mc",
+    "skill": "spelling",
+    "q": "Choose the correct spelling.",
+    "opts": [
+     "because",
+     "becuse",
+     "becouse",
+     "beacause"
+    ],
+    "a": "because",
+    "why": "تُكتب b-e-c-a-u-s-e.",
+    "rule": "الإملاء"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "Wednesday",
+    "why": "تُكتب Wednesday وفيها حرف d لا يُنطق.",
+    "rule": "أيام الأسبوع",
+    "say": "Wednesday"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "I",
+     "am",
+     "a",
+     "student."
+    ],
+    "why": "فاعل I + am + a student.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "She",
+     "likes",
+     "red",
+     "apples."
+    ],
+    "why": "فاعل + فعل + صفة + اسم.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "We",
+     "go",
+     "to",
+     "school",
+     "by",
+     "bus."
+    ],
+    "why": "فاعل + فعل + مكان + وسيلة.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "write",
+    "skill": "sentence",
+    "q": "Write a sentence about the picture 🐱 🛏️ (Use: the cat / on / the bed).",
+    "a": [
+     "The cat is on the bed.",
+     "The cat is on the bed"
+    ],
+    "why": "The cat + is + on the bed.",
+    "rule": "There is / حروف المكان"
+   },
+   {
+    "type": "write",
+    "skill": "sentence",
+    "q": "Join the two sentences with \"because\": \"I stayed at home. I was sick.\"",
+    "a": [
+     "I stayed at home because I was sick.",
+     "I stayed at home because I was sick"
+    ],
+    "why": "because تأتي قبل السبب.",
+    "rule": "because للسبب"
+   }
+  ],
+  "speaking": {
+   "prompt": "Introduce yourself. Talk about your name, age, family and hobbies.",
+   "ar": "قدّمي نفسكِ باللغة الإنجليزية في 4-5 جمل: اسمكِ، وعمركِ، وعائلتكِ، وما تحبين فعله. تحدّثي بهدوء ولا تقلقي من الأخطاء.",
+   "guide": [
+    "What's your name?",
+    "How old are you?",
+    "Who is in your family?",
+    "What do you like doing in your free time?"
+   ]
+  },
+  "writing": {
+   "prompt": "Write about your daily routine.",
+   "ar": "اكتبي فقرة قصيرة (30 كلمة على الأقل) عن يومكِ المعتاد من الاستيقاظ حتى النوم.",
+   "guide": [
+    "What time do you wake up?",
+    "What do you do in the morning?",
+    "What do you do after school?",
+    "When do you go to bed?"
+   ],
+   "minWords": 30
+  }
+ },
+ "post": {
+  "questions": [
+   {
+    "type": "listen",
+    "skill": "phonics",
+    "q": "Listen. Which letter does the word start with?",
+    "say": "fish",
+    "opts": [
+     "f",
+     "v",
+     "s",
+     "t"
+    ],
+    "a": "f",
+    "why": "كلمة fish تبدأ بصوت /f/ وحرف f.",
+    "rule": "الأصوات الأولى"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word starts with the same sound as \"milk\"?",
+    "opts": [
+     "moon",
+     "nest",
+     "kite",
+     "ball"
+    ],
+    "a": "moon",
+    "why": "milk وmoon تبدآن بصوت /m/.",
+    "rule": "الأصوات الأولى"
+   },
+   {
+    "type": "pic",
+    "skill": "phonics",
+    "q": "Which picture shows a word that rhymes with \"log\"?",
+    "opts": [
+     "🐸",
+     "🐱",
+     "🐄",
+     "🐝"
+    ],
+    "a": "🐸",
+    "why": "frog تتناغم مع log (‑og).",
+    "rule": "الكلمات المتناغمة"
+   },
+   {
+    "type": "listen",
+    "skill": "phonics",
+    "q": "Listen. Which word do you hear?",
+    "say": "seat",
+    "opts": [
+     "seat",
+     "sit",
+     "set",
+     "sheet"
+    ],
+    "a": "seat",
+    "why": "سمعتِ seat بصوت ee طويل وحرف s.",
+    "rule": "الأصوات القصيرة والطويلة"
+   },
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has the same vowel sound as \"night\"?",
+    "opts": [
+     "kite",
+     "tin",
+     "net",
+     "nut"
+    ],
+    "a": "kite",
+    "why": "igh في night وi_e في kite تُنطقان /aɪ/.",
+    "rule": "الأصوات الطويلة"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Which picture shows \"banana\"?",
+    "opts": [
+     "🍌",
+     "🍎",
+     "🍉",
+     "🍓"
+    ],
+    "a": "🍌",
+    "why": "🍌 هي الموزة (banana).",
+    "rule": "الفواكه"
+   },
+   {
+    "type": "match",
+    "skill": "vocab",
+    "q": "Match the words with their meanings.",
+    "a": [
+     [
+      "bag",
+      "حقيبة"
+     ],
+     [
+      "desk",
+      "طاولة الدراسة"
+     ],
+     [
+      "chair",
+      "كرسي"
+     ],
+     [
+      "board",
+      "سبورة"
+     ]
+    ],
+    "why": "هذه كلمات من أدوات الفصل.",
+    "rule": "أشياء الفصل"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which word is a number?",
+    "opts": [
+     "seven",
+     "table",
+     "sad",
+     "jump"
+    ],
+    "a": "seven",
+    "why": "seven = سبعة.",
+    "rule": "الأرقام"
+   },
+   {
+    "type": "tf",
+    "skill": "vocab",
+    "q": "\"Bedroom\" is a room where we sleep.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "bedroom = غرفة النوم.",
+    "rule": "غرف البيت"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "The opposite of \"big\" is ___.",
+    "opts": [
+     "small",
+     "old",
+     "fast",
+     "cold"
+    ],
+    "a": "small",
+    "why": "عكس كبير هو صغير (small).",
+    "rule": "الأضداد"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "We buy bread from the ___. (المخبز)",
+    "a": "bakery",
+    "why": "bakery = المخبز.",
+    "rule": "الأماكن"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "I ___ my face with water every morning.",
+    "opts": [
+     "wash",
+     "comb",
+     "wear",
+     "cook"
+    ],
+    "a": "wash",
+    "why": "نقول wash my face أي أغسل وجهي.",
+    "rule": "الروتين اليومي"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "He ___ a doctor.",
+    "opts": [
+     "is",
+     "am",
+     "are"
+    ],
+    "a": "is",
+    "why": "مع He نستخدم is.",
+    "rule": "فعل الكون مع He/She/It"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "There are three ___ on the desk.",
+    "opts": [
+     "books",
+     "book",
+     "bookes"
+    ],
+    "a": "books",
+    "why": "بعد three نستخدم الجمع بإضافة s.",
+    "rule": "جمع الأسماء"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "She has ___ orange. (a / an)",
+    "a": "an",
+    "why": "orange تبدأ بحرف متحرك، فنستخدم an.",
+    "rule": "a / an"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "We ___ breakfast at seven every day.",
+    "opts": [
+     "eat",
+     "eats",
+     "eating"
+    ],
+    "a": "eat",
+    "why": "مع We لا نضيف s للفعل.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"It don't rain much in summer.\" is correct.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "الصحيح: It doesn't rain much in summer.",
+    "rule": "النفي مع He/She/It"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Last night, I ___ my homework.",
+    "opts": [
+     "finished",
+     "finish",
+     "finishes"
+    ],
+    "a": "finished",
+    "why": "Last night تدل على الماضي.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "This exam is ___ than the first one.",
+    "opts": [
+     "easier",
+     "easy",
+     "easiest",
+     "more easy"
+    ],
+    "a": "easier",
+    "why": "easy تنتهي بـ y فنحوّلها إلى i ونضيف er.",
+    "rule": "صفة المقارنة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Huda lives in Tabuk. She is sixteen years old. She has one brother and three sisters. She likes cooking and writing stories.\" — Where does Huda live?",
+    "opts": [
+     "in Tabuk",
+     "in Arar",
+     "in Abha",
+     "in Makkah"
+    ],
+    "a": "in Tabuk",
+    "why": "النص يقول: Huda lives in Tabuk.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Huda lives in Tabuk. She is sixteen years old. She has one brother and three sisters. She likes cooking and writing stories.\" — Huda has two brothers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "لدى هدى أخ واحد وثلاث أخوات.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Huda lives in Tabuk. She is sixteen years old. She has one brother and three sisters. She likes cooking and writing stories.\" — What does Huda like?",
+    "opts": [
+     "cooking and writing stories",
+     "reading and drawing",
+     "running",
+     "shopping"
+    ],
+    "a": "cooking and writing stories",
+    "why": "النص يقول: She likes cooking and writing stories.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Last Thursday, Reem visited her aunt in Riyadh with her father. They had lunch together and went to a big park. It was windy, so Reem wore her jacket. Reem was sleepy but happy on the way home.\" — When did Reem visit her aunt?",
+    "opts": [
+     "last Thursday",
+     "last Saturday",
+     "last Sunday",
+     "yesterday evening"
+    ],
+    "a": "last Thursday",
+    "why": "النص يبدأ بـ Last Thursday.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Last Thursday, Reem visited her aunt in Riyadh with her father. They had lunch together and went to a big park. It was windy, so Reem wore her jacket. Reem was sleepy but happy on the way home.\" — Why did Reem wear her jacket?",
+    "opts": [
+     "Because it was windy.",
+     "Because it was new.",
+     "Because her aunt gave it to her.",
+     "Because she was sick."
+    ],
+    "a": "Because it was windy.",
+    "why": "كلمة so تربط الرياح بلبس المعطف.",
+    "rule": "السبب والنتيجة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Last Thursday, Reem visited her aunt in Riyadh with her father. They had lunch together and went to a big park. It was windy, so Reem wore her jacket. Reem was sleepy but happy on the way home.\" — Reem and her father only had lunch.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "تناولوا الغداء وذهبوا أيضًا إلى حديقة كبيرة.",
+    "rule": "فهم التفاصيل"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What is her name?",
+    "say": "Hi. I'm Dana.",
+    "opts": [
+     "Dana",
+     "Dalal",
+     "Duaa",
+     "Dima"
+    ],
+    "a": "Dana",
+    "why": "سمعتِ: I'm Dana.",
+    "rule": "الاستماع للأسماء"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. How old is her brother?",
+    "say": "My brother is seventeen years old.",
+    "opts": [
+     "seventeen",
+     "seventy",
+     "seven",
+     "sixteen"
+    ],
+    "a": "seventeen",
+    "why": "سمعتِ seventeen = 17.",
+    "rule": "الأرقام"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What is her favourite fruit?",
+    "say": "My favourite fruit is mango.",
+    "opts": [
+     "mango",
+     "apple",
+     "orange",
+     "grapes"
+    ],
+    "a": "mango",
+    "why": "سمعتِ: My favourite fruit is mango.",
+    "rule": "الفواكه"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Where is the book?",
+    "say": "The book is next to the lamp.",
+    "opts": [
+     "next to the lamp",
+     "on the lamp",
+     "under the lamp",
+     "behind the lamp"
+    ],
+    "a": "next to the lamp",
+    "why": "next to = بجانب.",
+    "rule": "حروف المكان"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What sandwich will the girl get?",
+    "say": "Girl: Can I have a cheese sandwich, please? Seller: Sorry, we don't have cheese. Would you like chicken? Girl: Yes, please.",
+    "opts": [
+     "chicken",
+     "cheese",
+     "egg",
+     "tuna"
+    ],
+    "a": "chicken",
+    "why": "لا يوجد جبن، فقبلت الفتاة ساندويتش الدجاج.",
+    "rule": "فهم المحادثة"
+   },
+   {
+    "type": "fill",
+    "skill": "spelling",
+    "q": "Complete the missing letter: d_g (كلب)",
+    "a": "o",
+    "why": "الكلمة dog تُكتب d-o-g.",
+    "rule": "الحروف المتحركة القصيرة"
+   },
+   {
+    "type": "mc",
+    "skill": "spelling",
+    "q": "Choose the correct spelling.",
+    "opts": [
+     "teacher",
+     "teecher",
+     "techer",
+     "taecher"
+    ],
+    "a": "teacher",
+    "why": "تُكتب teacher بحرفي ea.",
+    "rule": "الإملاء"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "door",
+    "why": "تُكتب door بحرفي oo.",
+    "rule": "الإملاء",
+    "say": "door"
+   },
+   {
+    "type": "mc",
+    "skill": "spelling",
+    "q": "Choose the correct spelling.",
+    "opts": [
+     "friend",
+     "freind",
+     "frend",
+     "friand"
+    ],
+    "a": "friend",
+    "why": "تُكتب f-r-i-e-n-d (i قبل e).",
+    "rule": "الإملاء"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "February",
+    "why": "تُكتب February وفيها حرف r أول لا يُنطق بوضوح.",
+    "rule": "شهور السنة",
+    "say": "February"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "You",
+     "are",
+     "my",
+     "friend."
+    ],
+    "why": "فاعل You + are + my friend.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "My",
+     "sister",
+     "drinks",
+     "hot",
+     "milk."
+    ],
+    "why": "فاعل + فعل + صفة + اسم.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order.",
+    "a": [
+     "My",
+     "father",
+     "goes",
+     "to",
+     "work",
+     "by",
+     "car."
+    ],
+    "why": "فاعل + فعل + مكان + وسيلة.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "write",
+    "skill": "sentence",
+    "q": "Write a sentence about the picture 🐶 🚪 (Use: the dog / next to / the door).",
+    "a": [
+     "The dog is next to the door.",
+     "The dog is next to the door"
+    ],
+    "why": "The dog + is + next to the door.",
+    "rule": "حروف المكان"
+   },
+   {
+    "type": "write",
+    "skill": "sentence",
+    "q": "Join the two sentences with \"because\": \"I wore a coat. It was cold.\"",
+    "a": [
+     "I wore a coat because it was cold.",
+     "I wore a coat because it was cold"
+    ],
+    "why": "because تأتي قبل السبب.",
+    "rule": "because للسبب"
+   }
+  ],
+  "speaking": {
+   "prompt": "Describe your best friend. Talk about her name, age, personality and what you do together.",
+   "ar": "صِفي صديقتكِ المفضلة باللغة الإنجليزية في 4-5 جمل: اسمها، وعمرها، وصفاتها، وما تفعلانه معًا. تحدّثي بهدوء ولا تقلقي من الأخطاء.",
+   "guide": [
+    "What's her name?",
+    "How old is she?",
+    "What is she like?",
+    "What do you do together?"
+   ]
+  },
+  "writing": {
+   "prompt": "Write about your weekend.",
+   "ar": "اكتبي فقرة قصيرة (30 كلمة على الأقل) عمّا تفعلينه عادةً في عطلة نهاية الأسبوع.",
+   "guide": [
+    "Where do you go on weekends?",
+    "Who do you spend time with?",
+    "What do you do?",
+    "How do you feel at the weekend?"
+   ],
+   "minWords": 30
+  }
+ }
+}

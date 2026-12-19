@@ -1,0 +1,3432 @@
+[
+ {
+  "id": "L5-01",
+  "lvl": 5,
+  "n": 1,
+  "title": "Reading Short Stories",
+  "titleAr": "قراءة القصص القصيرة",
+  "skill": "reading",
+  "goal": "أن تتمكني من قراءة قصة قصيرة وتحديد شخصياتها ومكانها وأحداثها بالترتيب.",
+  "warm": "هل تتذكرين قصة قرأتِها وأعجبتكِ كثيرًا؟ ما الذي جعلها ممتعة؟ اليوم ستقرئين قصة عن يوم دراسي أول.",
+  "explain": "لكل قصة قصيرة عناصر أساسية.\nالشخصيات (characters): من في القصة؟\nالمكان والزمان (setting): أين ومتى حدثت القصة؟\nالأحداث (events): ماذا حدث وبأي ترتيب؟\nالنهاية (ending): كيف انتهت القصة؟\nكلمات مثل First وThen وAfter that وFinally تساعدكِ على ترتيب الأحداث.",
+  "simple": "اسألي نفسكِ خمسة أسئلة: Who? Where? When? What happened? How did it end?\nالحيلة: تخيّلي القصة فيلمًا من أربعة مشاهد: بداية، ثم حدث، ثم حدث آخر، ثم نهاية.",
+  "passage": "It was Noura's first day at a new school in Arar. She felt nervous, so she walked slowly to her classroom. A tall girl smiled and said, \"Hi, I'm Reem. Do you want to sit with me?\" Noura smiled back. At break time, they shared dates and talked about their favourite books. After school, Noura told her mother, \"I was scared this morning, but now I have a new friend.\"",
+  "examples": [
+   {
+    "en": "The characters are Noura and Reem.",
+    "ar": "الشخصيات هما نورة وريم.",
+    "pic": "👭"
+   },
+   {
+    "en": "The story happens at a school in Arar.",
+    "ar": "تحدث القصة في مدرسة في عرعر.",
+    "pic": "🏫"
+   },
+   {
+    "en": "First, Noura felt nervous.",
+    "ar": "في البداية، شعرت نورة بالتوتر.",
+    "pic": "😟"
+   },
+   {
+    "en": "Then, Reem smiled and said hi.",
+    "ar": "ثم ابتسمت ريم وألقت التحية.",
+    "pic": "😊"
+   },
+   {
+    "en": "Finally, they became friends.",
+    "ar": "وأخيرًا، أصبحتا صديقتين.",
+    "pic": "🤝"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Who is the main character in the story?",
+    "opts": [
+     "Noura",
+     "Reem",
+     "The teacher",
+     "Noura's mother"
+    ],
+    "a": "Noura",
+    "why": "القصة تدور حول يوم نورة الأول، فهي الشخصية الرئيسة.",
+    "rule": "الشخصية الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Where does the story happen?",
+    "opts": [
+     "At a school in Arar",
+     "At home in Riyadh",
+     "At a park",
+     "At a shop"
+    ],
+    "a": "At a school in Arar",
+    "why": "النص يقول: first day at a new school in Arar.",
+    "rule": "المكان (Setting)"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Noura felt happy in the morning.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "في الصباح شعرت نورة بالتوتر (nervous) وليس بالسعادة.",
+    "rule": "تفاصيل القصة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "order",
+    "skill": "reading",
+    "q": "Put the events in order (first event first).",
+    "a": [
+     "Noura felt nervous.",
+     "Reem said hi.",
+     "They shared dates.",
+     "Noura told her mother."
+    ],
+    "why": "هذا ترتيب الأحداث كما وردت في القصة من البداية إلى النهاية.",
+    "rule": "ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What did the girls share at break time?",
+    "opts": [
+     "dates",
+     "sandwiches",
+     "juice",
+     "cake"
+    ],
+    "a": "dates",
+    "why": "النص يقول: they shared dates.",
+    "rule": "تفاصيل القصة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "At the end, Noura said: \"Now I have a new ___.\"",
+    "a": "friend",
+    "why": "قالت نورة: now I have a new friend، أي صديقة جديدة.",
+    "rule": "النهاية (Ending)"
+   }
+  ],
+  "pairs": [
+   [
+    "character",
+    "شخصية"
+   ],
+   [
+    "setting",
+    "المكان والزمان"
+   ],
+   [
+    "event",
+    "حدث"
+   ],
+   [
+    "ending",
+    "النهاية"
+   ],
+   [
+    "nervous",
+    "متوترة"
+   ],
+   [
+    "share",
+    "تتشارك"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why did Noura walk slowly?",
+    "opts": [
+     "She was nervous.",
+     "She was tired.",
+     "She was late.",
+     "She was sick."
+    ],
+    "a": "She was nervous.",
+    "why": "كلمة so تربط السبب بالنتيجة: She felt nervous, so she walked slowly.",
+    "rule": "السبب والنتيجة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Reem asked Noura to sit with her.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "قالت ريم: Do you want to sit with me?",
+    "rule": "تفاصيل القصة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What did the girls talk about?",
+    "opts": [
+     "their favourite books",
+     "their homework",
+     "the weather",
+     "their teachers"
+    ],
+    "a": "their favourite books",
+    "why": "النص يقول: talked about their favourite books.",
+    "rule": "تفاصيل القصة"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "In a story, the \"setting\" means ___.",
+    "opts": [
+     "where and when the story happens",
+     "the people in the story",
+     "the title of the story",
+     "the last sentence"
+    ],
+    "a": "where and when the story happens",
+    "why": "Setting تعني مكان القصة وزمانها.",
+    "rule": "عناصر القصة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Which word shows the LAST event?",
+    "opts": [
+     "Finally",
+     "First",
+     "Then",
+     "After that"
+    ],
+    "a": "Finally",
+    "why": "نستخدم Finally للحدث الأخير.",
+    "rule": "كلمات الترتيب"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Who did Noura talk to after school?",
+    "opts": [
+     "her mother",
+     "Reem",
+     "her teacher",
+     "her sister"
+    ],
+    "a": "her mother",
+    "why": "النص يقول: After school, Noura told her mother.",
+    "rule": "تفاصيل القصة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The story happens on Noura's last day at school.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "القصة عن اليوم الأول (first day) وليس الأخير.",
+    "rule": "الزمان"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How did Noura feel at the end?",
+    "opts": [
+     "happy",
+     "scared",
+     "angry",
+     "bored"
+    ],
+    "a": "happy",
+    "why": "في النهاية أصبح لديها صديقة جديدة، فكانت سعيدة.",
+    "rule": "النهاية"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Put the words in order to make a sentence from the story.",
+    "a": [
+     "Reem",
+     "smiled",
+     "at",
+     "Noura."
+    ],
+    "why": "الجملة تبدأ بالفاعل Reem ثم الفعل smiled ثم at Noura.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "fill",
+    "skill": "vocab",
+    "q": "Noura felt ___ (متوترة) on her first day.",
+    "a": "nervous",
+    "why": "كلمة nervous تعني متوترة.",
+    "rule": "مفردات القصة"
+   }
+  ],
+  "exit": {
+   "q": "Write one sentence about the beginning and one about the end of the story.",
+   "model": "At the beginning, Noura felt nervous. At the end, she was happy with her new friend."
+  }
+ },
+ {
+  "id": "L5-02",
+  "lvl": 5,
+  "n": 2,
+  "title": "Finding the Main Idea",
+  "titleAr": "تحديد الفكرة الرئيسة",
+  "skill": "reading",
+  "goal": "أن تتمكني من تحديد الفكرة الرئيسة لفقرة قصيرة واختيار عنوان مناسب لها.",
+  "warm": "لو طلبت منكِ صديقتكِ أن تلخّصي مقالًا في جملة واحدة فقط، ماذا ستقولين؟ هذه الجملة هي الفكرة الرئيسة.",
+  "explain": "الفكرة الرئيسة (main idea) هي أهم ما يريد الكاتب قوله.\nغالبًا تكون في الجملة الأولى من الفقرة.\nبقية الجمل تقدّم تفاصيل تدعم الفكرة الرئيسة.\nالفكرة الرئيسة أعمّ من التفاصيل.\nالعنوان المناسب يعبّر عن الفكرة الرئيسة.",
+  "simple": "قولي في جملة واحدة: \"هذا النص يتحدث عن ...\".\nالحيلة: الفكرة الرئيسة مثل المظلّة، تغطي كل جمل الفقرة تحتها.",
+  "passage": "Dates are an important food in Saudi Arabia. Many families eat dates every day, especially with Arabic coffee. Dates give the body energy because they have natural sugar. They also have fibre, which is good for the stomach. In Ramadan, people often break their fast with dates and water. Farmers grow many kinds of dates, such as Sukkari and Ajwa.",
+  "examples": [
+   {
+    "en": "The main idea is the most important point.",
+    "ar": "الفكرة الرئيسة هي أهم نقطة.",
+    "pic": "💡"
+   },
+   {
+    "en": "The topic of the text is dates.",
+    "ar": "موضوع النص هو التمر.",
+    "pic": "📌"
+   },
+   {
+    "en": "A good title: Dates, a Special Food.",
+    "ar": "عنوان مناسب: التمر، غذاء مميز.",
+    "pic": "🏷️"
+   },
+   {
+    "en": "The first sentence often gives the main idea.",
+    "ar": "الجملة الأولى غالبًا تعطي الفكرة الرئيسة.",
+    "pic": "1️⃣"
+   },
+   {
+    "en": "Details tell us more about the main idea.",
+    "ar": "التفاصيل تخبرنا المزيد عن الفكرة الرئيسة.",
+    "pic": "🔍"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the main idea of the text?",
+    "opts": [
+     "Dates are an important food in Saudi Arabia.",
+     "Farmers work very hard.",
+     "Arabic coffee is hot.",
+     "Ramadan is a holy month."
+    ],
+    "a": "Dates are an important food in Saudi Arabia.",
+    "why": "كل جمل النص تتحدث عن أهمية التمر، والجملة الأولى تلخّص ذلك.",
+    "rule": "الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Which sentence gives the main idea?",
+    "opts": [
+     "The first sentence",
+     "The last sentence",
+     "The fourth sentence"
+    ],
+    "a": "The first sentence",
+    "why": "الجملة الأولى تذكر الفكرة العامة، والجمل الأخرى تفاصيل.",
+    "rule": "مكان الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The text is mainly about Arabic coffee.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "القهوة ذُكرت مرة واحدة كتفصيل، أما الموضوع فهو التمر.",
+    "rule": "الفكرة الرئيسة والتفاصيل"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Choose the best title for the text.",
+    "opts": [
+     "Dates: A Special Saudi Food",
+     "How to Make Coffee",
+     "A Day at the Farm",
+     "My Favourite Month"
+    ],
+    "a": "Dates: A Special Saudi Food",
+    "why": "العنوان المناسب يعبّر عن الفكرة الرئيسة: التمر.",
+    "rule": "اختيار العنوان"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Walking is good for you. It makes your heart strong. It helps you sleep well. You can walk anywhere.\" — What is the main idea?",
+    "opts": [
+     "Walking is good for you.",
+     "You can sleep well.",
+     "Your heart is strong.",
+     "You should walk at night."
+    ],
+    "a": "Walking is good for you.",
+    "why": "الجملة الأولى عامة، والجمل التالية أمثلة على فوائد المشي.",
+    "rule": "الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Our school library is a great place. It has many books, quiet tables and friendly staff.\" — The main idea is that the library is a great place.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "الجملة الأولى هي الفكرة الرئيسة، والثانية تفاصيل تدعمها.",
+    "rule": "الفكرة الرئيسة"
+   }
+  ],
+  "pairs": [
+   [
+    "main idea",
+    "الفكرة الرئيسة"
+   ],
+   [
+    "topic",
+    "الموضوع"
+   ],
+   [
+    "title",
+    "العنوان"
+   ],
+   [
+    "paragraph",
+    "فقرة"
+   ],
+   [
+    "energy",
+    "طاقة"
+   ],
+   [
+    "important",
+    "مهم"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the topic of the text?",
+    "opts": [
+     "dates",
+     "coffee",
+     "farmers",
+     "sugar"
+    ],
+    "a": "dates",
+    "why": "كل الجمل تتحدث عن التمر.",
+    "rule": "الموضوع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Camels are useful animals. They carry heavy things. They give milk. They can live in the desert for days without water.\" — What is the main idea?",
+    "opts": [
+     "Camels are useful animals.",
+     "Camels give milk.",
+     "The desert is hot.",
+     "Camels are heavy."
+    ],
+    "a": "Camels are useful animals.",
+    "why": "بقية الجمل تذكر فوائد الإبل، فهي تفاصيل.",
+    "rule": "الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "A detail is more general than the main idea.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "العكس صحيح: الفكرة الرئيسة أعمّ، والتفاصيل أكثر تحديدًا.",
+    "rule": "الفكرة الرئيسة والتفاصيل"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Eid is a happy time. Families visit each other, children get gifts, and people wear new clothes.\" — Choose the best title.",
+    "opts": [
+     "A Happy Eid",
+     "New Clothes",
+     "Gifts for Children",
+     "A Visit to Grandma"
+    ],
+    "a": "A Happy Eid",
+    "why": "العنوان يغطي كل التفاصيل: الزيارات والهدايا والملابس.",
+    "rule": "اختيار العنوان"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "The main idea is often in the ___ sentence of a paragraph. (الأولى)",
+    "a": "first",
+    "why": "غالبًا تأتي الفكرة الرئيسة في الجملة الأولى (first).",
+    "rule": "مكان الفكرة الرئيسة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Which sentence is a DETAIL, not the main idea?",
+    "opts": [
+     "Dates have fibre.",
+     "Dates are an important food in Saudi Arabia.",
+     "Dates are special in Saudi Arabia."
+    ],
+    "a": "Dates have fibre.",
+    "why": "هذه معلومة محددة تدعم الفكرة العامة.",
+    "rule": "التفاصيل"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"My grandmother is a great cook. She makes delicious kabsa. Her bread is soft and warm. Everyone loves her food.\" — What is the main idea?",
+    "opts": [
+     "My grandmother is a great cook.",
+     "Her bread is warm.",
+     "Kabsa is delicious.",
+     "Everyone is hungry."
+    ],
+    "a": "My grandmother is a great cook.",
+    "why": "الجمل الأخرى أمثلة تثبت أن الجدة طاهية ماهرة.",
+    "rule": "الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Water is important for our health. Drink eight glasses a day. It keeps your skin fresh.\" — The main idea is about skin.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "الفكرة الرئيسة هي أهمية الماء للصحة، والبشرة مجرد تفصيل.",
+    "rule": "الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Reading has many benefits. It teaches new words. It improves your imagination. It helps you relax.\" — Choose the best title.",
+    "opts": [
+     "The Benefits of Reading",
+     "New Words",
+     "How to Relax",
+     "My Imagination"
+    ],
+    "a": "The Benefits of Reading",
+    "why": "العنوان يجمع كل الفوائد المذكورة.",
+    "rule": "اختيار العنوان"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make the main-idea sentence.",
+    "a": [
+     "Dates",
+     "are",
+     "a",
+     "healthy",
+     "food."
+    ],
+    "why": "الجملة: فاعل Dates + فعل are + تكملة.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "exit": {
+   "q": "Write the main idea of the dates text in one sentence.",
+   "model": "Dates are an important and healthy food in Saudi Arabia."
+  }
+ },
+ {
+  "id": "L5-03",
+  "lvl": 5,
+  "n": 3,
+  "title": "Finding Supporting Details",
+  "titleAr": "تحديد التفاصيل الداعمة",
+  "skill": "reading",
+  "goal": "أن تتمكني من إيجاد التفاصيل الداعمة في النص للإجابة عن أسئلة محددة.",
+  "warm": "ماذا تعرفين عن مدينة عرعر؟ اكتبي في ذهنكِ ثلاث معلومات، ثم قارنيها بالنص.",
+  "explain": "التفاصيل الداعمة (supporting details) تشرح الفكرة الرئيسة.\nتجيب عن أسئلة مثل: Who, What, Where, When, Why, How.\nقد تكون التفاصيل أسماء أو أرقامًا أو أمثلة أو أسبابًا.\nللبحث عن تفصيل، حددي الكلمة المفتاحية في السؤال.\nثم ابحثي عنها بسرعة في النص (scanning).",
+  "simple": "الحيلة: ضعي خطًا تحت الكلمة المهمة في السؤال، ثم ابحثي عنها في النص كأنكِ تبحثين عن اسمكِ في قائمة.\nWhere = مكان، When = زمان، Why = سبب.",
+  "passage": "Arar is a city in the north of Saudi Arabia. It is the capital of the Northern Borders Region. The weather in Arar is cold in winter and hot in summer. The city has parks, schools, a university and a big hospital. Many people visit Arar in spring because the desert becomes green after the rain.",
+  "examples": [
+   {
+    "en": "Arar is in the north.",
+    "ar": "تقع عرعر في الشمال.",
+    "pic": "🧭"
+   },
+   {
+    "en": "Winter in Arar is cold.",
+    "ar": "الشتاء في عرعر بارد.",
+    "pic": "❄️"
+   },
+   {
+    "en": "The city has a university.",
+    "ar": "في المدينة جامعة.",
+    "pic": "🎓"
+   },
+   {
+    "en": "Why? Because the desert becomes green.",
+    "ar": "لماذا؟ لأن الصحراء تصبح خضراء.",
+    "pic": "🌱"
+   },
+   {
+    "en": "Key word: hospital → a big hospital.",
+    "ar": "الكلمة المفتاحية: مستشفى ← مستشفى كبير.",
+    "pic": "🏥"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Where is Arar?",
+    "opts": [
+     "In the north of Saudi Arabia",
+     "In the south of Saudi Arabia",
+     "In the east of Saudi Arabia",
+     "In the west of Saudi Arabia"
+    ],
+    "a": "In the north of Saudi Arabia",
+    "why": "النص يقول: a city in the north of Saudi Arabia.",
+    "rule": "Where = مكان"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the weather like in Arar in winter?",
+    "opts": [
+     "cold",
+     "hot",
+     "rainy all year",
+     "very humid"
+    ],
+    "a": "cold",
+    "why": "النص يقول: cold in winter.",
+    "rule": "إيجاد التفاصيل"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Arar has a university.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "النص يذكر: schools, a university and a big hospital.",
+    "rule": "إيجاد التفاصيل"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why do many people visit Arar in spring?",
+    "opts": [
+     "Because the desert becomes green.",
+     "Because it is very hot.",
+     "Because the schools are closed.",
+     "Because of the hospital."
+    ],
+    "a": "Because the desert becomes green.",
+    "why": "كلمة because في النص تعطينا السبب.",
+    "rule": "Why = سبب"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Arar is the capital of the Northern ___ Region.",
+    "a": "Borders",
+    "why": "النص يقول: the Northern Borders Region.",
+    "rule": "إيجاد التفاصيل"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Which detail supports the idea \"Arar has many services\"?",
+    "opts": [
+     "It has schools, a university and a big hospital.",
+     "It is cold in winter.",
+     "People visit it in spring."
+    ],
+    "a": "It has schools, a university and a big hospital.",
+    "why": "المدارس والجامعة والمستشفى خدمات تدعم هذه الفكرة.",
+    "rule": "التفاصيل الداعمة"
+   }
+  ],
+  "pairs": [
+   [
+    "detail",
+    "تفصيل"
+   ],
+   [
+    "support",
+    "يدعم"
+   ],
+   [
+    "capital",
+    "عاصمة"
+   ],
+   [
+    "region",
+    "منطقة"
+   ],
+   [
+    "weather",
+    "الطقس"
+   ],
+   [
+    "spring",
+    "الربيع"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When is Arar hot?",
+    "opts": [
+     "in summer",
+     "in winter",
+     "in spring",
+     "at night"
+    ],
+    "a": "in summer",
+    "why": "النص يقول: hot in summer.",
+    "rule": "When = زمان"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Arar is in the south of Saudi Arabia.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "عرعر في الشمال (north).",
+    "rule": "إيجاد التفاصيل"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Huda wakes up at 5:30. She prays Fajr, then she eats breakfast with her family at 6:15.\" — When does Huda eat breakfast?",
+    "opts": [
+     "At 6:15",
+     "At 5:30",
+     "At 6:50",
+     "At 7:15"
+    ],
+    "a": "At 6:15",
+    "why": "الوقت المذكور مع breakfast هو 6:15.",
+    "rule": "الأرقام والأوقات"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which question word asks about a reason?",
+    "opts": [
+     "Why",
+     "Where",
+     "When",
+     "Who"
+    ],
+    "a": "Why",
+    "why": "Why تسأل عن السبب، والإجابة غالبًا تبدأ بـ Because.",
+    "rule": "أدوات الاستفهام"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"The library is open from Sunday to Thursday, from 8 a.m. to 2 p.m.\" — Is the library open on Friday?",
+    "opts": [
+     "No, it isn't.",
+     "Yes, it is.",
+     "Only in the morning."
+    ],
+    "a": "No, it isn't.",
+    "why": "المكتبة تفتح من الأحد إلى الخميس فقط.",
+    "rule": "إيجاد التفاصيل"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What becomes green after the rain?",
+    "opts": [
+     "the desert",
+     "the university",
+     "the hospital",
+     "the schools"
+    ],
+    "a": "the desert",
+    "why": "النص يقول: the desert becomes green after the rain.",
+    "rule": "إيجاد التفاصيل"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "There are parks in Arar.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "النص يقول: The city has parks.",
+    "rule": "إيجاد التفاصيل"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Lama bought three notebooks and two pens for 25 riyals.\" — How many pens did Lama buy?",
+    "opts": [
+     "two",
+     "three",
+     "five",
+     "twenty-five"
+    ],
+    "a": "two",
+    "why": "الرقم المرتبط بـ pens هو two.",
+    "rule": "الأرقام"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Read: \"Our trip to AlUla was in March. We saw old rocks and drank fresh juice.\" — The trip was in ___.",
+    "a": "March",
+    "why": "النص يقول: in March.",
+    "rule": "When = زمان"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which question word asks about a place?",
+    "opts": [
+     "Where",
+     "When",
+     "Why",
+     "How many"
+    ],
+    "a": "Where",
+    "why": "Where تسأل عن المكان.",
+    "rule": "أدوات الاستفهام"
+   }
+  ],
+  "exit": {
+   "q": "Write two details about Arar from the text.",
+   "model": "Arar is cold in winter. It has a university and a big hospital."
+  }
+ },
+ {
+  "id": "L5-04",
+  "lvl": 5,
+  "n": 4,
+  "title": "Making Inferences",
+  "titleAr": "الاستنتاج",
+  "skill": "reading",
+  "goal": "أن تتمكني من استنتاج معانٍ ومشاعر لم يذكرها النص مباشرة اعتمادًا على الأدلة.",
+  "warm": "دخلت صديقتكِ الفصل مبتسمة وتحمل شهادة. ماذا تستنتجين؟ هذا هو الاستنتاج!",
+  "explain": "الاستنتاج (inference) هو فهم ما لم يقله الكاتب بشكل مباشر.\nنعتمد على أدلة (clues) من النص.\nونربطها بما نعرفه من حياتنا.\nالاستنتاج الجيد يكون له دليل واضح.\nنعبّر عنه بقول: I think ... because ...",
+  "simple": "المعادلة: دليل من النص + ما أعرفه = استنتاج.\nالحيلة: كوني محققة؛ ابحثي عن الأدلة الصغيرة مثل الأفعال والمشاعر والطقس.",
+  "passage": "Maha looked at the clock. It was 7:25, and her bus comes at 7:30. She grabbed her bag and ran to the door without finishing her breakfast. Outside, the sky was dark and grey, so she went back for her umbrella. When she sat on the bus, she noticed she was wearing one black shoe and one brown shoe. She laughed and covered her feet with her bag.",
+  "examples": [
+   {
+    "en": "Maha ran to the door. → She was in a hurry.",
+    "ar": "ركضت مها إلى الباب ← كانت مستعجلة.",
+    "pic": "🏃‍♀️"
+   },
+   {
+    "en": "The sky was dark and grey. → It might rain.",
+    "ar": "كانت السماء داكنة ورمادية ← قد تمطر.",
+    "pic": "🌧️"
+   },
+   {
+    "en": "She laughed. → She was not very upset.",
+    "ar": "ضحكت ← لم تكن منزعجة كثيرًا.",
+    "pic": "😄"
+   },
+   {
+    "en": "A clue helps me understand.",
+    "ar": "الدليل يساعدني على الفهم.",
+    "pic": "🔎"
+   },
+   {
+    "en": "I think she was late because she ran.",
+    "ar": "أعتقد أنها كانت متأخرة لأنها ركضت.",
+    "pic": "💭"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why did Maha run?",
+    "opts": [
+     "She was late for the bus.",
+     "She wanted to play.",
+     "She was angry.",
+     "She saw a cat."
+    ],
+    "a": "She was late for the bus.",
+    "why": "الساعة 7:25 والحافلة 7:30، فهي متأخرة.",
+    "rule": "الاستنتاج من الأدلة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why did Maha take an umbrella?",
+    "opts": [
+     "She thought it might rain.",
+     "It was very sunny.",
+     "She wanted to give it to a friend.",
+     "She lost her bag."
+    ],
+    "a": "She thought it might rain.",
+    "why": "السماء داكنة ورمادية، وهذا دليل على احتمال المطر.",
+    "rule": "الاستنتاج من الأدلة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "We can infer that Maha was in a hurry.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "ركضت ولم تُنهِ إفطارها، وهذه أدلة على العجلة.",
+    "rule": "الاستنتاج"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why was Maha wearing two different shoes?",
+    "opts": [
+     "She dressed quickly.",
+     "She likes different colours.",
+     "Her shoes were new.",
+     "It was a school rule."
+    ],
+    "a": "She dressed quickly.",
+    "why": "كانت مستعجلة، فلم تنتبه للون الحذاء.",
+    "rule": "الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Sara's eyes were red, and she kept looking at the empty birdcage.\" — How did Sara feel?",
+    "opts": [
+     "sad",
+     "excited",
+     "proud",
+     "hungry"
+    ],
+    "a": "sad",
+    "why": "العينان الحمراوان والقفص الفارغ يدلان على الحزن لفقدان الطائر.",
+    "rule": "استنتاج المشاعر"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Everyone wore heavy jackets and drank hot tea.\" — What was the weather like?",
+    "opts": [
+     "cold",
+     "hot",
+     "sunny and warm",
+     "humid"
+    ],
+    "a": "cold",
+    "why": "المعاطف الثقيلة والشاي الساخن دليل على البرد.",
+    "rule": "استنتاج الطقس"
+   }
+  ],
+  "pairs": [
+   [
+    "infer",
+    "تستنتج"
+   ],
+   [
+    "clue",
+    "دليل"
+   ],
+   [
+    "hurry",
+    "عجلة"
+   ],
+   [
+    "probably",
+    "على الأرجح"
+   ],
+   [
+    "notice",
+    "تلاحظ"
+   ],
+   [
+    "guess",
+    "تخمّن"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Did Maha finish her breakfast?",
+    "opts": [
+     "No, she didn't.",
+     "Yes, she did.",
+     "The text doesn't say."
+    ],
+    "a": "No, she didn't.",
+    "why": "النص يقول: without finishing her breakfast.",
+    "rule": "فهم النص"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"The kitchen smelled of cardamom, and Mum put small cups on the tray.\" — What is Mum probably making?",
+    "opts": [
+     "Arabic coffee",
+     "orange juice",
+     "rice",
+     "soup"
+    ],
+    "a": "Arabic coffee",
+    "why": "الهيل والفناجين الصغيرة دليل على القهوة العربية.",
+    "rule": "الاستنتاج من الأدلة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Reem studied every night and got 98% in the test. Her teacher gave her a gold star.\" — Reem is probably ___.",
+    "opts": [
+     "hard-working",
+     "lazy",
+     "careless",
+     "sleepy"
+    ],
+    "a": "hard-working",
+    "why": "المذاكرة كل ليلة والدرجة العالية دليل على الاجتهاد.",
+    "rule": "استنتاج الصفات"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"Lina yawned, closed her book and turned off the lamp.\" — Lina was probably going to sleep.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "التثاؤب وإطفاء المصباح دليل على أنها ستنام.",
+    "rule": "الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"The shops were full of people buying new clothes, sweets and gifts.\" — When is it probably?",
+    "opts": [
+     "before Eid",
+     "in the middle of the night",
+     "during an exam",
+     "on a school morning"
+    ],
+    "a": "before Eid",
+    "why": "شراء الملابس الجديدة والحلوى والهدايا من عادات ما قبل العيد.",
+    "rule": "الاستنتاج من الخبرة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How did Maha feel about her shoes?",
+    "opts": [
+     "She found it funny.",
+     "She cried.",
+     "She was very angry.",
+     "She felt proud."
+    ],
+    "a": "She found it funny.",
+    "why": "النص يقول: She laughed، أي وجدت الأمر مضحكًا.",
+    "rule": "استنتاج المشاعر"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Grandma held the phone close to her ear and said, 'Please speak louder, dear.'\" — What can you infer?",
+    "opts": [
+     "She can't hear well.",
+     "She is very young.",
+     "She is angry.",
+     "She is sleeping."
+    ],
+    "a": "She can't hear well.",
+    "why": "طلبها رفع الصوت دليل على صعوبة السمع.",
+    "rule": "الاستنتاج"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Read: \"The streets were wet, and there were puddles everywhere.\" — It probably rained.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "الشوارع المبتلة والبرك دليل على المطر.",
+    "rule": "الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Read: \"Dana put on her apron, washed her hands and opened the recipe book.\" — Dana is going to ___.",
+    "opts": [
+     "cook",
+     "swim",
+     "sleep",
+     "study maths"
+    ],
+    "a": "cook",
+    "why": "المريلة وكتاب الوصفات دليل على الطبخ.",
+    "rule": "الاستنتاج"
+   },
+   {
+    "type": "fill",
+    "skill": "sentence",
+    "q": "I think Maha was late ___ she ran to the door. (لأن)",
+    "a": "because",
+    "why": "نستخدم because لذكر الدليل أو السبب.",
+    "rule": "I think ... because ..."
+   }
+  ],
+  "exit": {
+   "q": "Write one inference about Maha and give a clue from the text.",
+   "model": "I think Maha was late because she ran to the door without finishing her breakfast."
+  }
+ },
+ {
+  "id": "L5-05",
+  "lvl": 5,
+  "n": 5,
+  "title": "Understanding Conversations",
+  "titleAr": "فهم المحادثات",
+  "skill": "listening",
+  "goal": "أن تتمكني من فهم محادثات قصيرة واستخراج المعلومات المهمة منها مثل الوقت والمكان والسبب.",
+  "warm": "كم مرة تلقيتِ دعوة لزيارة أو نزهة؟ كيف تقبلينها أو تعتذرين عنها بلطف؟",
+  "explain": "في المحادثة، استمعي أولًا للفكرة العامة.\nثم ركّزي على التفاصيل: الأسماء والأرقام والأيام والأماكن.\nللدعوة نقول: Would you like to come?\nللقبول نقول: I'd love to! أو Yes, please.\nللاعتذار نقول: Sorry, I can't. ثم نذكر السبب.",
+  "simple": "الحيلة: اقرئي السؤال قبل الاستماع، واعرفي ماذا تبحثين عنه: يوم؟ وقت؟ مكان؟ سبب؟\nثم استمعي لتلك الكلمة فقط.",
+  "passage": "Sara: Hi, Huda. Are you free on Thursday?\nHuda: Yes, I am. Why?\nSara: My family is having a picnic in the desert. Would you like to come?\nHuda: I'd love to! What time?\nSara: At four o'clock. My father will drive us.\nHuda: Great. Shall I bring something?\nSara: Yes, please bring some juice.\nHuda: OK. See you on Thursday!",
+  "examples": [
+   {
+    "en": "Would you like to come?",
+    "ar": "هل تودين المجيء؟",
+    "pic": "🙋‍♀️"
+   },
+   {
+    "en": "I'd love to!",
+    "ar": "يسعدني ذلك!",
+    "pic": "😍"
+   },
+   {
+    "en": "Sorry, I can't. I'm busy.",
+    "ar": "آسفة، لا أستطيع. أنا مشغولة.",
+    "pic": "🙏"
+   },
+   {
+    "en": "What time?",
+    "ar": "في أي وقت؟",
+    "pic": "⏰"
+   },
+   {
+    "en": "See you on Thursday!",
+    "ar": "أراكِ يوم الخميس!",
+    "pic": "👋"
+   }
+  ],
+  "guided": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What day is the picnic?",
+    "say": "Sara: Are you free on Thursday? Huda: Yes, I am. Sara: My family is having a picnic. Would you like to come?",
+    "opts": [
+     "Thursday",
+     "Tuesday",
+     "Friday",
+     "Sunday"
+    ],
+    "a": "Thursday",
+    "why": "سألت سارة: Are you free on Thursday?",
+    "rule": "الأيام في المحادثة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What time is the picnic?",
+    "say": "Huda: What time? Sara: At four o'clock. My father will drive us.",
+    "opts": [
+     "At four o'clock",
+     "At two o'clock",
+     "At five o'clock",
+     "At fourteen o'clock"
+    ],
+    "a": "At four o'clock",
+    "why": "قالت سارة: At four o'clock.",
+    "rule": "الوقت في المحادثة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What will Huda bring?",
+    "say": "Huda: Shall I bring something? Sara: Yes, please bring some juice.",
+    "opts": [
+     "juice",
+     "water",
+     "cake",
+     "dates"
+    ],
+    "a": "juice",
+    "why": "قالت سارة: please bring some juice.",
+    "rule": "التفاصيل في المحادثة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Does Mona accept the invitation?",
+    "say": "Lama: Would you like to come to my house on Saturday? Mona: Sorry, I can't. I have to visit my grandmother.",
+    "opts": [
+     "No, she has to visit her grandmother.",
+     "Yes, she will come.",
+     "She doesn't answer."
+    ],
+    "a": "No, she has to visit her grandmother.",
+    "why": "Sorry, I can't تعني الاعتذار، والسبب زيارة جدتها.",
+    "rule": "الاعتذار عن دعوة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Where are they?",
+    "say": "Woman: Can I help you? Girl: Yes, I'd like a notebook and two blue pens, please. Woman: That's twelve riyals.",
+    "opts": [
+     "at a shop",
+     "at school",
+     "at a hospital",
+     "at home"
+    ],
+    "a": "at a shop",
+    "why": "شراء دفتر وأقلام ودفع ريالات يدل على أنهما في متجر.",
+    "rule": "استنتاج المكان"
+   },
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "Choose the best reply: \"Would you like some coffee?\"",
+    "opts": [
+     "Yes, please.",
+     "Yes, I would like.",
+     "I'm fine, thank you very much for coffee."
+    ],
+    "a": "Yes, please.",
+    "why": "الرد المهذب الصحيح على العرض هو Yes, please.",
+    "rule": "الرد على العروض"
+   }
+  ],
+  "pairs": [
+   [
+    "invite",
+    "تدعو"
+   ],
+   [
+    "accept",
+    "تقبل"
+   ],
+   [
+    "refuse",
+    "ترفض"
+   ],
+   [
+    "picnic",
+    "نزهة"
+   ],
+   [
+    "free (not busy)",
+    "غير مشغولة"
+   ],
+   [
+    "bring",
+    "تُحضر معها"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What is Nada's problem?",
+    "say": "Nada: Hello, Doctor. I have a headache and a sore throat. Doctor: Do you have a fever? Nada: No, I don't.",
+    "opts": [
+     "She has a headache and a sore throat.",
+     "She has a fever.",
+     "She broke her arm.",
+     "She has a toothache."
+    ],
+    "a": "She has a headache and a sore throat.",
+    "why": "قالت ندى: I have a headache and a sore throat، ونفت الحمى.",
+    "rule": "التفاصيل في المحادثة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. How will they go to the mall?",
+    "say": "Rana: How shall we go to the mall? Ghada: Let's take a taxi. It's too far to walk.",
+    "opts": [
+     "by taxi",
+     "on foot",
+     "by bus",
+     "by train"
+    ],
+    "a": "by taxi",
+    "why": "قالت غادة: Let's take a taxi.",
+    "rule": "وسائل النقل"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What does the girl order?",
+    "say": "Waiter: What would you like? Girl: A chicken sandwich and an orange juice, please.",
+    "opts": [
+     "a chicken sandwich and orange juice",
+     "a cheese sandwich and water",
+     "a chicken burger and tea",
+     "rice and apple juice"
+    ],
+    "a": "a chicken sandwich and orange juice",
+    "why": "طلبت الفتاة: A chicken sandwich and an orange juice.",
+    "rule": "الطلب في المطعم"
+   },
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "Choose the polite way to refuse an invitation.",
+    "opts": [
+     "Sorry, I can't. I'm busy.",
+     "No. I don't want.",
+     "I can't come and I don't care."
+    ],
+    "a": "Sorry, I can't. I'm busy.",
+    "why": "نعتذر بلطف بقول Sorry, I can't ثم نذكر السبب.",
+    "rule": "الاعتذار المهذب"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. When is the English exam?",
+    "say": "Teacher: Girls, the English exam is next Monday, not Sunday. Please revise units three and four.",
+    "opts": [
+     "next Monday",
+     "next Sunday",
+     "tomorrow",
+     "next Thursday"
+    ],
+    "a": "next Monday",
+    "why": "قالت المعلمة: next Monday, not Sunday.",
+    "rule": "الأيام في المحادثة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Why can't Asma come?",
+    "say": "Hind: Can you come to the library with me after school? Asma: I'm sorry, I can't. I have a dentist appointment.",
+    "opts": [
+     "She has a dentist appointment.",
+     "She is sick.",
+     "She has homework.",
+     "She is going shopping."
+    ],
+    "a": "She has a dentist appointment.",
+    "why": "قالت أسماء: I have a dentist appointment.",
+    "rule": "سبب الاعتذار"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. How much is the bag?",
+    "say": "Girl: How much is this bag? Seller: It's forty-five riyals.",
+    "opts": [
+     "45 riyals",
+     "55 riyals",
+     "40 riyals",
+     "54 riyals"
+    ],
+    "a": "45 riyals",
+    "why": "قال البائع: forty-five = 45.",
+    "rule": "الأرقام والأسعار"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What will the weather be like tomorrow?",
+    "say": "Mum: Take your jacket tomorrow. The weather will be cold and windy.",
+    "opts": [
+     "cold and windy",
+     "hot and sunny",
+     "rainy and warm",
+     "very hot"
+    ],
+    "a": "cold and windy",
+    "why": "قالت الأم: cold and windy.",
+    "rule": "الطقس"
+   },
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "Choose the best reply: \"Thank you for inviting me!\"",
+    "opts": [
+     "You're welcome.",
+     "Yes, I am.",
+     "Nice to meet you too.",
+     "I'm fine."
+    ],
+    "a": "You're welcome.",
+    "why": "نرد على الشكر بقول You're welcome.",
+    "rule": "الرد على الشكر"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Where does Dalal want to go?",
+    "say": "Dalal: Excuse me, where is the school library? Teacher: Go upstairs. It's next to the science lab.",
+    "opts": [
+     "the library",
+     "the science lab",
+     "the canteen",
+     "the office"
+    ],
+    "a": "the library",
+    "why": "سألت دلال عن مكان المكتبة: where is the school library?",
+    "rule": "فهم الغرض من السؤال"
+   }
+  ],
+  "exit": {
+   "q": "Write a short reply to accept this invitation: \"Would you like to come to my house on Friday?\"",
+   "model": "I'd love to! What time should I come?"
+  }
+ },
+ {
+  "id": "L5-06",
+  "lvl": 5,
+  "n": 6,
+  "title": "Describing Pictures",
+  "titleAr": "وصف الصور",
+  "skill": "speaking",
+  "goal": "أن تتمكني من وصف صورة بجمل واضحة باستخدام There is/There are والمضارع المستمر وحروف المكان.",
+  "warm": "انظري حولكِ الآن. ماذا ترين؟ صِفي ثلاثة أشياء في غرفتكِ بالعربية، ثم سنتعلم كيف نقولها بالإنجليزية.",
+  "explain": "نبدأ بوصف المكان: In this picture, I can see ...\nنستخدم There is مع المفرد وThere are مع الجمع.\nنصف ما يفعله الأشخاص بالمضارع المستمر: is/are + فعل + ing.\nنحدد الأماكن: in the background, on the left, on the right, in the middle.\nنختم بالمشاعر أو الطقس: They look happy. It looks sunny.",
+  "simple": "الحيلة: صِفي من الكبير إلى الصغير: المكان ← الأشخاص ← ماذا يفعلون ← المشاعر والطقس.\nThere is = يوجد (واحد)، There are = يوجد (أكثر من واحد).",
+  "passage": "In this picture, I can see a family in a park. There is a mother and two girls. The mother is sitting on a blanket and pouring tea. The girls are playing with a ball. In the background, there are tall palm trees. The weather looks sunny and warm. They look happy.",
+  "examples": [
+   {
+    "en": "There is a mother on the blanket.",
+    "ar": "توجد أم على المفرش.",
+    "pic": "👩"
+   },
+   {
+    "en": "There are two girls.",
+    "ar": "توجد بنتان.",
+    "pic": "👭"
+   },
+   {
+    "en": "The girls are playing with a ball.",
+    "ar": "البنتان تلعبان بالكرة.",
+    "pic": "⚽"
+   },
+   {
+    "en": "In the background, there are palm trees.",
+    "ar": "في الخلفية توجد أشجار نخيل.",
+    "pic": "🌴"
+   },
+   {
+    "en": "They look happy.",
+    "ar": "يبدون سعداء.",
+    "pic": "😊"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "There ___ two girls in the picture.",
+    "opts": [
+     "are",
+     "is",
+     "am"
+    ],
+    "a": "are",
+    "why": "نستخدم There are مع الجمع (two girls).",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the mother doing?",
+    "opts": [
+     "She is pouring tea.",
+     "She is playing with a ball.",
+     "She is sleeping.",
+     "She is cooking."
+    ],
+    "a": "She is pouring tea.",
+    "why": "الوصف يقول: The mother is sitting on a blanket and pouring tea.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Which picture shows \"palm trees\"?",
+    "opts": [
+     "🌴",
+     "🌵",
+     "🌲",
+     "🍁"
+    ],
+    "a": "🌴",
+    "why": "🌴 هي شجرة النخيل.",
+    "rule": "مفردات الصورة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The girls ___ playing with a ball.",
+    "a": "are",
+    "why": "مع الفاعل الجمع The girls نستخدم are + ing.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "\"In the background\" means ___.",
+    "opts": [
+     "في الخلفية",
+     "في المقدمة",
+     "على اليمين",
+     "في الوسط"
+    ],
+    "a": "في الخلفية",
+    "why": "background تعني الخلفية، أي الجزء البعيد من الصورة.",
+    "rule": "أماكن في الصورة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Describe the picture: put the words in order.",
+    "a": [
+     "The",
+     "weather",
+     "looks",
+     "sunny",
+     "and",
+     "warm."
+    ],
+    "why": "الجملة: فاعل + looks + صفات.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "pairs": [
+   [
+    "background",
+    "الخلفية"
+   ],
+   [
+    "foreground",
+    "المقدمة"
+   ],
+   [
+    "on the left",
+    "على اليسار"
+   ],
+   [
+    "on the right",
+    "على اليمين"
+   ],
+   [
+    "in the middle",
+    "في الوسط"
+   ],
+   [
+    "blanket",
+    "بطانية / مفرش"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Look at 🐪🐪🐪. There ___ three camels.",
+    "opts": [
+     "are",
+     "is",
+     "be"
+    ],
+    "a": "are",
+    "why": "three camels جمع، فنستخدم There are.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Look at 👩‍🍳. She ___ in the kitchen.",
+    "opts": [
+     "is cooking",
+     "cooking",
+     "are cooking",
+     "cook now"
+    ],
+    "a": "is cooking",
+    "why": "مع She نستخدم is + فعل + ing.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "pic",
+    "skill": "vocab",
+    "q": "Which picture shows \"an umbrella\"?",
+    "opts": [
+     "☂️",
+     "🎒",
+     "👓",
+     "🧣"
+    ],
+    "a": "☂️",
+    "why": "☂️ هي المظلة.",
+    "rule": "مفردات الصورة"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "\"There is two cups on the table.\" is correct.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "الصحيح: There are two cups لأن cups جمع.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Look at 🌧️. Choose the best description.",
+    "opts": [
+     "It is rainy.",
+     "It is sunny.",
+     "It is snowing.",
+     "It is hot and dry."
+    ],
+    "a": "It is rainy.",
+    "why": "الصورة تظهر سحابة ومطرًا.",
+    "rule": "وصف الطقس"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "There ___ a cat under the table. 🐈",
+    "a": [
+     "is",
+     "'s"
+    ],
+    "why": "a cat مفرد، فنستخدم There is.",
+    "rule": "There is / There are"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Look at 👧📖. What is the girl doing?",
+    "opts": [
+     "She is reading a book.",
+     "She is eating.",
+     "She is running.",
+     "She is sleeping."
+    ],
+    "a": "She is reading a book.",
+    "why": "الصورة تُظهر فتاة وكتابًا مفتوحًا.",
+    "rule": "المضارع المستمر"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Look at 😢. She looks ___.",
+    "opts": [
+     "sad",
+     "happy",
+     "excited",
+     "angry"
+    ],
+    "a": "sad",
+    "why": "الوجه الباكي يدل على الحزن.",
+    "rule": "وصف المشاعر"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "The opposite of \"on the left\" is ___.",
+    "opts": [
+     "on the right",
+     "in the middle",
+     "behind",
+     "under"
+    ],
+    "a": "on the right",
+    "why": "عكس اليسار هو اليمين.",
+    "rule": "أماكن في الصورة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a sentence.",
+    "a": [
+     "There",
+     "are",
+     "two",
+     "cups",
+     "on",
+     "the",
+     "tray."
+    ],
+    "why": "There are + جمع + مكان.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "exit": {
+   "q": "Describe a picture of your classroom in two sentences.",
+   "model": "In my classroom, there are many desks. The teacher is writing on the board."
+  }
+ },
+ {
+  "id": "L5-07",
+  "lvl": 5,
+  "n": 7,
+  "title": "Writing Complete Sentences",
+  "titleAr": "كتابة جمل كاملة",
+  "skill": "writing",
+  "goal": "أن تتمكني من كتابة جمل إنجليزية كاملة وصحيحة من حيث الترتيب وعلامات الترقيم.",
+  "warm": "هل جملة \"ذهبت إلى\" مكتملة؟ لا! ينقصها شيء. ما الذي يجعل الجملة كاملة؟",
+  "explain": "الجملة الكاملة تحتاج فاعلًا (subject) وفعلًا (verb).\nالترتيب: فاعل + فعل + تكملة، مثل: My sister reads books.\nفي الإنجليزية لا نحذف الفاعل، فلا نقول: Is a teacher.\nتبدأ الجملة بحرف كبير (capital letter).\nتنتهي بنقطة أو علامة استفهام.\nمع He/She/It نضيف s للفعل في المضارع البسيط.",
+  "simple": "الحيلة: كل جملة = مَن؟ + يفعل ماذا؟ + (ماذا/أين/متى).\nابدئي بحرف كبير، وانتهي بنقطة، مثل باب البيت وبابه الخلفي.",
+  "examples": [
+   {
+    "en": "My sister reads every day.",
+    "ar": "أختي تقرأ كل يوم.",
+    "pic": "📖"
+   },
+   {
+    "en": "We live in Arar.",
+    "ar": "نحن نعيش في عرعر.",
+    "pic": "🏠"
+   },
+   {
+    "en": "She is a nurse.",
+    "ar": "هي ممرضة.",
+    "pic": "👩‍⚕️"
+   },
+   {
+    "en": "Is it hot today?",
+    "ar": "هل الجو حار اليوم؟",
+    "pic": "❓"
+   },
+   {
+    "en": "I drink milk in the morning.",
+    "ar": "أشرب الحليب في الصباح.",
+    "pic": "🥛"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "Which one is a complete sentence?",
+    "opts": [
+     "My mother cooks kabsa.",
+     "cooks kabsa every Friday",
+     "My mother kabsa.",
+     "Kabsa delicious."
+    ],
+    "a": "My mother cooks kabsa.",
+    "why": "فيها فاعل وفعل وتكملة، وتبدأ بحرف كبير وتنتهي بنقطة.",
+    "rule": "الجملة الكاملة"
+   },
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "What is missing in \"is my best friend.\"?",
+    "opts": [
+     "a subject (فاعل)",
+     "a verb (فعل)",
+     "a full stop",
+     "nothing"
+    ],
+    "a": "a subject (فاعل)",
+    "why": "الجملة بلا فاعل، والصحيح مثلًا: She is my best friend.",
+    "rule": "الفاعل لا يُحذف"
+   },
+   {
+    "type": "tf",
+    "skill": "sentence",
+    "q": "\"we go to school by bus.\" is written correctly.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "يجب أن تبدأ الجملة بحرف كبير: We go to school by bus.",
+    "rule": "الحرف الكبير"
+   }
+  ],
+  "independent": [
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Correct the sentence: \"my sister like reading\"",
+    "a": [
+     "My sister likes reading.",
+     "My sister likes reading"
+    ],
+    "why": "نبدأ بحرف كبير، ونضيف s للفعل مع My sister، ونضع نقطة.",
+    "rule": "تصحيح الجملة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a complete sentence.",
+    "a": [
+     "Huda",
+     "studies",
+     "English",
+     "every",
+     "evening."
+    ],
+    "why": "فاعل Huda + فعل studies + مفعول English + زمن every evening.",
+    "rule": "ترتيب الجملة"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "The girls ___ in the library now. (verb to be)",
+    "a": "are",
+    "why": "مع الجمع The girls نستخدم are.",
+    "rule": "فعل الكون"
+   }
+  ],
+  "pairs": [
+   [
+    "subject",
+    "فاعل"
+   ],
+   [
+    "verb",
+    "فعل"
+   ],
+   [
+    "object",
+    "مفعول به"
+   ],
+   [
+    "capital letter",
+    "حرف كبير"
+   ],
+   [
+    "full stop",
+    "نقطة"
+   ],
+   [
+    "question mark",
+    "علامة استفهام"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "She doesn't like tea.",
+     "She not like tea.",
+     "She don't likes tea.",
+     "She no like tea."
+    ],
+    "a": "She doesn't like tea.",
+    "why": "النفي مع She يكون بـ doesn't + الفعل بدون s.",
+    "rule": "النفي في المضارع البسيط"
+   },
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "Which sentence has correct punctuation?",
+    "opts": [
+     "Where do you live?",
+     "where do you live.",
+     "Where do you live.",
+     "where do you live?"
+    ],
+    "a": "Where do you live?",
+    "why": "حرف كبير في البداية وعلامة استفهام في نهاية السؤال.",
+    "rule": "علامات الترقيم"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Write this sentence correctly: \"reem have two brothers\"",
+    "a": [
+     "Reem has two brothers.",
+     "Reem has two brothers"
+    ],
+    "why": "الاسم يبدأ بحرف كبير، ومع Reem نستخدم has بدل have.",
+    "rule": "have / has"
+   },
+   {
+    "type": "tf",
+    "skill": "sentence",
+    "q": "\"Very tired after school.\" is a complete sentence.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "لا يوجد فاعل ولا فعل. الصحيح: I am very tired after school.",
+    "rule": "الجملة الكاملة"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My father ___ at the hospital. (work)",
+    "a": "works",
+    "why": "مع My father (He) نضيف s للفعل.",
+    "rule": "المضارع البسيط مع He/She/It"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "Which is NOT a complete sentence?",
+    "opts": [
+     "Because it was raining.",
+     "It was raining.",
+     "We stayed at home.",
+     "The streets were wet."
+    ],
+    "a": "Because it was raining.",
+    "why": "هذا سبب بلا نتيجة، فالمعنى ناقص.",
+    "rule": "الجملة الكاملة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "My aunt lives in Riyadh.",
+     "My aunt live in Riyadh.",
+     "My aunt living in Riyadh.",
+     "Lives my aunt in Riyadh."
+    ],
+    "a": "My aunt lives in Riyadh.",
+    "why": "فاعل مفرد + فعل مضاف إليه s.",
+    "rule": "المضارع البسيط مع He/She/It"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a question.",
+    "a": [
+     "Do",
+     "you",
+     "like",
+     "Arabic",
+     "coffee?"
+    ],
+    "why": "السؤال يبدأ بـ Do ثم الفاعل ثم الفعل.",
+    "rule": "تكوين السؤال"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Correct the sentence: \"they is in the garden\"",
+    "a": [
+     "They are in the garden.",
+     "They are in the garden"
+    ],
+    "why": "حرف كبير في البداية، ومع They نستخدم are.",
+    "rule": "فعل الكون"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Science is interesting. ___ is my favourite subject.",
+    "a": "It",
+    "why": "نستخدم It بدل اسم الشيء ولا نحذف الفاعل.",
+    "rule": "الضمائر"
+   }
+  ],
+  "exit": {
+   "q": "Write two complete sentences about your morning routine.",
+   "model": "I wake up at six o'clock. I eat breakfast with my family."
+  }
+ },
+ {
+  "id": "L5-08",
+  "lvl": 5,
+  "n": 8,
+  "title": "Connecting Ideas",
+  "titleAr": "ربط الأفكار",
+  "skill": "writing",
+  "goal": "أن تتمكني من ربط الجمل والأفكار باستخدام أدوات الربط and, but, or, because, so, then.",
+  "warm": "قارني: \"أحب القراءة. أحب الرسم.\" و\"أحب القراءة والرسم.\" أيهما أجمل؟ أدوات الربط تجعل كتابتكِ أكثر سلاسة.",
+  "explain": "أدوات الربط تصل بين فكرتين.\nand للإضافة: I like tea and coffee.\nbut للتعارض: It was hot, but we went out.\nor للاختيار: Juice or water?\nbecause للسبب، وso للنتيجة.\nFirst وThen وFinally لترتيب الخطوات.",
+  "simple": "الحيلة: and = و، but = لكن، or = أو، because = لأن، so = لذلك.\nاسألي: هل الفكرة الثانية إضافة؟ تعارض؟ اختيار؟ سبب؟ نتيجة؟",
+  "examples": [
+   {
+    "en": "I like tea and coffee.",
+    "ar": "أحب الشاي والقهوة.",
+    "pic": "☕"
+   },
+   {
+    "en": "It was hot, but we went out.",
+    "ar": "كان الجو حارًا لكننا خرجنا.",
+    "pic": "🌞"
+   },
+   {
+    "en": "Do you want juice or water?",
+    "ar": "هل تريدين عصيرًا أم ماءً؟",
+    "pic": "🧃"
+   },
+   {
+    "en": "I stayed home because I was sick.",
+    "ar": "بقيت في البيت لأنني كنت مريضة.",
+    "pic": "🤒"
+   },
+   {
+    "en": "It was late, so I went to bed.",
+    "ar": "كان الوقت متأخرًا، لذلك ذهبت إلى النوم.",
+    "pic": "🌙"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I like apples ___ bananas.",
+    "opts": [
+     "and",
+     "because",
+     "so"
+    ],
+    "a": "and",
+    "why": "نضيف شيئًا لشيء آخر فنستخدم and.",
+    "rule": "and للإضافة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "She was tired, ___ she finished her homework.",
+    "opts": [
+     "but",
+     "because",
+     "or"
+    ],
+    "a": "but",
+    "why": "التعب يتعارض مع إنهاء الواجب، فنستخدم but.",
+    "rule": "but للتعارض"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I wore a jacket ___ it was cold.",
+    "opts": [
+     "because",
+     "but",
+     "or"
+    ],
+    "a": "because",
+    "why": "البرد هو سبب لبس المعطف.",
+    "rule": "because للسبب"
+   }
+  ],
+  "independent": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "It was raining, ___ we stayed at home.",
+    "a": "so",
+    "why": "البقاء في البيت نتيجة المطر، فنستخدم so.",
+    "rule": "so للنتيجة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Would you like tea ___ coffee?",
+    "opts": [
+     "or",
+     "so",
+     "because",
+     "but"
+    ],
+    "a": "or",
+    "why": "نعرض اختيارًا بين شيئين فنستخدم or.",
+    "rule": "or للاختيار"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Join the sentences with \"because\": \"I am happy. I passed the test.\"",
+    "a": [
+     "I am happy because I passed the test.",
+     "I am happy because I passed the test"
+    ],
+    "why": "because تأتي قبل السبب: النجاح سبب السعادة.",
+    "rule": "because للسبب"
+   }
+  ],
+  "pairs": [
+   [
+    "and",
+    "و"
+   ],
+   [
+    "but",
+    "لكن"
+   ],
+   [
+    "or",
+    "أو"
+   ],
+   [
+    "because",
+    "لأن"
+   ],
+   [
+    "so",
+    "لذلك"
+   ],
+   [
+    "then",
+    "ثم"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Noura is clever ___ friendly.",
+    "opts": [
+     "and",
+     "so",
+     "because"
+    ],
+    "a": "and",
+    "why": "صفتان إيجابيتان نضيف إحداهما للأخرى بـ and.",
+    "rule": "and للإضافة"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "The test was difficult, ___ I got a good mark.",
+    "opts": [
+     "but",
+     "so",
+     "because",
+     "or"
+    ],
+    "a": "but",
+    "why": "صعوبة الاختبار تتعارض مع الدرجة الجيدة.",
+    "rule": "but للتعارض"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I didn't go to school ___ I was sick.",
+    "a": "because",
+    "why": "المرض سبب الغياب.",
+    "rule": "because للسبب"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "I was hungry, ___ I made a sandwich.",
+    "opts": [
+     "so",
+     "but",
+     "or",
+     "because"
+    ],
+    "a": "so",
+    "why": "عمل الساندويتش نتيجة الجوع.",
+    "rule": "so للنتيجة"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a sentence.",
+    "a": [
+     "You",
+     "can",
+     "walk",
+     "or",
+     "take",
+     "the",
+     "bus."
+    ],
+    "why": "or تربط بين خيارين.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "First, I wash my face. ___, I brush my teeth.",
+    "opts": [
+     "Then",
+     "But",
+     "Because",
+     "Or"
+    ],
+    "a": "Then",
+    "why": "Then تأتي للخطوة التالية.",
+    "rule": "كلمات الترتيب"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Laila likes reading, ___ she doesn't like writing.",
+    "opts": [
+     "but",
+     "and",
+     "so",
+     "or"
+    ],
+    "a": "but",
+    "why": "تحب القراءة ولا تحب الكتابة: تعارض.",
+    "rule": "but للتعارض"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "My phone was broken, ___ I bought a new one.",
+    "a": "so",
+    "why": "شراء هاتف جديد نتيجة تعطّل القديم.",
+    "rule": "so للنتيجة"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Join the sentences with \"but\": \"The bag is nice. It is expensive.\"",
+    "a": [
+     "The bag is nice, but it is expensive.",
+     "The bag is nice but it is expensive.",
+     "The bag is nice, but it is expensive",
+     "The bag is nice but it is expensive"
+    ],
+    "why": "but تربط فكرتين متعارضتين، وغالبًا نضع فاصلة قبلها.",
+    "rule": "but للتعارض"
+   },
+   {
+    "type": "tf",
+    "skill": "grammar",
+    "q": "We use \"because\" to give a reason.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "because تعني لأن، وتُستخدم لذكر السبب.",
+    "rule": "because للسبب"
+   }
+  ],
+  "exit": {
+   "q": "Write one sentence with \"because\" and one sentence with \"but\".",
+   "model": "I love Fridays because I visit my grandmother. I like science, but it is difficult."
+  }
+ },
+ {
+  "id": "L5-09",
+  "lvl": 5,
+  "n": 9,
+  "title": "Writing a Paragraph",
+  "titleAr": "كتابة فقرة",
+  "skill": "writing",
+  "goal": "أن تتمكني من كتابة فقرة قصيرة مترابطة تتضمن جملة افتتاحية وجملًا داعمة وجملة ختامية.",
+  "warm": "ما مكانكِ المفضل؟ فكّري في ثلاثة أسباب تجعلكِ تحبينه. ستكتبين عنه فقرة في نهاية الدرس.",
+  "explain": "الفقرة (paragraph) مجموعة جمل عن موضوع واحد.\nتبدأ بجملة افتتاحية (topic sentence) تذكر الفكرة الرئيسة.\nثم 3-4 جمل داعمة (supporting sentences) فيها تفاصيل وأمثلة.\nوتنتهي بجملة ختامية (concluding sentence) تعيد الفكرة بكلمات أخرى.\nنستخدم First وAlso وFinally لربط الجمل.\nنترك مسافة بادئة (indent) في أول سطر.",
+  "simple": "الحيلة: الفقرة مثل الساندويتش 🥪\nالخبزة العليا = الجملة الافتتاحية، الحشوة = التفاصيل، الخبزة السفلى = الجملة الختامية.",
+  "passage": "My favourite place is my grandmother's house in Arar. First, it has a beautiful garden with lemon trees. Also, my grandmother makes delicious food for us every Friday. My cousins come, and we play and talk together. Finally, the house is quiet and peaceful in the evening. I always feel happy there.",
+  "examples": [
+   {
+    "en": "Topic sentence: My favourite place is my grandmother's house.",
+    "ar": "الجملة الافتتاحية: مكاني المفضل بيت جدتي.",
+    "pic": "🏡"
+   },
+   {
+    "en": "First, it has a beautiful garden.",
+    "ar": "أولًا، فيه حديقة جميلة.",
+    "pic": "🍋"
+   },
+   {
+    "en": "Also, she makes delicious food.",
+    "ar": "أيضًا، تطبخ طعامًا لذيذًا.",
+    "pic": "🍲"
+   },
+   {
+    "en": "Finally, the house is quiet.",
+    "ar": "أخيرًا، البيت هادئ.",
+    "pic": "🌙"
+   },
+   {
+    "en": "Concluding sentence: I always feel happy there.",
+    "ar": "الجملة الختامية: أشعر دائمًا بالسعادة هناك.",
+    "pic": "😊"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "What is the topic sentence of the model paragraph?",
+    "opts": [
+     "My favourite place is my grandmother's house in Arar.",
+     "I always feel happy there.",
+     "Also, my grandmother makes delicious food."
+    ],
+    "a": "My favourite place is my grandmother's house in Arar.",
+    "why": "الجملة الأولى تذكر الفكرة الرئيسة للفقرة.",
+    "rule": "الجملة الافتتاحية"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "What is the concluding sentence of the model paragraph?",
+    "opts": [
+     "I always feel happy there.",
+     "First, it has a beautiful garden with lemon trees.",
+     "My favourite place is my grandmother's house in Arar."
+    ],
+    "a": "I always feel happy there.",
+    "why": "الجملة الأخيرة تختم الفقرة وتعبّر عن الشعور العام.",
+    "rule": "الجملة الختامية"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "A paragraph should talk about many different topics.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "الفقرة تتحدث عن موضوع واحد فقط.",
+    "rule": "وحدة الفقرة"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which sentence does NOT belong in a paragraph about \"My School\"?",
+    "opts": [
+     "My uncle has a new car.",
+     "My school has a big library.",
+     "The teachers are kind.",
+     "We have a nice playground."
+    ],
+    "a": "My uncle has a new car.",
+    "why": "هذه الجملة لا علاقة لها بموضوع المدرسة.",
+    "rule": "وحدة الفقرة"
+   },
+   {
+    "type": "order",
+    "skill": "writing",
+    "q": "Put the sentences in order to make a paragraph.",
+    "a": [
+     "My best friend is Reem.",
+     "She is kind and funny.",
+     "We study together every day.",
+     "I am lucky to have her."
+    ],
+    "why": "جملة افتتاحية، ثم تفصيلان، ثم جملة ختامية.",
+    "rule": "ترتيب الفقرة"
+   },
+   {
+    "type": "fill",
+    "skill": "writing",
+    "q": "___, I want to say that my city is wonderful. (أخيرًا / في الختام)",
+    "a": [
+     "Finally",
+     "In conclusion",
+     "To conclude"
+    ],
+    "why": "نبدأ الجملة الختامية بـ Finally أو In conclusion.",
+    "rule": "أدوات الختام"
+   }
+  ],
+  "pairs": [
+   [
+    "paragraph",
+    "فقرة"
+   ],
+   [
+    "topic sentence",
+    "الجملة الافتتاحية"
+   ],
+   [
+    "supporting sentence",
+    "جملة داعمة"
+   ],
+   [
+    "concluding sentence",
+    "الجملة الختامية"
+   ],
+   [
+    "indent",
+    "مسافة بادئة"
+   ],
+   [
+    "also",
+    "أيضًا"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "A good paragraph starts with ___.",
+    "opts": [
+     "a topic sentence",
+     "a concluding sentence",
+     "a list of words",
+     "a question only"
+    ],
+    "a": "a topic sentence",
+    "why": "الجملة الافتتاحية تعرّف القارئ بالموضوع.",
+    "rule": "الجملة الافتتاحية"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which word often starts the LAST supporting idea?",
+    "opts": [
+     "Finally",
+     "First",
+     "Also"
+    ],
+    "a": "Finally",
+    "why": "Finally تأتي مع الفكرة الأخيرة.",
+    "rule": "أدوات الترتيب"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "We indent the first line of a paragraph.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "نترك مسافة صغيرة في بداية السطر الأول.",
+    "rule": "شكل الفقرة"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Choose the best topic sentence for a paragraph about Ramadan.",
+    "opts": [
+     "Ramadan is a special month for my family.",
+     "We eat dates.",
+     "I like it.",
+     "The moon is in the sky."
+    ],
+    "a": "Ramadan is a special month for my family.",
+    "why": "جملة عامة وواضحة تذكر الموضوع والفكرة.",
+    "rule": "الجملة الافتتاحية"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which is a good concluding sentence for a paragraph about healthy food?",
+    "opts": [
+     "Healthy food keeps our bodies strong.",
+     "I ate a burger yesterday.",
+     "First, vegetables are good.",
+     "Apples are red."
+    ],
+    "a": "Healthy food keeps our bodies strong.",
+    "why": "تلخّص الفكرة الرئيسة للفقرة.",
+    "rule": "الجملة الختامية"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "How many main topics should one paragraph have?",
+    "opts": [
+     "One",
+     "Two",
+     "Three",
+     "Five"
+    ],
+    "a": "One",
+    "why": "الفقرة الجيدة تتحدث عن موضوع واحد.",
+    "rule": "وحدة الفقرة"
+   },
+   {
+    "type": "mc",
+    "skill": "writing",
+    "q": "Which sentence does NOT belong in a paragraph about \"My Morning\"?",
+    "opts": [
+     "Camels live in the desert.",
+     "I wake up at six.",
+     "I pray and eat breakfast.",
+     "I go to school by bus."
+    ],
+    "a": "Camels live in the desert.",
+    "why": "لا علاقة لها بروتين الصباح.",
+    "rule": "وحدة الفقرة"
+   },
+   {
+    "type": "fill",
+    "skill": "writing",
+    "q": "First, I wake up early. ___, I eat breakfast. (ثم)",
+    "a": [
+     "Then",
+     "Next",
+     "After that"
+    ],
+    "why": "Then وNext وAfter that تُستخدم للخطوة التالية.",
+    "rule": "أدوات الترتيب"
+   },
+   {
+    "type": "tf",
+    "skill": "writing",
+    "q": "The concluding sentence repeats the main idea in different words.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "why": "الجملة الختامية تذكّر بالفكرة الرئيسة بأسلوب جديد.",
+    "rule": "الجملة الختامية"
+   },
+   {
+    "type": "order",
+    "skill": "writing",
+    "q": "Make a topic sentence.",
+    "a": [
+     "My",
+     "favourite",
+     "season",
+     "is",
+     "winter."
+    ],
+    "why": "فاعل + is + تكملة، وهي جملة عامة تصلح للبداية.",
+    "rule": "الجملة الافتتاحية"
+   }
+  ],
+  "exit": {
+   "q": "Write a short paragraph (4-5 sentences) about your favourite place.",
+   "model": "My favourite place is the school library. First, it is quiet. Also, it has many interesting books. I read there every break. I always feel calm in the library."
+  }
+ },
+ {
+  "id": "L5-10",
+  "lvl": 5,
+  "n": 10,
+  "title": "Speaking about Myself",
+  "titleAr": "التحدث عن نفسي",
+  "skill": "speaking",
+  "goal": "أن تتمكني من تقديم نفسكِ بثقة في 5-6 جمل عن اسمكِ وعمركِ وعائلتكِ وهواياتكِ وأحلامكِ.",
+  "warm": "تخيّلي أنكِ في أول يوم بنادٍ تعليمي جديد، وطُلب منكِ أن تعرّفي بنفسكِ. ماذا ستقولين؟",
+  "explain": "نبدأ بالتحية: Hello! My name is ...\nنذكر العمر: I'm sixteen years old.\nنذكر المكان والعائلة: I live in ... with ...\nنذكر الهوايات: I like + فعل ing، مثل I like reading.\nنذكر المادة المفضلة والسبب: My favourite subject is ... because ...\nنختم بالحلم: I want to be a ...",
+  "simple": "الحيلة: قاعدة الأصابع الخمسة ✋\n1 الاسم، 2 العمر والمكان، 3 العائلة، 4 الهوايات، 5 الحلم.",
+  "passage": "Hello! My name is Lama. I'm sixteen years old, and I'm in the second year of secondary school. I live in Arar with my parents and three sisters. In my free time, I like reading stories and drawing. My favourite subject is science because it is interesting. In the future, I want to be a pharmacist.",
+  "examples": [
+   {
+    "en": "My name is Lama.",
+    "ar": "اسمي لمى.",
+    "pic": "🙋‍♀️"
+   },
+   {
+    "en": "I'm sixteen years old.",
+    "ar": "عمري ستة عشر عامًا.",
+    "pic": "🎂"
+   },
+   {
+    "en": "I live in Arar with my family.",
+    "ar": "أعيش في عرعر مع عائلتي.",
+    "pic": "🏠"
+   },
+   {
+    "en": "I like reading and drawing.",
+    "ar": "أحب القراءة والرسم.",
+    "pic": "🎨"
+   },
+   {
+    "en": "I want to be a pharmacist.",
+    "ar": "أريد أن أصبح صيدلانية.",
+    "pic": "💊"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How old is Lama?",
+    "opts": [
+     "sixteen",
+     "sixty",
+     "six",
+     "fifteen"
+    ],
+    "a": "sixteen",
+    "why": "قالت لمى: I'm sixteen years old.",
+    "rule": "العمر"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What does Lama want to be?",
+    "opts": [
+     "a pharmacist",
+     "a teacher",
+     "a doctor",
+     "an engineer"
+    ],
+    "a": "a pharmacist",
+    "why": "قالت: I want to be a pharmacist.",
+    "rule": "الحديث عن المستقبل"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ in Arar with my family. (live)",
+    "a": "live",
+    "why": "مع I نستخدم الفعل بدون s.",
+    "rule": "المضارع البسيط"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "I like reading stories.",
+     "I like read stories.",
+     "I liking reading stories.",
+     "I likes reading stories."
+    ],
+    "a": "I like reading stories.",
+    "why": "بعد like نستخدم الفعل مع ing، ومع I لا نضيف s.",
+    "rule": "like + ing"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "Which question asks about hobbies?",
+    "opts": [
+     "What do you do in your free time?",
+     "Where do you live?",
+     "How old are you?",
+     "What's your name?"
+    ],
+    "a": "What do you do in your free time?",
+    "why": "free time = وقت الفراغ، والسؤال عن الهوايات.",
+    "rule": "أسئلة التعارف"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a sentence about yourself.",
+    "a": [
+     "My",
+     "favourite",
+     "subject",
+     "is",
+     "English."
+    ],
+    "why": "My favourite + اسم + is + تكملة.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "pairs": [
+   [
+    "hobby",
+    "هواية"
+   ],
+   [
+    "free time",
+    "وقت الفراغ"
+   ],
+   [
+    "future",
+    "المستقبل"
+   ],
+   [
+    "favourite",
+    "المفضل"
+   ],
+   [
+    "pharmacist",
+    "صيدلانية"
+   ],
+   [
+    "years old",
+    "من العمر"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "\"How old are you?\" — Choose the best answer.",
+    "opts": [
+     "I'm sixteen years old.",
+     "I'm sixteen years.",
+     "I have sixteen years.",
+     "Sixteen old."
+    ],
+    "a": "I'm sixteen years old.",
+    "why": "في الإنجليزية نستخدم am + العمر + years old.",
+    "rule": "التعبير عن العمر"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why does Lama like science?",
+    "opts": [
+     "Because it is interesting.",
+     "Because it is easy.",
+     "Because of her friend.",
+     "Because she wants to be a doctor."
+    ],
+    "a": "Because it is interesting.",
+    "why": "قالت: because it is interesting.",
+    "rule": "ذكر السبب"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Lama has three brothers.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "لدى لمى ثلاث أخوات (three sisters) وليس إخوة.",
+    "rule": "التفاصيل"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "In the future, I want ___ be a doctor.",
+    "a": "to",
+    "why": "نقول want to + الفعل.",
+    "rule": "want to"
+   },
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "What is the best way to start talking about yourself?",
+    "opts": [
+     "Hello! My name is ...",
+     "Goodbye! My name is ...",
+     "Excuse me, where is ...?",
+     "Thank you very much."
+    ],
+    "a": "Hello! My name is ...",
+    "why": "نبدأ بالتحية ثم الاسم.",
+    "rule": "تقديم النفس"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "sentence",
+    "q": "\"Where are you from?\" — Choose the best answer.",
+    "opts": [
+     "I'm from Saudi Arabia.",
+     "I'm in Saudi Arabia from.",
+     "From I am Saudi Arabia.",
+     "I live from Saudi Arabia."
+    ],
+    "a": "I'm from Saudi Arabia.",
+    "why": "نقول I'm from + البلد.",
+    "rule": "التعبير عن البلد"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What does Lama like doing in her free time?",
+    "opts": [
+     "reading stories and drawing",
+     "cooking and swimming",
+     "playing video games",
+     "watching TV"
+    ],
+    "a": "reading stories and drawing",
+    "why": "قالت: I like reading stories and drawing.",
+    "rule": "الهوايات"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "I ___ two sisters and one brother. (have)",
+    "a": "have",
+    "why": "مع I نستخدم have.",
+    "rule": "have / has"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Choose the correct sentence.",
+    "opts": [
+     "She wants to be a teacher.",
+     "She want to be a teacher.",
+     "She wants be a teacher.",
+     "She wanting to be a teacher."
+    ],
+    "a": "She wants to be a teacher.",
+    "why": "مع She نضيف s: wants، ثم to + الفعل.",
+    "rule": "want to"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a sentence.",
+    "a": [
+     "In",
+     "my",
+     "free",
+     "time,",
+     "I",
+     "like",
+     "drawing."
+    ],
+    "why": "نبدأ بالظرف In my free time ثم الفاعل والفعل.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "exit": {
+   "q": "Say, then write, three sentences about yourself.",
+   "model": "My name is Sara. I live in Arar with my family. I like reading, and I want to be a doctor."
+  }
+ },
+ {
+  "id": "L5-11",
+  "lvl": 5,
+  "n": 11,
+  "title": "Integrated Skills Practice",
+  "titleAr": "تدريب المهارات المتكاملة",
+  "skill": "mixed",
+  "goal": "أن تتمكني من توظيف مهارات القراءة والاستماع والكتابة والقواعد معًا حول موضوع واحد.",
+  "warm": "هل زرتِ متحفًا من قبل؟ ما أكثر شيء لفت انتباهكِ؟",
+  "explain": "المهارات اللغوية تعمل معًا.\nنقرأ النص ونفهم أحداثه.\nنستمع لجمل عن الموضوع نفسه.\nنكتب الكلمات والجمل بشكل صحيح.\nنستخدم الماضي البسيط للحديث عن رحلة حدثت: visited, saw, watched, had.",
+  "simple": "الحيلة: اقرئي ← لخّصي بكلماتكِ ← قوليها بصوت ← اكتبيها.\nفي الماضي: أغلب الأفعال تأخذ ed، وبعضها يتغير مثل go → went وsee → saw.",
+  "passage": "Last week, our class visited the science museum in Riyadh. We went by bus and arrived at nine o'clock. First, we saw a big model of the solar system. Then, we watched a short film about the ocean. My favourite part was the robot room, because a robot answered our questions. We had lunch in the museum café. It was a fun and useful trip.",
+  "examples": [
+   {
+    "en": "We went by bus.",
+    "ar": "ذهبنا بالحافلة.",
+    "pic": "🚌"
+   },
+   {
+    "en": "We saw a model of the solar system.",
+    "ar": "رأينا نموذجًا للمجموعة الشمسية.",
+    "pic": "🪐"
+   },
+   {
+    "en": "We watched a film about the ocean.",
+    "ar": "شاهدنا فيلمًا عن المحيط.",
+    "pic": "🌊"
+   },
+   {
+    "en": "A robot answered our questions.",
+    "ar": "أجاب روبوت عن أسئلتنا.",
+    "pic": "🤖"
+   },
+   {
+    "en": "It was a fun trip.",
+    "ar": "كانت رحلة ممتعة.",
+    "pic": "🎉"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Where did the class go?",
+    "opts": [
+     "the science museum",
+     "the zoo",
+     "the library",
+     "the park"
+    ],
+    "a": "the science museum",
+    "why": "النص يقول: visited the science museum.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How did they travel?",
+    "opts": [
+     "by bus",
+     "by car",
+     "by train",
+     "on foot"
+    ],
+    "a": "by bus",
+    "why": "النص يقول: We went by bus.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "They watched a film about space.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "شاهدوا فيلمًا عن المحيط (the ocean).",
+    "rule": "فهم المقروء"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What was the writer's favourite part?",
+    "opts": [
+     "the robot room",
+     "the film",
+     "the café",
+     "the solar system model"
+    ],
+    "a": "the robot room",
+    "why": "النص يقول: My favourite part was the robot room.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What time did they arrive?",
+    "say": "We went by bus and arrived at nine o'clock.",
+    "opts": [
+     "nine o'clock",
+     "five o'clock",
+     "ten o'clock",
+     "half past nine"
+    ],
+    "a": "nine o'clock",
+    "why": "سمعتِ: arrived at nine o'clock.",
+    "rule": "الاستماع للتفاصيل"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "First, we ___ (see) a big model of the solar system.",
+    "a": "saw",
+    "why": "ماضي see هو saw (فعل شاذ).",
+    "rule": "الماضي البسيط"
+   }
+  ],
+  "pairs": [
+   [
+    "museum",
+    "متحف"
+   ],
+   [
+    "solar system",
+    "المجموعة الشمسية"
+   ],
+   [
+    "ocean",
+    "المحيط"
+   ],
+   [
+    "robot",
+    "روبوت"
+   ],
+   [
+    "trip",
+    "رحلة"
+   ],
+   [
+    "useful",
+    "مفيد"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Last week, we ___ the museum.",
+    "opts": [
+     "visited",
+     "visit",
+     "visits",
+     "are visiting"
+    ],
+    "a": "visited",
+    "why": "Last week تدل على الماضي، فنستخدم visited.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Where did they have lunch?",
+    "say": "At one o'clock, we had lunch in the museum café.",
+    "opts": [
+     "in the museum café",
+     "on the bus",
+     "at school",
+     "in the park"
+    ],
+    "a": "in the museum café",
+    "why": "سمعتِ: we had lunch in the museum café.",
+    "rule": "الاستماع للتفاصيل"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why did the writer like the robot room?",
+    "opts": [
+     "A robot answered their questions.",
+     "It was very big.",
+     "It had food.",
+     "It was quiet."
+    ],
+    "a": "A robot answered their questions.",
+    "why": "النص يقول: because a robot answered our questions.",
+    "rule": "فهم السبب"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "museum",
+    "why": "تُكتب الكلمة: m-u-s-e-u-m.",
+    "rule": "الإملاء",
+    "say": "museum"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a sentence about the trip.",
+    "a": [
+     "It",
+     "was",
+     "a",
+     "fun",
+     "and",
+     "useful",
+     "trip."
+    ],
+    "why": "It was + صفات + اسم.",
+    "rule": "ترتيب الجملة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "We ___ (watch) a short film about the ocean.",
+    "a": "watched",
+    "why": "نضيف ed للفعل المنتظم watch في الماضي.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. What did they see first?",
+    "say": "First, we saw a model of the solar system. Then, we watched a film.",
+    "opts": [
+     "a model of the solar system",
+     "a film",
+     "a robot",
+     "a café"
+    ],
+    "a": "a model of the solar system",
+    "why": "First تدل على أول شيء: نموذج المجموعة الشمسية.",
+    "rule": "كلمات الترتيب"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The class went to a museum in Jeddah.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "المتحف في الرياض (Riyadh).",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "robot",
+    "why": "تُكتب الكلمة: r-o-b-o-t.",
+    "rule": "الإملاء",
+    "say": "robot"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "\"Useful\" means ___.",
+    "opts": [
+     "مفيد",
+     "ممتع",
+     "مخيف",
+     "طويل"
+    ],
+    "a": "مفيد",
+    "why": "useful تعني مفيد.",
+    "rule": "المفردات"
+   }
+  ],
+  "exit": {
+   "q": "Write three sentences about a school trip or a family outing you enjoyed.",
+   "model": "Last year, we visited a farm. We saw camels and palm trees. It was a fun day."
+  }
+ },
+ {
+  "id": "L5-12",
+  "lvl": 5,
+  "n": 12,
+  "title": "Final Assessment",
+  "titleAr": "التقويم الختامي",
+  "skill": "mixed",
+  "goal": "أن تتمكني من إظهار ما تعلمتِه في جميع المهارات اللغوية في تقويم شامل بمستوى A2.",
+  "warm": "لقد قطعتِ رحلة رائعة! تذكّري أول درس، وقارني نفسكِ الآن. أنتِ مستعدة لإظهار تقدمكِ.",
+  "explain": "هذا التقويم يراجع كل المهارات.\nاقرئي التعليمات بعناية قبل الإجابة.\nاقرئي النص مرتين: مرة للفكرة العامة ومرة للتفاصيل.\nفي الاستماع، ركّزي على الكلمات المهمة.\nفي الكتابة، تأكدي من الحرف الكبير والنقطة.\nراجعي إجاباتكِ قبل الإنهاء.",
+  "simple": "الحيلة: ابدئي بالأسئلة التي تعرفينها، واستبعدي الخيارات الخاطئة أولًا، ثم اختاري الأنسب.",
+  "passage": "Hessa lives in Arar with her family. Every Friday, she visits her grandparents. Her grandmother makes kabsa, and Hessa helps her in the kitchen. Last Friday, it was very cold, so they sat near the fire and drank tea. Hessa read a story to her little brother. In the evening, they went home. Hessa thinks weekends with family are the best.",
+  "examples": [
+   {
+    "en": "Every Friday, she visits her grandparents.",
+    "ar": "كل جمعة تزور جدّيها.",
+    "pic": "👵"
+   },
+   {
+    "en": "Last Friday, it was very cold.",
+    "ar": "الجمعة الماضية كان الجو باردًا جدًا.",
+    "pic": "🥶"
+   },
+   {
+    "en": "They sat near the fire.",
+    "ar": "جلسوا قرب النار.",
+    "pic": "🔥"
+   },
+   {
+    "en": "She read a story to her brother.",
+    "ar": "قرأت قصة لأخيها.",
+    "pic": "📖"
+   },
+   {
+    "en": "Weekends with family are the best.",
+    "ar": "العطلات مع العائلة هي الأفضل.",
+    "pic": "👨‍👩‍👧"
+   }
+  ],
+  "guided": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Who does Hessa visit every Friday?",
+    "opts": [
+     "her grandparents",
+     "her teacher",
+     "her friend",
+     "her aunt"
+    ],
+    "a": "her grandparents",
+    "why": "النص يقول: Every Friday, she visits her grandparents.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Hessa ___ her grandmother in the kitchen every Friday.",
+    "opts": [
+     "helps",
+     "help",
+     "helping"
+    ],
+    "a": "helps",
+    "why": "every Friday عادة، ومع Hessa (She) نضيف s.",
+    "rule": "المضارع البسيط"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Last Friday was hot.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "النص يقول: it was very cold.",
+    "rule": "فهم المقروء"
+   }
+  ],
+  "independent": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why did they sit near the fire?",
+    "opts": [
+     "Because it was very cold.",
+     "Because they were cooking.",
+     "Because it was dark.",
+     "Because the house was small."
+    ],
+    "a": "Because it was very cold.",
+    "why": "النص يقول: it was very cold, so they sat near the fire.",
+    "rule": "السبب والنتيجة"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen and choose the correct sentence.",
+    "say": "Hessa read a story to her little brother.",
+    "opts": [
+     "She read a story to her brother.",
+     "She cooked kabsa.",
+     "She drank coffee.",
+     "She went to school."
+    ],
+    "a": "She read a story to her brother.",
+    "why": "سمعتِ: read a story to her little brother.",
+    "rule": "الاستماع"
+   },
+   {
+    "type": "write",
+    "skill": "writing",
+    "q": "Answer in a full sentence: Where does Hessa live?",
+    "a": [
+     "She lives in Arar.",
+     "Hessa lives in Arar.",
+     "She lives in Arar",
+     "Hessa lives in Arar"
+    ],
+    "why": "الإجابة الكاملة: فاعل + lives + in Arar.",
+    "rule": "الإجابة بجملة كاملة"
+   }
+  ],
+  "pairs": [
+   [
+    "grandparents",
+    "الجد والجدة"
+   ],
+   [
+    "weekend",
+    "عطلة نهاية الأسبوع"
+   ],
+   [
+    "fire",
+    "نار / مدفأة"
+   ],
+   [
+    "kitchen",
+    "مطبخ"
+   ],
+   [
+    "little brother",
+    "أخ صغير"
+   ],
+   [
+    "best",
+    "الأفضل"
+   ]
+  ],
+  "quiz": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has the same vowel sound as \"cake\"?",
+    "opts": [
+     "rain",
+     "cat",
+     "car",
+     "cup"
+    ],
+    "a": "rain",
+    "why": "ai في rain تُنطق مثل a في cake (/eɪ/).",
+    "rule": "الأصوات الطويلة"
+   },
+   {
+    "type": "mc",
+    "skill": "vocab",
+    "q": "A person who works in a pharmacy and gives medicine is a ___.",
+    "opts": [
+     "pharmacist",
+     "pilot",
+     "farmer",
+     "chef"
+    ],
+    "a": "pharmacist",
+    "why": "pharmacist = صيدلانية / صيدلي.",
+    "rule": "المهن"
+   },
+   {
+    "type": "mc",
+    "skill": "grammar",
+    "q": "Yesterday, my sister ___ a beautiful picture.",
+    "opts": [
+     "drew",
+     "draws",
+     "draw",
+     "drawing"
+    ],
+    "a": "drew",
+    "why": "Yesterday تدل على الماضي، وماضي draw هو drew.",
+    "rule": "الماضي البسيط"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. Where is the bank?",
+    "say": "Excuse me, is there a bank near here? Yes, there is one opposite the mosque.",
+    "opts": [
+     "opposite the mosque",
+     "next to the school",
+     "behind the hospital",
+     "near the park"
+    ],
+    "a": "opposite the mosque",
+    "why": "سمعتِ: opposite the mosque، أي مقابل المسجد.",
+    "rule": "الاتجاهات والأماكن"
+   },
+   {
+    "type": "order",
+    "skill": "sentence",
+    "q": "Make a sentence.",
+    "a": [
+     "My",
+     "sister",
+     "is",
+     "taller",
+     "than",
+     "me."
+    ],
+    "why": "صفة المقارنة taller ثم than.",
+    "rule": "المقارنة"
+   }
+  ],
+  "quiz2": [
+   {
+    "type": "mc",
+    "skill": "phonics",
+    "q": "Which word has a silent letter?",
+    "opts": [
+     "knife",
+     "cat",
+     "desk",
+     "pen"
+    ],
+    "a": "knife",
+    "why": "حرف k في knife لا يُنطق.",
+    "rule": "الحروف الصامتة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Hessa thinks weekends with family are boring.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "why": "النص يقول: Hessa thinks weekends with family are the best.",
+    "rule": "فهم المقروء"
+   },
+   {
+    "type": "fill",
+    "skill": "grammar",
+    "q": "Riyadh is ___ (big) than Arar.",
+    "a": "bigger",
+    "why": "big صفة قصيرة: نضاعف g ونضيف er.",
+    "rule": "المقارنة"
+   },
+   {
+    "type": "write",
+    "skill": "spelling",
+    "q": "Listen and write the word.",
+    "a": "beautiful",
+    "why": "تُكتب: b-e-a-u-t-i-f-u-l.",
+    "rule": "الإملاء",
+    "say": "beautiful"
+   },
+   {
+    "type": "listen",
+    "skill": "listening",
+    "q": "Listen. When does the bus leave?",
+    "say": "The bus to the mall leaves at a quarter past three.",
+    "opts": [
+     "3:15",
+     "3:45",
+     "2:15",
+     "3:30"
+    ],
+    "a": "3:15",
+    "why": "a quarter past three = الثالثة والربع = 3:15.",
+    "rule": "قراءة الوقت"
+   }
+  ],
+  "exit": {
+   "q": "Write a short paragraph (4 sentences) about your weekend.",
+   "model": "On weekends, I visit my grandparents. My grandmother makes delicious food. I help her in the kitchen. Weekends with family are the best."
+  }
+ }
+]

@@ -1,0 +1,4930 @@
+[
+ {
+  "id": "R01",
+  "lvl": 1,
+  "title": "My Bag",
+  "titleAr": "حقيبتي",
+  "pic": "🎒",
+  "strategy": "Skimming",
+  "strategyAr": "اقرئي النص بسرعة وانظري إلى الكلمات المتكررة مثل bag لتعرفي موضوعه العام.",
+  "pre": "What do you have in your school bag? (ماذا يوجد في حقيبتكِ المدرسية؟)",
+  "vocab": [
+   {
+    "w": "bag",
+    "ar": "حقيبة"
+   },
+   {
+    "w": "school",
+    "ar": "مدرسة"
+   },
+   {
+    "w": "pink",
+    "ar": "وردي"
+   },
+   {
+    "w": "books",
+    "ar": "كتب"
+   },
+   {
+    "w": "pens",
+    "ar": "أقلام"
+   }
+  ],
+  "text": [
+   "This is my school bag.",
+   "It is pink.",
+   "My books and pens are in it.",
+   "I like my bag."
+  ],
+  "ar": [
+   "هذه حقيبتي المدرسية.",
+   "إنها وردية.",
+   "كتبي وأقلامي فيها.",
+   "أنا أحب حقيبتي."
+  ],
+  "gloss": {
+   "this": "هذا / هذه",
+   "is": "يكون / تكون (للمفرد)",
+   "my": "ـي (ملكي)",
+   "school": "مدرسة",
+   "bag": "حقيبة",
+   "it": "هو / هي (لغير العاقل)",
+   "pink": "وردي",
+   "books": "كتب",
+   "and": "و",
+   "pens": "أقلام",
+   "are": "يكون / تكون (للجمع)",
+   "in": "في",
+   "i": "أنا",
+   "like": "أحب / مثل"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the text about?",
+    "opts": [
+     "a school bag",
+     "a new phone",
+     "a big house"
+    ],
+    "a": "a school bag",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"This is my school bag.\" فالنص كله يتحدث عن الحقيبة المدرسية.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What color is the bag?",
+    "opts": [
+     "pink",
+     "blue",
+     "green"
+    ],
+    "a": "pink",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"It is pink.\" أي أن لون الحقيبة وردي.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The books are in the bag.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"My books and pens are in it.\" فالكتب والأقلام داخل الحقيبة.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "I ___ my bag. (أنا أحب حقيبتي)",
+    "a": [
+     "like"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"I like my bag.\" الكلمة الناقصة هي like بمعنى يحب.",
+    "rule": "استراتيجية القراءة السريعة"
+   }
+  ]
+ },
+ {
+  "id": "R02",
+  "lvl": 1,
+  "title": "My Family",
+  "titleAr": "عائلتي",
+  "pic": "👨‍👩‍👧",
+  "strategy": "Scanning",
+  "strategyAr": "ابحثي بعينيكِ مباشرة عن الأسماء والأرقام مثل Arar وtwo دون قراءة كل كلمة.",
+  "pre": "How many people are in your family? (كم عدد أفراد عائلتكِ؟)",
+  "vocab": [
+   {
+    "w": "name",
+    "ar": "اسم"
+   },
+   {
+    "w": "live",
+    "ar": "يسكن"
+   },
+   {
+    "w": "sisters",
+    "ar": "أخوات"
+   },
+   {
+    "w": "brother",
+    "ar": "أخ"
+   },
+   {
+    "w": "teacher",
+    "ar": "معلمة"
+   }
+  ],
+  "text": [
+   "My name is Sara.",
+   "I live in Arar.",
+   "I have two sisters and one brother.",
+   "My mother is a teacher."
+  ],
+  "ar": [
+   "اسمي سارة.",
+   "أسكن في عرعر.",
+   "لدي أختان وأخ واحد.",
+   "أمي معلمة."
+  ],
+  "gloss": {
+   "my": "ـي (ملكي)",
+   "name": "اسم",
+   "is": "يكون / تكون (للمفرد)",
+   "sara": "سارة (اسم)",
+   "i": "أنا",
+   "live": "أسكن",
+   "in": "في",
+   "arar": "عرعر",
+   "have": "لدي / نتناول",
+   "two": "اثنان",
+   "sisters": "أخوات",
+   "and": "و",
+   "one": "واحد",
+   "brother": "أخ",
+   "mother": "أم",
+   "a": "أداة نكرة (واحد)",
+   "teacher": "معلمة"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Where does Sara live?",
+    "opts": [
+     "Arar",
+     "Riyadh",
+     "Jeddah"
+    ],
+    "a": "Arar",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"I live in Arar.\" فسارة تسكن في عرعر.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How many sisters does Sara have?",
+    "opts": [
+     "two",
+     "three",
+     "one"
+    ],
+    "a": "two",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"I have two sisters and one brother.\" لدى سارة أختان (two sisters).",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Sara's mother is a doctor.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"My mother is a teacher.\" أمها معلمة وليست طبيبة.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "My name is ___.",
+    "a": [
+     "Sara"
+    ],
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"My name is Sara.\" اسم الفتاة سارة.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   }
+  ]
+ },
+ {
+  "id": "R03",
+  "lvl": 1,
+  "title": "Saudi Coffee",
+  "titleAr": "القهوة السعودية",
+  "pic": "☕",
+  "strategy": "Predicting",
+  "strategyAr": "انظري إلى العنوان والصورة وتوقعي ما سيقوله النص عن القهوة، ثم اقرئي لتتأكدي من توقعكِ.",
+  "pre": "Look at the picture. What is the text about? (انظري إلى الصورة: عمّ يتحدث النص؟)",
+  "vocab": [
+   {
+    "w": "coffee",
+    "ar": "قهوة"
+   },
+   {
+    "w": "yellow",
+    "ar": "أصفر"
+   },
+   {
+    "w": "hot",
+    "ar": "حار/ساخن"
+   },
+   {
+    "w": "drink",
+    "ar": "نشرب"
+   },
+   {
+    "w": "dates",
+    "ar": "تمر"
+   },
+   {
+    "w": "morning",
+    "ar": "صباح"
+   }
+  ],
+  "text": [
+   "This is Saudi coffee.",
+   "It is yellow and hot.",
+   "We drink it with dates.",
+   "My father makes it every morning."
+  ],
+  "ar": [
+   "هذه قهوة سعودية.",
+   "إنها صفراء وساخنة.",
+   "نشربها مع التمر.",
+   "أبي يعدّها كل صباح."
+  ],
+  "gloss": {
+   "this": "هذا / هذه",
+   "is": "يكون / تكون (للمفرد)",
+   "saudi": "سعودي",
+   "coffee": "قهوة",
+   "it": "هو / هي (لغير العاقل)",
+   "yellow": "أصفر",
+   "and": "و",
+   "hot": "حار / ساخن",
+   "we": "نحن",
+   "drink": "مشروب / يشرب",
+   "with": "مع / بـ",
+   "dates": "تمر",
+   "my": "ـي (ملكي)",
+   "father": "أب",
+   "makes": "يعدّ / يصنع",
+   "every": "كل",
+   "morning": "الصباح"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What color is the coffee?",
+    "opts": [
+     "yellow",
+     "black",
+     "white"
+    ],
+    "a": "yellow",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"It is yellow and hot.\" فالقهوة السعودية صفراء.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "They drink the coffee with dates.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"We drink it with dates.\" فهم يشربونها مع التمر.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Who makes the coffee?",
+    "opts": [
+     "her father",
+     "her mother",
+     "her sister"
+    ],
+    "a": "her father",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"My father makes it every morning.\" فالأب هو من يعدّ القهوة.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "It is yellow and ___.",
+    "a": [
+     "hot"
+    ],
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"It is yellow and hot.\" القهوة صفراء وساخنة (hot).",
+    "rule": "استراتيجية التوقع"
+   }
+  ]
+ },
+ {
+  "id": "R04",
+  "lvl": 1,
+  "title": "My Breakfast",
+  "titleAr": "فطوري",
+  "pic": "🍳",
+  "strategy": "Main Idea",
+  "strategyAr": "اسألي نفسكِ: ما أهم فكرة يريد النص قولها؟ ستجدينها في جملة تلخص الموضوع كله.",
+  "pre": "What do you eat for breakfast? (ماذا تأكلين في الفطور؟)",
+  "vocab": [
+   {
+    "w": "breakfast",
+    "ar": "فطور"
+   },
+   {
+    "w": "eat",
+    "ar": "يأكل"
+   },
+   {
+    "w": "eggs",
+    "ar": "بيض"
+   },
+   {
+    "w": "bread",
+    "ar": "خبز"
+   },
+   {
+    "w": "energy",
+    "ar": "طاقة"
+   }
+  ],
+  "text": [
+   "I eat breakfast at six.",
+   "I have eggs and bread.",
+   "Breakfast is good for me.",
+   "It gives me energy."
+  ],
+  "ar": [
+   "أتناول الفطور في الساعة السادسة.",
+   "آكل البيض والخبز.",
+   "الفطور مفيد لي.",
+   "إنه يمنحني الطاقة."
+  ],
+  "gloss": {
+   "i": "أنا",
+   "eat": "يأكل",
+   "breakfast": "فطور",
+   "at": "في / عند",
+   "six": "ستة",
+   "have": "لدي / نتناول",
+   "eggs": "بيض",
+   "and": "و",
+   "bread": "خبز",
+   "is": "يكون / تكون (للمفرد)",
+   "good": "جيد / مفيد",
+   "for": "لـ / من أجل / لمدة",
+   "me": "لي / ني",
+   "it": "هو / هي (لغير العاقل)",
+   "gives": "يعطي",
+   "energy": "طاقة"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the main idea?",
+    "opts": [
+     "Breakfast is good for me.",
+     "I like school.",
+     "Eggs are cheap."
+    ],
+    "a": "Breakfast is good for me.",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"Breakfast is good for me.\" هذه الجملة تلخص فكرة النص كله.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When does she eat breakfast?",
+    "opts": [
+     "at six",
+     "at seven",
+     "at eight"
+    ],
+    "a": "at six",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"I eat breakfast at six.\" فهي تفطر في السادسة.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "She has eggs and bread.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"I have eggs and bread.\" فهي تأكل البيض والخبز.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "It gives me ___.",
+    "a": [
+     "energy"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"It gives me energy.\" الفطور يمنحها الطاقة (energy).",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   }
+  ]
+ },
+ {
+  "id": "R05",
+  "lvl": 1,
+  "title": "My Classroom",
+  "titleAr": "فصلي",
+  "pic": "🏫",
+  "strategy": "Supporting Details",
+  "strategyAr": "ابحثي عن التفاصيل الصغيرة مثل العدد واللون والصفات التي تصف الفصل.",
+  "pre": "Is your classroom big or small? (هل فصلكِ كبير أم صغير؟)",
+  "vocab": [
+   {
+    "w": "classroom",
+    "ar": "فصل دراسي"
+   },
+   {
+    "w": "clean",
+    "ar": "نظيف"
+   },
+   {
+    "w": "desks",
+    "ar": "طاولات"
+   },
+   {
+    "w": "board",
+    "ar": "سبورة"
+   },
+   {
+    "w": "kind",
+    "ar": "لطيفة"
+   }
+  ],
+  "text": [
+   "My classroom is big and clean.",
+   "There are twenty desks.",
+   "The board is white.",
+   "Our teacher is kind."
+  ],
+  "ar": [
+   "فصلي كبير ونظيف.",
+   "توجد عشرون طاولة.",
+   "السبورة بيضاء.",
+   "معلمتنا لطيفة."
+  ],
+  "gloss": {
+   "my": "ـي (ملكي)",
+   "classroom": "فصل دراسي",
+   "is": "يكون / تكون (للمفرد)",
+   "big": "كبير",
+   "and": "و",
+   "clean": "نظيف / ينظف",
+   "there": "هناك",
+   "are": "يكون / تكون (للجمع)",
+   "twenty": "عشرون",
+   "desks": "طاولات",
+   "the": "أداة التعريف (الـ)",
+   "board": "سبورة",
+   "white": "أبيض",
+   "our": "ـنا (ملكنا)",
+   "teacher": "معلمة",
+   "kind": "لطيف"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How many desks are there?",
+    "opts": [
+     "twenty",
+     "ten",
+     "thirty"
+    ],
+    "a": "twenty",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"There are twenty desks.\" عدد الطاولات عشرون.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What color is the board?",
+    "opts": [
+     "white",
+     "black",
+     "green"
+    ],
+    "a": "white",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"The board is white.\" السبورة بيضاء.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The classroom is small.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"My classroom is big and clean.\" الفصل كبير (big) وليس صغيرًا.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Our teacher is ___.",
+    "a": [
+     "kind"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"Our teacher is kind.\" المعلمة لطيفة (kind).",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   }
+  ]
+ },
+ {
+  "id": "R06",
+  "lvl": 1,
+  "title": "The Palm Tree",
+  "titleAr": "النخلة",
+  "pic": "🌴",
+  "strategy": "Context Clues",
+  "strategyAr": "إذا لم تعرفي كلمة مثل pick، فانظري إلى الكلمات حولها (the dates) لتخمني معناها.",
+  "pre": "Do you have a palm tree at home? (هل توجد نخلة في بيتكم؟)",
+  "vocab": [
+   {
+    "w": "palm tree",
+    "ar": "نخلة"
+   },
+   {
+    "w": "tall",
+    "ar": "طويل"
+   },
+   {
+    "w": "sweet",
+    "ar": "حلو"
+   },
+   {
+    "w": "pick",
+    "ar": "يقطف"
+   },
+   {
+    "w": "summer",
+    "ar": "الصيف"
+   }
+  ],
+  "text": [
+   "We have a palm tree.",
+   "It is tall.",
+   "It gives us sweet dates.",
+   "We pick the dates in summer."
+  ],
+  "ar": [
+   "لدينا نخلة.",
+   "إنها طويلة.",
+   "إنها تعطينا تمرًا حلوًا.",
+   "نقطف التمر في الصيف."
+  ],
+  "gloss": {
+   "we": "نحن",
+   "have": "لدي / نتناول",
+   "a": "أداة نكرة (واحد)",
+   "palm": "نخلة",
+   "tree": "شجرة",
+   "it": "هو / هي (لغير العاقل)",
+   "is": "يكون / تكون (للمفرد)",
+   "tall": "طويل",
+   "gives": "يعطي",
+   "us": "نا (لنا)",
+   "sweet": "حلو",
+   "dates": "تمر",
+   "pick": "نقطف",
+   "the": "أداة التعريف (الـ)",
+   "in": "في",
+   "summer": "الصيف"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "In the last sentence, \"pick\" means:",
+    "opts": [
+     "take from the tree",
+     "eat quickly",
+     "sell"
+    ],
+    "a": "take from the tree",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"We pick the dates in summer.\" السياق (the dates من النخلة) يدل على أن pick تعني يقطف.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "The dates are ___.",
+    "opts": [
+     "sweet",
+     "small",
+     "bad"
+    ],
+    "a": "sweet",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"It gives us sweet dates.\" التمر حلو (sweet).",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The palm tree is short.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"It is tall.\" النخلة طويلة (tall).",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "We pick the dates in ___.",
+    "a": [
+     "summer"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"We pick the dates in summer.\" يقطفون التمر في الصيف.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   }
+  ]
+ },
+ {
+  "id": "R07",
+  "lvl": 2,
+  "title": "A Day at School in Arar",
+  "titleAr": "يوم في مدرسة بعرعر",
+  "pic": "👩‍🎓",
+  "strategy": "Making Inferences",
+  "strategyAr": "اجمعي الأدلة من أفعال نورة (تجلس في الأمام وتسأل كثيرًا) لتستنتجي شيئًا لم يُذكر صراحة.",
+  "pre": "What is your favorite subject at school? (ما مادتكِ المفضلة في المدرسة؟)",
+  "vocab": [
+   {
+    "w": "student",
+    "ar": "طالبة"
+   },
+   {
+    "w": "secondary school",
+    "ar": "مدرسة ثانوية"
+   },
+   {
+    "w": "front row",
+    "ar": "الصف الأمامي"
+   },
+   {
+    "w": "questions",
+    "ar": "أسئلة"
+   },
+   {
+    "w": "great",
+    "ar": "رائعة"
+   }
+  ],
+  "text": [
+   "Noura is sixteen years old.",
+   "She studies at a secondary school in Arar.",
+   "Her first class is English.",
+   "She loves it.",
+   "She sits in the front row and asks many questions.",
+   "Her teacher says she is a great student."
+  ],
+  "ar": [
+   "نورة عمرها ست عشرة سنة.",
+   "تدرس في مدرسة ثانوية في عرعر.",
+   "حصتها الأولى هي اللغة الإنجليزية.",
+   "إنها تحبها.",
+   "تجلس في الصف الأمامي وتطرح أسئلة كثيرة.",
+   "تقول معلمتها إنها طالبة رائعة."
+  ],
+  "gloss": {
+   "noura": "نورة (اسم)",
+   "is": "يكون / تكون (للمفرد)",
+   "sixteen": "ستة عشر",
+   "years": "سنوات",
+   "old": "قديم / عمر",
+   "she": "هي",
+   "studies": "تدرس",
+   "at": "في / عند",
+   "a": "أداة نكرة (واحد)",
+   "secondary": "ثانوية",
+   "school": "مدرسة",
+   "in": "في",
+   "arar": "عرعر",
+   "her": "ها (لها / ملكها)",
+   "first": "أول / أولًا",
+   "class": "فصل / حصة",
+   "english": "اللغة الإنجليزية",
+   "loves": "تحب",
+   "it": "هو / هي (لغير العاقل)",
+   "sits": "تجلس",
+   "the": "أداة التعريف (الـ)",
+   "front": "أمامي",
+   "row": "صف",
+   "and": "و",
+   "asks": "تسأل",
+   "many": "كثير",
+   "questions": "أسئلة",
+   "teacher": "معلمة",
+   "says": "تقول",
+   "great": "رائع",
+   "student": "طالبة"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How old is Noura?",
+    "opts": [
+     "sixteen",
+     "fifteen",
+     "seventeen"
+    ],
+    "a": "sixteen",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Noura is sixteen years old.\" عمرها ست عشرة سنة.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is her first class?",
+    "opts": [
+     "English",
+     "Math",
+     "Science"
+    ],
+    "a": "English",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"Her first class is English.\" أول حصة لها هي الإنجليزية.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Noura sits at the back of the class.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"She sits in the front row and asks many questions.\" فهي تجلس في الصف الأمامي.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What can we guess about Noura?",
+    "opts": [
+     "She works hard in class.",
+     "She is often late.",
+     "She does not like school."
+    ],
+    "a": "She works hard in class.",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"She sits in the front row and asks many questions.\" جلوسها في الأمام وكثرة أسئلتها يدلان على أنها مجتهدة.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Her teacher says she is a ___ student.",
+    "a": [
+     "great"
+    ],
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"Her teacher says she is a great student.\" المعلمة تصفها بأنها رائعة (great).",
+    "rule": "استراتيجية الاستنتاج"
+   }
+  ]
+ },
+ {
+  "id": "R08",
+  "lvl": 2,
+  "title": "Family Weekend",
+  "titleAr": "عطلة نهاية الأسبوع مع العائلة",
+  "pic": "🏡",
+  "strategy": "Sequencing",
+  "strategyAr": "انتبهي لكلمات الترتيب مثل First وThen وAfter that لتعرفي تسلسل الأحداث.",
+  "pre": "What do you do with your family on Friday? (ماذا تفعلين مع عائلتكِ يوم الجمعة؟)",
+  "vocab": [
+   {
+    "w": "visit",
+    "ar": "يزور"
+   },
+   {
+    "w": "grandparents",
+    "ar": "الجد والجدة"
+   },
+   {
+    "w": "together",
+    "ar": "معًا"
+   },
+   {
+    "w": "cousins",
+    "ar": "أبناء العم/الخال"
+   },
+   {
+    "w": "garden",
+    "ar": "حديقة"
+   },
+   {
+    "w": "evening",
+    "ar": "المساء"
+   }
+  ],
+  "text": [
+   "On Friday, my family visits my grandparents.",
+   "First, we have lunch together.",
+   "Then, my cousins and I play in the garden.",
+   "After that, we drink tea with my grandmother.",
+   "In the evening, we go home."
+  ],
+  "ar": [
+   "يوم الجمعة تزور عائلتي جدي وجدتي.",
+   "أولًا، نتناول الغداء معًا.",
+   "ثم ألعب أنا وبنات عمي في الحديقة.",
+   "بعد ذلك، نشرب الشاي مع جدتي.",
+   "في المساء نعود إلى البيت."
+  ],
+  "gloss": {
+   "on": "في / على",
+   "friday": "الجمعة",
+   "my": "ـي (ملكي)",
+   "family": "عائلة",
+   "visits": "تزور",
+   "grandparents": "الجد والجدة",
+   "first": "أول / أولًا",
+   "we": "نحن",
+   "have": "لدي / نتناول",
+   "lunch": "الغداء",
+   "together": "معًا",
+   "then": "ثم",
+   "cousins": "أبناء العم أو الخال",
+   "and": "و",
+   "i": "أنا",
+   "play": "يلعب",
+   "in": "في",
+   "the": "أداة التعريف (الـ)",
+   "garden": "حديقة",
+   "after": "بعد",
+   "that": "أن / الذي / ذلك",
+   "drink": "مشروب / يشرب",
+   "tea": "شاي",
+   "with": "مع / بـ",
+   "grandmother": "جدة",
+   "evening": "المساء",
+   "go": "نذهب",
+   "home": "البيت"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When does the family visit the grandparents?",
+    "opts": [
+     "on Friday",
+     "on Monday",
+     "on Sunday"
+    ],
+    "a": "on Friday",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"On Friday, my family visits my grandparents.\" الزيارة يوم الجمعة.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do they do first?",
+    "opts": [
+     "They have lunch.",
+     "They drink tea.",
+     "They go home."
+    ],
+    "a": "They have lunch.",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"First, we have lunch together.\" كلمة First تدل على أن الغداء أول شيء.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do they do after playing in the garden?",
+    "opts": [
+     "They drink tea.",
+     "They have lunch.",
+     "They visit the school."
+    ],
+    "a": "They drink tea.",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"After that, we drink tea with my grandmother.\" عبارة After that تأتي بعد اللعب في الحديقة.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "They go home in the morning.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"In the evening, we go home.\" يعودون في المساء وليس الصباح.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "order",
+    "skill": "reading",
+    "q": "Put the words in order to make a sentence from the text. (رتّبي الكلمات)",
+    "a": [
+     "We",
+     "have",
+     "lunch",
+     "together."
+    ],
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"First, we have lunch together.\" الجملة الصحيحة: We have lunch together.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   }
+  ]
+ },
+ {
+  "id": "R09",
+  "lvl": 2,
+  "title": "Ramadan Night",
+  "titleAr": "ليلة في رمضان",
+  "pic": "🌙",
+  "strategy": "Skimming",
+  "strategyAr": "اقرئي الجملة الأولى والأخيرة بسرعة لتعرفي الموضوع العام قبل التفاصيل.",
+  "pre": "What do you like most about Ramadan? (ما أكثر ما تحبينه في رمضان؟)",
+  "vocab": [
+   {
+    "w": "special",
+    "ar": "مميز"
+   },
+   {
+    "w": "month",
+    "ar": "شهر"
+   },
+   {
+    "w": "fast",
+    "ar": "نصوم"
+   },
+   {
+    "w": "sunset",
+    "ar": "غروب الشمس"
+   },
+   {
+    "w": "mosque",
+    "ar": "مسجد"
+   },
+   {
+    "w": "calm",
+    "ar": "هادئة"
+   }
+  ],
+  "text": [
+   "Ramadan is a special month for us.",
+   "We fast from dawn to sunset.",
+   "At sunset, we break our fast with dates and water.",
+   "After dinner, we go to the mosque to pray.",
+   "The nights are calm and beautiful."
+  ],
+  "ar": [
+   "رمضان شهر مميز بالنسبة لنا.",
+   "نصوم من الفجر حتى غروب الشمس.",
+   "عند الغروب نفطر على التمر والماء.",
+   "بعد العشاء نذهب إلى المسجد لنصلي.",
+   "الليالي هادئة وجميلة."
+  ],
+  "gloss": {
+   "ramadan": "رمضان",
+   "is": "يكون / تكون (للمفرد)",
+   "a": "أداة نكرة (واحد)",
+   "special": "مميز",
+   "month": "شهر",
+   "for": "لـ / من أجل / لمدة",
+   "us": "نا (لنا)",
+   "we": "نحن",
+   "fast": "نصوم / صيام",
+   "from": "من",
+   "dawn": "الفجر",
+   "to": "إلى / لـ",
+   "sunset": "غروب الشمس",
+   "at": "في / عند",
+   "break": "نكسر / نفطر",
+   "our": "ـنا (ملكنا)",
+   "with": "مع / بـ",
+   "dates": "تمر",
+   "and": "و",
+   "water": "ماء / تسقي",
+   "after": "بعد",
+   "dinner": "العشاء",
+   "go": "نذهب",
+   "the": "أداة التعريف (الـ)",
+   "mosque": "المسجد",
+   "pray": "نصلي",
+   "nights": "ليالٍ",
+   "are": "يكون / تكون (للجمع)",
+   "calm": "هادئ",
+   "beautiful": "جميل"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the text about?",
+    "opts": [
+     "Ramadan nights",
+     "a school trip",
+     "a football game"
+    ],
+    "a": "Ramadan nights",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Ramadan is a special month for us.\" النص كله عن شهر رمضان ولياليه.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do they break their fast with?",
+    "opts": [
+     "dates and water",
+     "bread and milk",
+     "cake and juice"
+    ],
+    "a": "dates and water",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"At sunset, we break our fast with dates and water.\" يفطرون على التمر والماء.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "They go to the mosque after dinner.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"After dinner, we go to the mosque to pray.\" بعد العشاء يذهبون إلى المسجد.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "The nights are calm and ___.",
+    "a": [
+     "beautiful"
+    ],
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"The nights are calm and beautiful.\" الليالي هادئة وجميلة (beautiful).",
+    "rule": "استراتيجية القراءة السريعة"
+   }
+  ]
+ },
+ {
+  "id": "R10",
+  "lvl": 2,
+  "title": "Healthy Breakfast",
+  "titleAr": "فطور صحي",
+  "pic": "🥣",
+  "strategy": "Scanning",
+  "strategyAr": "حددي الكلمة التي تبحثين عنها (مثل اسم فاكهة أو مشروب) ثم مرّري عينيكِ على النص حتى تجديها.",
+  "pre": "Is your breakfast healthy? (هل فطوركِ صحي؟)",
+  "vocab": [
+   {
+    "w": "healthy",
+    "ar": "صحي"
+   },
+   {
+    "w": "oats",
+    "ar": "شوفان"
+   },
+   {
+    "w": "glass",
+    "ar": "كأس"
+   },
+   {
+    "w": "orange juice",
+    "ar": "عصير برتقال"
+   },
+   {
+    "w": "cake",
+    "ar": "كعكة"
+   },
+   {
+    "w": "think",
+    "ar": "تفكر"
+   }
+  ],
+  "text": [
+   "Reem eats a healthy breakfast every day.",
+   "She has oats with milk and a banana.",
+   "She drinks a glass of orange juice.",
+   "She does not eat cake in the morning.",
+   "Breakfast helps her think well at school."
+  ],
+  "ar": [
+   "ريم تتناول فطورًا صحيًا كل يوم.",
+   "تأكل الشوفان مع الحليب وموزة.",
+   "تشرب كأسًا من عصير البرتقال.",
+   "لا تأكل الكعك في الصباح.",
+   "الفطور يساعدها على التفكير جيدًا في المدرسة."
+  ],
+  "gloss": {
+   "reem": "ريم (اسم)",
+   "eats": "تأكل",
+   "a": "أداة نكرة (واحد)",
+   "healthy": "صحي",
+   "breakfast": "فطور",
+   "every": "كل",
+   "day": "يوم",
+   "she": "هي",
+   "has": "لديه / لديها",
+   "oats": "شوفان",
+   "with": "مع / بـ",
+   "milk": "حليب",
+   "and": "و",
+   "banana": "موزة",
+   "drinks": "تشرب",
+   "glass": "كأس",
+   "of": "من",
+   "orange": "برتقال",
+   "juice": "عصير",
+   "does": "يفعل (فعل مساعد مع he/she/it)",
+   "not": "لا / ليس",
+   "eat": "يأكل",
+   "cake": "كعكة",
+   "in": "في",
+   "the": "أداة التعريف (الـ)",
+   "morning": "الصباح",
+   "helps": "يساعد / تساعد",
+   "her": "ها (لها / ملكها)",
+   "think": "تفكر",
+   "well": "جيدًا / بئر",
+   "at": "في / عند",
+   "school": "مدرسة"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Which fruit does Reem eat?",
+    "opts": [
+     "a banana",
+     "an apple",
+     "a mango"
+    ],
+    "a": "a banana",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"She has oats with milk and a banana.\" تأكل موزة مع الشوفان.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What does Reem drink?",
+    "opts": [
+     "orange juice",
+     "coffee",
+     "water"
+    ],
+    "a": "orange juice",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"She drinks a glass of orange juice.\" تشرب عصير البرتقال.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Reem eats cake in the morning.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"She does not eat cake in the morning.\" هي لا تأكل الكعك في الصباح.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Breakfast helps her ___ well at school.",
+    "a": [
+     "think"
+    ],
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"Breakfast helps her think well at school.\" الفطور يساعدها على التفكير (think).",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   }
+  ]
+ },
+ {
+  "id": "R11",
+  "lvl": 2,
+  "title": "My New Phone",
+  "titleAr": "هاتفي الجديد",
+  "pic": "📱",
+  "strategy": "Main Idea",
+  "strategyAr": "فكّري: عن أي شيء تتحدث كل الجمل؟ الإجابة هي الفكرة الرئيسة للنص.",
+  "pre": "What do you use your phone for? (فيمَ تستخدمين هاتفكِ؟)",
+  "vocab": [
+   {
+    "w": "new",
+    "ar": "جديد"
+   },
+   {
+    "w": "gift",
+    "ar": "هدية"
+   },
+   {
+    "w": "light",
+    "ar": "خفيف"
+   },
+   {
+    "w": "call",
+    "ar": "تتصل"
+   },
+   {
+    "w": "apps",
+    "ar": "تطبيقات"
+   },
+   {
+    "w": "happy",
+    "ar": "سعيدة"
+   }
+  ],
+  "text": [
+   "Lama has a new phone.",
+   "It is a gift from her father.",
+   "The phone is black and very light.",
+   "She uses it to call her friends and to study English with apps.",
+   "She is very happy with it."
+  ],
+  "ar": [
+   "لدى لمى هاتف جديد.",
+   "إنه هدية من أبيها.",
+   "الهاتف أسود وخفيف جدًا.",
+   "تستخدمه للاتصال بصديقاتها ولدراسة الإنجليزية بالتطبيقات.",
+   "إنها سعيدة جدًا به."
+  ],
+  "gloss": {
+   "lama": "لمى (اسم)",
+   "has": "لديه / لديها",
+   "a": "أداة نكرة (واحد)",
+   "new": "جديد",
+   "phone": "هاتف",
+   "it": "هو / هي (لغير العاقل)",
+   "is": "يكون / تكون (للمفرد)",
+   "gift": "هدية",
+   "from": "من",
+   "her": "ها (لها / ملكها)",
+   "father": "أب",
+   "the": "أداة التعريف (الـ)",
+   "black": "أسود",
+   "and": "و",
+   "very": "جدًا",
+   "light": "خفيف",
+   "she": "هي",
+   "uses": "تستخدم",
+   "to": "إلى / لـ",
+   "call": "تتصل",
+   "friends": "صديقات",
+   "study": "تدرس / مذاكرة",
+   "english": "اللغة الإنجليزية",
+   "with": "مع / بـ",
+   "apps": "تطبيقات",
+   "happy": "سعيد"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the main idea of the text?",
+    "opts": [
+     "Lama's new phone",
+     "Lama's school",
+     "Lama's father's car"
+    ],
+    "a": "Lama's new phone",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Lama has a new phone.\" كل جمل النص تتحدث عن هاتف لمى الجديد.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Who gave Lama the phone?",
+    "opts": [
+     "her father",
+     "her friend",
+     "her teacher"
+    ],
+    "a": "her father",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"It is a gift from her father.\" الهاتف هدية من أبيها.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The phone is heavy.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"The phone is black and very light.\" الهاتف خفيف (light) وليس ثقيلًا.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "She uses it to call her ___.",
+    "a": [
+     "friends"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"She uses it to call her friends and to study English with apps.\" تتصل بصديقاتها (friends).",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How does Lama feel?",
+    "opts": [
+     "happy",
+     "sad",
+     "angry"
+    ],
+    "a": "happy",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"She is very happy with it.\" هي سعيدة جدًا بالهاتف.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   }
+  ]
+ },
+ {
+  "id": "R12",
+  "lvl": 2,
+  "title": "A Library Visit",
+  "titleAr": "زيارة إلى المكتبة",
+  "pic": "📚",
+  "strategy": "Context Clues",
+  "strategyAr": "خمّني معنى الكلمة الجديدة مثل borrows من الجملة التالية لها التي تشرحها (تأخذها ثم تعيدها).",
+  "pre": "Do you like reading books? (هل تحبين قراءة الكتب؟)",
+  "vocab": [
+   {
+    "w": "library",
+    "ar": "مكتبة"
+   },
+   {
+    "w": "public",
+    "ar": "عامة"
+   },
+   {
+    "w": "quiet",
+    "ar": "هادئة"
+   },
+   {
+    "w": "borrows",
+    "ar": "تستعير"
+   },
+   {
+    "w": "returns",
+    "ar": "تعيد"
+   }
+  ],
+  "text": [
+   "Every Thursday, Hind goes to the public library.",
+   "The library is quiet, so people can read and think.",
+   "Hind borrows two books each week.",
+   "She takes them home and returns them after seven days."
+  ],
+  "ar": [
+   "كل يوم خميس تذهب هند إلى المكتبة العامة.",
+   "المكتبة هادئة، لذا يستطيع الناس القراءة والتفكير.",
+   "تستعير هند كتابين كل أسبوع.",
+   "تأخذهما إلى البيت وتعيدهما بعد سبعة أيام."
+  ],
+  "gloss": {
+   "every": "كل",
+   "thursday": "الخميس",
+   "hind": "هند (اسم)",
+   "goes": "تذهب",
+   "to": "إلى / لـ",
+   "the": "أداة التعريف (الـ)",
+   "public": "عام",
+   "library": "مكتبة",
+   "is": "يكون / تكون (للمفرد)",
+   "quiet": "هادئ",
+   "so": "لذلك / جدًا",
+   "people": "الناس",
+   "can": "يستطيع",
+   "read": "يقرأ / قرأت",
+   "and": "و",
+   "think": "تفكر",
+   "borrows": "تستعير",
+   "two": "اثنان",
+   "books": "كتب",
+   "each": "كل",
+   "week": "أسبوع",
+   "she": "هي",
+   "takes": "تأخذ",
+   "them": "هم / ها (ضمير مفعول)",
+   "home": "البيت",
+   "returns": "تعيد",
+   "after": "بعد",
+   "seven": "سبعة",
+   "days": "أيام"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "\"Borrows\" means:",
+    "opts": [
+     "takes for a short time",
+     "buys",
+     "writes"
+    ],
+    "a": "takes for a short time",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"She takes them home and returns them after seven days.\" فهي تأخذ الكتب ثم تعيدها، إذن borrows تعني تستعير.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "\"Quiet\" means:",
+    "opts": [
+     "with no noise",
+     "very big",
+     "very old"
+    ],
+    "a": "with no noise",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"The library is quiet, so people can read and think.\" الناس يقرؤون ويفكرون هناك، فالمكان بلا ضجيج.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Hind goes to the library on Thursday.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Every Thursday, Hind goes to the public library.\" تذهب كل يوم خميس.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Hind borrows ___ books each week.",
+    "a": [
+     "two",
+     "2"
+    ],
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"Hind borrows two books each week.\" تستعير كتابين (two).",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   }
+  ]
+ },
+ {
+  "id": "R13",
+  "lvl": 3,
+  "title": "Eid Visit",
+  "titleAr": "زيارة العيد",
+  "pic": "🎉",
+  "strategy": "Supporting Details",
+  "strategyAr": "ركّزي على التفاصيل التي تصف يوم العيد: اللون، والمكان، والوقت، والهدايا.",
+  "pre": "What do you do on the first day of Eid? (ماذا تفعلين في أول أيام العيد؟)",
+  "vocab": [
+   {
+    "w": "wakes up",
+    "ar": "تستيقظ"
+   },
+   {
+    "w": "early",
+    "ar": "مبكرًا"
+   },
+   {
+    "w": "dress",
+    "ar": "فستان"
+   },
+   {
+    "w": "prayer",
+    "ar": "صلاة"
+   },
+   {
+    "w": "sweets",
+    "ar": "حلويات"
+   },
+   {
+    "w": "gifts",
+    "ar": "هدايا"
+   }
+  ],
+  "text": [
+   "On the first day of Eid, Maha wakes up early.",
+   "She wears a new green dress and goes with her family to the Eid prayer.",
+   "After the prayer, they visit her uncle and aunt.",
+   "Her aunt gives the children sweets and small gifts.",
+   "Maha says, \"Eid Mubarak!\" to everyone.",
+   "In the afternoon, the family has a big lunch together."
+  ],
+  "ar": [
+   "في أول أيام العيد تستيقظ مها مبكرًا.",
+   "تلبس فستانًا أخضر جديدًا وتذهب مع عائلتها إلى صلاة العيد.",
+   "بعد الصلاة يزورون عمها وعمتها.",
+   "تعطي عمتها الأطفال حلويات وهدايا صغيرة.",
+   "تقول مها للجميع: \"عيد مبارك!\"",
+   "بعد الظهر تتناول العائلة غداءً كبيرًا معًا."
+  ],
+  "gloss": {
+   "on": "في / على",
+   "the": "أداة التعريف (الـ)",
+   "first": "أول / أولًا",
+   "day": "يوم",
+   "of": "من",
+   "eid": "العيد",
+   "maha": "مها (اسم)",
+   "wakes": "تستيقظ",
+   "up": "(مع wake: تستيقظ)",
+   "early": "مبكرًا",
+   "she": "هي",
+   "wears": "تلبس",
+   "a": "أداة نكرة (واحد)",
+   "new": "جديد",
+   "green": "أخضر",
+   "dress": "فستان",
+   "and": "و",
+   "goes": "تذهب",
+   "with": "مع / بـ",
+   "her": "ها (لها / ملكها)",
+   "family": "عائلة",
+   "to": "إلى / لـ",
+   "prayer": "صلاة",
+   "after": "بعد",
+   "they": "هم / هن",
+   "visit": "يزور",
+   "uncle": "عم / خال",
+   "aunt": "عمة / خالة",
+   "gives": "يعطي",
+   "children": "أطفال",
+   "sweets": "حلويات",
+   "small": "صغير",
+   "gifts": "هدايا",
+   "says": "تقول",
+   "mubarak": "مبارك",
+   "everyone": "الجميع",
+   "in": "في",
+   "afternoon": "بعد الظهر",
+   "has": "لديه / لديها",
+   "big": "كبير",
+   "lunch": "الغداء",
+   "together": "معًا"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What color is Maha's dress?",
+    "opts": [
+     "green",
+     "red",
+     "blue"
+    ],
+    "a": "green",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"She wears a new green dress and goes with her family to the Eid prayer.\" فستانها أخضر.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do they do after the prayer?",
+    "opts": [
+     "They visit her uncle and aunt.",
+     "They go to school.",
+     "They sleep."
+    ],
+    "a": "They visit her uncle and aunt.",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"After the prayer, they visit her uncle and aunt.\" بعد الصلاة يزورون العم والعمة.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Her aunt gives the children sweets and small gifts.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"Her aunt gives the children sweets and small gifts.\" العمة تعطي الأطفال حلويات وهدايا.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Maha wakes up ___.",
+    "a": [
+     "early"
+    ],
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"On the first day of Eid, Maha wakes up early.\" تستيقظ مبكرًا (early).",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When does the family have a big lunch?",
+    "opts": [
+     "in the afternoon",
+     "in the morning",
+     "at night"
+    ],
+    "a": "in the afternoon",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"In the afternoon, the family has a big lunch together.\" الغداء الكبير بعد الظهر.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   }
+  ]
+ },
+ {
+  "id": "R14",
+  "lvl": 3,
+  "title": "Desert Spring Trip",
+  "titleAr": "رحلة البر في الربيع",
+  "pic": "🏜️",
+  "strategy": "Predicting",
+  "strategyAr": "قبل القراءة توقعي ماذا تأخذ العائلة في رحلة البر وماذا تفعل، ثم قارني توقعكِ بالنص.",
+  "pre": "Look at the title. What can you see in the desert in spring? (ماذا يمكن أن تري في البر في الربيع؟)",
+  "vocab": [
+   {
+    "w": "spring",
+    "ar": "الربيع"
+   },
+   {
+    "w": "desert",
+    "ar": "البر/الصحراء"
+   },
+   {
+    "w": "flowers",
+    "ar": "زهور"
+   },
+   {
+    "w": "tent",
+    "ar": "خيمة"
+   },
+   {
+    "w": "collect",
+    "ar": "تجمع"
+   },
+   {
+    "w": "stars",
+    "ar": "نجوم"
+   }
+  ],
+  "text": [
+   "In spring, the desert near Arar becomes green.",
+   "Small flowers grow after the winter rain.",
+   "Every year, Dana and her family go on a trip to the desert.",
+   "They take a tent, a blanket, and a big bag of food.",
+   "Dana and her sister collect stones and take photos of the flowers.",
+   "At night, they sit around the fire and look at the stars."
+  ],
+  "ar": [
+   "في الربيع يصبح البر قرب عرعر أخضر.",
+   "تنمو زهور صغيرة بعد مطر الشتاء.",
+   "كل عام تذهب دانة وعائلتها في رحلة إلى البر.",
+   "يأخذون خيمة وبطانية وكيسًا كبيرًا من الطعام.",
+   "تجمع دانة وأختها الحجارة وتلتقطان صورًا للزهور.",
+   "في الليل يجلسون حول النار وينظرون إلى النجوم."
+  ],
+  "gloss": {
+   "in": "في",
+   "spring": "الربيع",
+   "the": "أداة التعريف (الـ)",
+   "desert": "صحراء / بر",
+   "near": "قرب",
+   "arar": "عرعر",
+   "becomes": "يصبح",
+   "green": "أخضر",
+   "small": "صغير",
+   "flowers": "زهور",
+   "grow": "تنمو",
+   "after": "بعد",
+   "winter": "الشتاء",
+   "rain": "مطر / تمطر",
+   "every": "كل",
+   "year": "سنة",
+   "dana": "دانة (اسم)",
+   "and": "و",
+   "her": "ها (لها / ملكها)",
+   "family": "عائلة",
+   "go": "نذهب",
+   "on": "في / على",
+   "a": "أداة نكرة (واحد)",
+   "trip": "رحلة",
+   "to": "إلى / لـ",
+   "they": "هم / هن",
+   "take": "تأخذ / تؤدي",
+   "tent": "خيمة",
+   "blanket": "بطانية",
+   "big": "كبير",
+   "bag": "حقيبة",
+   "of": "من",
+   "food": "طعام",
+   "sister": "أخت",
+   "collect": "تجمع",
+   "stones": "حجارة",
+   "photos": "صور",
+   "at": "في / عند",
+   "night": "الليل / ليلة",
+   "sit": "يجلسون",
+   "around": "حول",
+   "fire": "نار",
+   "look": "ننظر",
+   "stars": "نجوم"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why does the desert become green?",
+    "opts": [
+     "Flowers grow after the rain.",
+     "People paint it.",
+     "It is very hot."
+    ],
+    "a": "Flowers grow after the rain.",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"Small flowers grow after the winter rain.\" الزهور تنمو بعد مطر الشتاء.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The family takes a tent on the trip.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"They take a tent, a blanket, and a big bag of food.\" يأخذون خيمة معهم.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do Dana and her sister collect?",
+    "opts": [
+     "stones",
+     "flowers",
+     "shells"
+    ],
+    "a": "stones",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"Dana and her sister collect stones and take photos of the flowers.\" تجمعان الحجارة.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "At night, they look at the ___.",
+    "a": [
+     "stars"
+    ],
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"At night, they sit around the fire and look at the stars.\" ينظرون إلى النجوم (stars).",
+    "rule": "استراتيجية التوقع"
+   }
+  ]
+ },
+ {
+  "id": "R15",
+  "lvl": 3,
+  "title": "Grandmother's Stories",
+  "titleAr": "حكايات جدتي",
+  "pic": "👵",
+  "strategy": "Making Inferences",
+  "strategyAr": "لاحظي ما تفعله أسماء (تستمع بانتباه وتسأل) واستنتجي شعورها تجاه الحكايات.",
+  "pre": "Does your grandmother tell you stories? (هل تحكي لكِ جدتكِ حكايات؟)",
+  "vocab": [
+   {
+    "w": "next to",
+    "ar": "بجانب"
+   },
+   {
+    "w": "stories",
+    "ar": "حكايات"
+   },
+   {
+    "w": "past",
+    "ar": "الماضي"
+   },
+   {
+    "w": "village",
+    "ar": "قرية"
+   },
+   {
+    "w": "camels",
+    "ar": "جمال"
+   },
+   {
+    "w": "well",
+    "ar": "بئر"
+   }
+  ],
+  "text": [
+   "Every Friday evening, Asma sits next to her grandmother.",
+   "Her grandmother tells her stories about life in the past.",
+   "In these stories, there are no phones or cars.",
+   "People ride camels and get water from a well.",
+   "Asma listens carefully and asks many questions.",
+   "She wants to write the stories in a notebook one day."
+  ],
+  "ar": [
+   "كل مساء جمعة تجلس أسماء بجانب جدتها.",
+   "تحكي لها جدتها قصصًا عن الحياة في الماضي.",
+   "في هذه الحكايات لا توجد هواتف ولا سيارات.",
+   "يركب الناس الجمال ويحصلون على الماء من البئر.",
+   "تستمع أسماء بانتباه وتطرح أسئلة كثيرة.",
+   "تريد أن تكتب الحكايات في دفتر يومًا ما."
+  ],
+  "gloss": {
+   "every": "كل",
+   "friday": "الجمعة",
+   "evening": "المساء",
+   "asma": "أسماء (اسم)",
+   "sits": "تجلس",
+   "next": "القادم / بعد ذلك / التالي",
+   "to": "إلى / لـ",
+   "her": "ها (لها / ملكها)",
+   "grandmother": "جدة",
+   "tells": "تحكي / تروي",
+   "stories": "حكايات",
+   "about": "عن / حوالي",
+   "life": "الحياة",
+   "in": "في",
+   "the": "أداة التعريف (الـ)",
+   "past": "الماضي",
+   "these": "هذه",
+   "there": "هناك",
+   "are": "يكون / تكون (للجمع)",
+   "no": "لا / ليس هناك",
+   "phones": "هواتف",
+   "or": "أو",
+   "cars": "سيارات",
+   "people": "الناس",
+   "ride": "يركبون",
+   "camels": "جمال",
+   "and": "و",
+   "get": "يحصل على",
+   "water": "ماء / تسقي",
+   "from": "من",
+   "a": "أداة نكرة (واحد)",
+   "well": "جيدًا / بئر",
+   "listens": "تستمع",
+   "carefully": "بانتباه",
+   "asks": "تسأل",
+   "many": "كثير",
+   "questions": "أسئلة",
+   "she": "هي",
+   "wants": "تريد",
+   "write": "تكتب",
+   "notebook": "دفتر",
+   "one": "واحد",
+   "day": "يوم"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How does Asma feel about the stories?",
+    "opts": [
+     "She enjoys them.",
+     "She is bored.",
+     "She is afraid of them."
+    ],
+    "a": "She enjoys them.",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"Asma listens carefully and asks many questions.\" استماعها بانتباه وكثرة أسئلتها يدلان على أنها تستمتع بها.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When does Asma sit with her grandmother?",
+    "opts": [
+     "on Friday evenings",
+     "every morning",
+     "on Monday"
+    ],
+    "a": "on Friday evenings",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Every Friday evening, Asma sits next to her grandmother.\" كل مساء جمعة.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "There are phones in the stories.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"In these stories, there are no phones or cars.\" لا توجد هواتف في الحكايات.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How do people travel in the stories?",
+    "opts": [
+     "on camels",
+     "by car",
+     "by plane"
+    ],
+    "a": "on camels",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"People ride camels and get water from a well.\" يركب الناس الجمال.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "She wants to write the stories in a ___.",
+    "a": [
+     "notebook"
+    ],
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"She wants to write the stories in a notebook one day.\" تريد كتابتها في دفتر (notebook).",
+    "rule": "استراتيجية الاستنتاج"
+   }
+  ]
+ },
+ {
+  "id": "R16",
+  "lvl": 3,
+  "title": "The Science Fair",
+  "titleAr": "معرض العلوم",
+  "pic": "🔬",
+  "strategy": "Sequencing",
+  "strategyAr": "تتبعي كلمات First وNext وThen وFinally لترتبي خطوات صنع السيارة.",
+  "pre": "Do you like science projects? (هل تحبين مشاريع العلوم؟)",
+  "vocab": [
+   {
+    "w": "science fair",
+    "ar": "معرض العلوم"
+   },
+   {
+    "w": "solar",
+    "ar": "شمسي"
+   },
+   {
+    "w": "build",
+    "ar": "تبني"
+   },
+   {
+    "w": "wheels",
+    "ar": "عجلات"
+   },
+   {
+    "w": "test",
+    "ar": "تختبر"
+   },
+   {
+    "w": "judges",
+    "ar": "لجنة التحكيم"
+   }
+  ],
+  "text": [
+   "Our school has a science fair every year.",
+   "This year, Jana and her friend Ruba make a small solar car.",
+   "First, they read about solar energy on the internet.",
+   "Next, they build the car with a box, four wheels, and a small solar panel.",
+   "Then, they test it in the sun in the school yard.",
+   "Finally, they show the car to the judges at the fair."
+  ],
+  "ar": [
+   "في مدرستنا معرض للعلوم كل عام.",
+   "هذا العام تصنع جنى وصديقتها ربى سيارة شمسية صغيرة.",
+   "أولًا، تقرآن عن الطاقة الشمسية على الإنترنت.",
+   "بعد ذلك، تبنيان السيارة من صندوق وأربع عجلات ولوح شمسي صغير.",
+   "ثم تختبرانها تحت الشمس في ساحة المدرسة.",
+   "أخيرًا، تعرضان السيارة على لجنة التحكيم في المعرض."
+  ],
+  "gloss": {
+   "our": "ـنا (ملكنا)",
+   "school": "مدرسة",
+   "has": "لديه / لديها",
+   "a": "أداة نكرة (واحد)",
+   "science": "العلوم",
+   "fair": "معرض",
+   "every": "كل",
+   "year": "سنة",
+   "this": "هذا / هذه",
+   "jana": "جنى (اسم)",
+   "and": "و",
+   "her": "ها (لها / ملكها)",
+   "friend": "صديقة",
+   "ruba": "ربى (اسم)",
+   "make": "تصنع",
+   "small": "صغير",
+   "solar": "شمسي",
+   "car": "سيارة",
+   "first": "أول / أولًا",
+   "they": "هم / هن",
+   "read": "يقرأ / قرأت",
+   "about": "عن / حوالي",
+   "energy": "طاقة",
+   "on": "في / على",
+   "the": "أداة التعريف (الـ)",
+   "internet": "الإنترنت",
+   "next": "القادم / بعد ذلك / التالي",
+   "build": "تبني",
+   "with": "مع / بـ",
+   "box": "صندوق",
+   "four": "أربعة",
+   "wheels": "عجلات",
+   "panel": "لوح",
+   "then": "ثم",
+   "test": "تختبر",
+   "it": "هو / هي (لغير العاقل)",
+   "in": "في",
+   "sun": "الشمس",
+   "yard": "ساحة",
+   "finally": "أخيرًا",
+   "show": "تعرض",
+   "to": "إلى / لـ",
+   "judges": "لجنة التحكيم",
+   "at": "في / عند"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do they do first?",
+    "opts": [
+     "They read about solar energy.",
+     "They test the car.",
+     "They show the car."
+    ],
+    "a": "They read about solar energy.",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"First, they read about solar energy on the internet.\" كلمة First تسبق القراءة عن الطاقة الشمسية.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do they do last?",
+    "opts": [
+     "They show the car to the judges.",
+     "They build the car.",
+     "They read on the internet."
+    ],
+    "a": "They show the car to the judges.",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"Finally, they show the car to the judges at the fair.\" كلمة Finally تدل على الخطوة الأخيرة.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "They test the car in the classroom.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"Then, they test it in the sun in the school yard.\" اختبرتاها في ساحة المدرسة تحت الشمس.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "order",
+    "skill": "reading",
+    "q": "Put the words in order. (رتّبي الكلمات لتكوين جملة من النص)",
+    "a": [
+     "Next,",
+     "they",
+     "build",
+     "the",
+     "car."
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"Next, they build the car with a box, four wheels, and a small solar panel.\" الخطوة الثانية: Next, they build the car.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Jana and Ruba make a small solar ___.",
+    "a": [
+     "car"
+    ],
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"This year, Jana and her friend Ruba make a small solar car.\" تصنعان سيارة (car) شمسية.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   }
+  ]
+ },
+ {
+  "id": "R17",
+  "lvl": 3,
+  "title": "Volunteer Day",
+  "titleAr": "يوم التطوع",
+  "pic": "🤝",
+  "strategy": "Skimming",
+  "strategyAr": "مرّي على النص بسرعة وابحثي عن الكلمات المهمة مثل help وfamilies in need لتعرفي فكرته العامة.",
+  "pre": "Have you ever helped people as a volunteer? (هل ساعدتِ الناس متطوعة من قبل؟)",
+  "vocab": [
+   {
+    "w": "classmates",
+    "ar": "زميلات الفصل"
+   },
+   {
+    "w": "charity",
+    "ar": "جمعية خيرية"
+   },
+   {
+    "w": "pack",
+    "ar": "تعبئ"
+   },
+   {
+    "w": "in need",
+    "ar": "محتاجة"
+   },
+   {
+    "w": "proud",
+    "ar": "فخورة"
+   }
+  ],
+  "text": [
+   "On Saturday, Ghada and her classmates help at a charity in Arar.",
+   "They pack food boxes for families in need.",
+   "Each box has rice, oil, sugar, tea, and dates.",
+   "Some girls write kind cards and put them in the boxes.",
+   "The work is hard, but everyone smiles.",
+   "Ghada feels proud because she helps other people."
+  ],
+  "ar": [
+   "يوم السبت تساعد غادة وزميلاتها في جمعية خيرية في عرعر.",
+   "يعبئن صناديق طعام للأسر المحتاجة.",
+   "كل صندوق فيه أرز وزيت وسكر وشاي وتمر.",
+   "بعض الفتيات يكتبن بطاقات لطيفة ويضعنها في الصناديق.",
+   "العمل متعب، لكن الجميع يبتسمون.",
+   "تشعر غادة بالفخر لأنها تساعد الآخرين."
+  ],
+  "gloss": {
+   "on": "في / على",
+   "saturday": "السبت",
+   "ghada": "غادة (اسم)",
+   "and": "و",
+   "her": "ها (لها / ملكها)",
+   "classmates": "زميلات الفصل",
+   "help": "يساعد",
+   "at": "في / عند",
+   "a": "أداة نكرة (واحد)",
+   "charity": "جمعية خيرية",
+   "in": "في",
+   "arar": "عرعر",
+   "they": "هم / هن",
+   "pack": "يعبئن",
+   "food": "طعام",
+   "boxes": "صناديق",
+   "for": "لـ / من أجل / لمدة",
+   "families": "أسر",
+   "need": "تحتاج / حاجة",
+   "each": "كل",
+   "box": "صندوق",
+   "has": "لديه / لديها",
+   "rice": "أرز",
+   "oil": "زيت",
+   "sugar": "سكر",
+   "tea": "شاي",
+   "dates": "تمر",
+   "some": "بعض",
+   "girls": "فتيات",
+   "write": "تكتب",
+   "kind": "لطيف",
+   "cards": "بطاقات",
+   "put": "ضعي / وضعنا",
+   "them": "هم / ها (ضمير مفعول)",
+   "the": "أداة التعريف (الـ)",
+   "work": "العمل / يعمل",
+   "is": "يكون / تكون (للمفرد)",
+   "hard": "صعب / متعب",
+   "but": "لكن",
+   "everyone": "الجميع",
+   "smiles": "يبتسم",
+   "feels": "تشعر",
+   "proud": "فخورة",
+   "because": "لأن",
+   "she": "هي",
+   "helps": "يساعد / تساعد",
+   "other": "آخر / أخرى",
+   "people": "الناس"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the text mainly about?",
+    "opts": [
+     "helping families in need",
+     "a football match",
+     "a new school"
+    ],
+    "a": "helping families in need",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"They pack food boxes for families in need.\" النص يتحدث عن مساعدة الأسر المحتاجة.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When do they help at the charity?",
+    "opts": [
+     "on Saturday",
+     "on Friday",
+     "on Tuesday"
+    ],
+    "a": "on Saturday",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"On Saturday, Ghada and her classmates help at a charity in Arar.\" يوم السبت.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The boxes have rice in them.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"Each box has rice, oil, sugar, tea, and dates.\" كل صندوق فيه أرز.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why does Ghada feel proud?",
+    "opts": [
+     "She helps other people.",
+     "She wins a prize.",
+     "She has a new bag."
+    ],
+    "a": "She helps other people.",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"Ghada feels proud because she helps other people.\" تشعر بالفخر لأنها تساعد الآخرين.",
+    "rule": "استراتيجية القراءة السريعة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Some girls write kind ___.",
+    "a": [
+     "cards"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"Some girls write kind cards and put them in the boxes.\" يكتبن بطاقات (cards) لطيفة.",
+    "rule": "استراتيجية القراءة السريعة"
+   }
+  ]
+ },
+ {
+  "id": "R18",
+  "lvl": 3,
+  "title": "Saudi National Day",
+  "titleAr": "اليوم الوطني السعودي",
+  "pic": "🇸🇦",
+  "strategy": "Scanning",
+  "strategyAr": "ابحثي بسرعة عن التاريخ والألوان والأوقات في النص دون قراءة كل كلمة.",
+  "pre": "How do you celebrate Saudi National Day? (كيف تحتفلين باليوم الوطني؟)",
+  "vocab": [
+   {
+    "w": "celebrate",
+    "ar": "يحتفل"
+   },
+   {
+    "w": "unity",
+    "ar": "الوحدة"
+   },
+   {
+    "w": "Kingdom",
+    "ar": "المملكة"
+   },
+   {
+    "w": "scarves",
+    "ar": "أوشحة"
+   },
+   {
+    "w": "poems",
+    "ar": "قصائد"
+   },
+   {
+    "w": "fireworks",
+    "ar": "ألعاب نارية"
+   }
+  ],
+  "text": [
+   "Saudi National Day is on the twenty-third of September.",
+   "On this day, people celebrate the unity of the Kingdom.",
+   "Streets and buildings are green and white.",
+   "At school, Lulwa and her friends wear green scarves and read poems about the country.",
+   "In the evening, her family watches the fireworks in the city.",
+   "Lulwa loves this happy day."
+  ],
+  "ar": [
+   "اليوم الوطني السعودي في الثالث والعشرين من سبتمبر.",
+   "في هذا اليوم يحتفل الناس بتوحيد المملكة.",
+   "الشوارع والمباني خضراء وبيضاء.",
+   "في المدرسة تلبس لولوة وصديقاتها أوشحة خضراء ويقرأن قصائد عن الوطن.",
+   "في المساء تشاهد عائلتها الألعاب النارية في المدينة.",
+   "لولوة تحب هذا اليوم السعيد."
+  ],
+  "gloss": {
+   "saudi": "سعودي",
+   "national": "الوطني",
+   "day": "يوم",
+   "is": "يكون / تكون (للمفرد)",
+   "on": "في / على",
+   "the": "أداة التعريف (الـ)",
+   "twenty": "عشرون",
+   "third": "الثالث",
+   "of": "من",
+   "september": "سبتمبر",
+   "this": "هذا / هذه",
+   "people": "الناس",
+   "celebrate": "يحتفل",
+   "unity": "الوحدة / التوحيد",
+   "kingdom": "المملكة",
+   "streets": "شوارع",
+   "and": "و",
+   "buildings": "مبانٍ",
+   "are": "يكون / تكون (للجمع)",
+   "green": "أخضر",
+   "white": "أبيض",
+   "at": "في / عند",
+   "school": "مدرسة",
+   "lulwa": "لولوة (اسم)",
+   "her": "ها (لها / ملكها)",
+   "friends": "صديقات",
+   "wear": "يلبسن",
+   "scarves": "أوشحة",
+   "read": "يقرأ / قرأت",
+   "poems": "قصائد",
+   "about": "عن / حوالي",
+   "country": "وطن / بلد",
+   "in": "في",
+   "evening": "المساء",
+   "family": "عائلة",
+   "watches": "تشاهد",
+   "fireworks": "ألعاب نارية",
+   "city": "مدينة",
+   "loves": "تحب",
+   "happy": "سعيد"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "When is Saudi National Day?",
+    "opts": [
+     "September 23",
+     "October 23",
+     "September 3"
+    ],
+    "a": "September 23",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Saudi National Day is on the twenty-third of September.\" إنه في 23 سبتمبر.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What colors are the streets and buildings?",
+    "opts": [
+     "green and white",
+     "red and blue",
+     "black and yellow"
+    ],
+    "a": "green and white",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"Streets and buildings are green and white.\" الشوارع والمباني باللونين الأخضر والأبيض.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Lulwa and her friends read poems at school.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"At school, Lulwa and her friends wear green scarves and read poems about the country.\" يقرأن قصائد عن الوطن في المدرسة.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "In the evening, her family watches the ___.",
+    "a": [
+     "fireworks"
+    ],
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"In the evening, her family watches the fireworks in the city.\" تشاهد العائلة الألعاب النارية (fireworks).",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   }
+  ]
+ },
+ {
+  "id": "R19",
+  "lvl": 4,
+  "title": "A Trip to AlUla",
+  "titleAr": "رحلة إلى العُلا",
+  "pic": "🏛️",
+  "strategy": "Main Idea",
+  "strategyAr": "اقرئي الجملة الأولى جيدًا، فهي غالبًا تخبركِ بالفكرة الرئيسة، ثم تأكدي أن بقية الجمل تدعمها.",
+  "pre": "What do you know about AlUla? (ماذا تعرفين عن العُلا؟)",
+  "vocab": [
+   {
+    "w": "famous",
+    "ar": "مشهورة"
+   },
+   {
+    "w": "history",
+    "ar": "تاريخ"
+   },
+   {
+    "w": "tombs",
+    "ar": "مقابر"
+   },
+   {
+    "w": "rocks",
+    "ar": "صخور"
+   },
+   {
+    "w": "amazed",
+    "ar": "مندهشة"
+   },
+   {
+    "w": "giant",
+    "ar": "عملاق"
+   }
+  ],
+  "text": [
+   "Last winter, Rahaf visited AlUla with her family for the first time.",
+   "AlUla is in the northwest of Saudi Arabia, and it is famous for its old history.",
+   "On the first day, they went to Hegra and saw huge tombs cut into the rocks.",
+   "Rahaf was amazed because the tombs are more than two thousand years old.",
+   "On the second day, they visited Elephant Rock.",
+   "It looks like a giant elephant, and it is more beautiful at sunset.",
+   "Rahaf took many photos and learned a lot about her country."
+  ],
+  "ar": [
+   "في الشتاء الماضي زارت رهف العُلا مع عائلتها لأول مرة.",
+   "تقع العُلا في شمال غرب المملكة العربية السعودية، وهي مشهورة بتاريخها القديم.",
+   "في اليوم الأول ذهبوا إلى الحِجر ورأوا مقابر ضخمة منحوتة في الصخور.",
+   "اندهشت رهف لأن عمر المقابر أكثر من ألفي عام.",
+   "في اليوم الثاني زاروا جبل الفيل.",
+   "يشبه فيلًا عملاقًا، ويكون أجمل عند الغروب.",
+   "التقطت رهف صورًا كثيرة وتعلمت الكثير عن وطنها."
+  ],
+  "gloss": {
+   "last": "الماضي / الأخير",
+   "winter": "الشتاء",
+   "rahaf": "رهف (اسم)",
+   "visited": "زارت",
+   "alula": "العُلا",
+   "with": "مع / بـ",
+   "her": "ها (لها / ملكها)",
+   "family": "عائلة",
+   "for": "لـ / من أجل / لمدة",
+   "the": "أداة التعريف (الـ)",
+   "first": "أول / أولًا",
+   "time": "وقت / مرة",
+   "is": "يكون / تكون (للمفرد)",
+   "in": "في",
+   "northwest": "شمال غرب",
+   "of": "من",
+   "saudi": "سعودي",
+   "arabia": "العربية (المملكة العربية السعودية)",
+   "and": "و",
+   "it": "هو / هي (لغير العاقل)",
+   "famous": "مشهور",
+   "its": "ـه / ـها (لغير العاقل)",
+   "old": "قديم / عمر",
+   "history": "تاريخ",
+   "on": "في / على",
+   "day": "يوم",
+   "they": "هم / هن",
+   "went": "ذهبوا",
+   "to": "إلى / لـ",
+   "hegra": "الحِجر",
+   "saw": "رأت",
+   "huge": "ضخم",
+   "tombs": "مقابر",
+   "cut": "منحوتة / مقطوعة",
+   "into": "في / داخل",
+   "rocks": "صخور",
+   "was": "كان / كانت",
+   "amazed": "مندهشة",
+   "because": "لأن",
+   "are": "يكون / تكون (للجمع)",
+   "more": "أكثر / المزيد",
+   "than": "من (للمقارنة)",
+   "two": "اثنان",
+   "thousand": "ألف",
+   "years": "سنوات",
+   "second": "الثاني",
+   "elephant": "فيل",
+   "rock": "صخرة / جبل",
+   "looks": "يبدو / يشبه",
+   "like": "أحب / مثل",
+   "a": "أداة نكرة (واحد)",
+   "giant": "عملاق",
+   "beautiful": "جميل",
+   "at": "في / عند",
+   "sunset": "غروب الشمس",
+   "took": "استغرقت / التقطت",
+   "many": "كثير",
+   "photos": "صور",
+   "learned": "تعلمت",
+   "lot": "الكثير (a lot)",
+   "about": "عن / حوالي",
+   "country": "وطن / بلد"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the main idea of the text?",
+    "opts": [
+     "Rahaf's family trip to AlUla",
+     "Rahaf's new school",
+     "How to take photos"
+    ],
+    "a": "Rahaf's family trip to AlUla",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Last winter, Rahaf visited AlUla with her family for the first time.\" الجملة الأولى تقدم الفكرة الرئيسة: زيارة العُلا مع العائلة.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Where is AlUla?",
+    "opts": [
+     "in the northwest of Saudi Arabia",
+     "in the east of Saudi Arabia",
+     "in the south of Saudi Arabia"
+    ],
+    "a": "in the northwest of Saudi Arabia",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"AlUla is in the northwest of Saudi Arabia, and it is famous for its old history.\" تقع العُلا في شمال غرب المملكة.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The tombs are more than two thousand years old.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"Rahaf was amazed because the tombs are more than two thousand years old.\" عمر المقابر أكثر من ألفي عام.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why is it called Elephant Rock?",
+    "opts": [
+     "It looks like a giant elephant.",
+     "Elephants live there.",
+     "It is very small."
+    ],
+    "a": "It looks like a giant elephant.",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"It looks like a giant elephant, and it is more beautiful at sunset.\" الصخرة تشبه فيلًا عملاقًا.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "On the first day, they went to ___.",
+    "a": [
+     "Hegra"
+    ],
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"On the first day, they went to Hegra and saw huge tombs cut into the rocks.\" ذهبوا في اليوم الأول إلى الحِجر (Hegra).",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   }
+  ]
+ },
+ {
+  "id": "R20",
+  "lvl": 4,
+  "title": "A Girl Who Learns to Code",
+  "titleAr": "فتاة تتعلم البرمجة",
+  "pic": "💻",
+  "strategy": "Context Clues",
+  "strategyAr": "استخدمي الجمل المحيطة لتفهمي الكلمات الجديدة مثل curious وgive up دون الرجوع إلى القاموس.",
+  "pre": "Would you like to make your own app? (هل تودين صنع تطبيقكِ الخاص؟)",
+  "vocab": [
+   {
+    "w": "curious",
+    "ar": "محبة للاستطلاع"
+   },
+   {
+    "w": "coding",
+    "ar": "البرمجة"
+   },
+   {
+    "w": "beginners",
+    "ar": "المبتدئين"
+   },
+   {
+    "w": "mistakes",
+    "ar": "أخطاء"
+   },
+   {
+    "w": "give up",
+    "ar": "تستسلم"
+   },
+   {
+    "w": "impressed",
+    "ar": "معجبة"
+   }
+  ],
+  "text": [
+   "Wafa is a curious girl who always asks how things work.",
+   "Last year, she joined an online coding course for beginners.",
+   "At first, coding was difficult, and she made many mistakes.",
+   "However, she did not give up.",
+   "She practiced for thirty minutes every day after finishing her homework.",
+   "After three months, she created a simple app that helps students learn new English words.",
+   "Her teacher was impressed and shared the app with the whole class.",
+   "Now Wafa wants to study computer science at university."
+  ],
+  "ar": [
+   "وفاء فتاة محبة للاستطلاع تسأل دائمًا كيف تعمل الأشياء.",
+   "في العام الماضي التحقت بدورة برمجة عبر الإنترنت للمبتدئين.",
+   "في البداية كانت البرمجة صعبة، وارتكبت أخطاء كثيرة.",
+   "ومع ذلك لم تستسلم.",
+   "تدربت ثلاثين دقيقة كل يوم بعد إنهاء واجباتها.",
+   "بعد ثلاثة أشهر صممت تطبيقًا بسيطًا يساعد الطالبات على تعلم كلمات إنجليزية جديدة.",
+   "أُعجبت معلمتها وشاركت التطبيق مع الفصل كله.",
+   "تريد وفاء الآن دراسة علوم الحاسب في الجامعة."
+  ],
+  "gloss": {
+   "wafa": "وفاء (اسم)",
+   "is": "يكون / تكون (للمفرد)",
+   "a": "أداة نكرة (واحد)",
+   "curious": "محبة للاستطلاع",
+   "girl": "فتاة",
+   "who": "التي / الذي",
+   "always": "دائمًا",
+   "asks": "تسأل",
+   "how": "كيف",
+   "things": "أشياء",
+   "work": "العمل / يعمل",
+   "last": "الماضي / الأخير",
+   "year": "سنة",
+   "she": "هي",
+   "joined": "انضمت / شاركت",
+   "an": "أداة نكرة (قبل حرف متحرك)",
+   "online": "عبر الإنترنت",
+   "coding": "البرمجة",
+   "course": "دورة تدريبية",
+   "for": "لـ / من أجل / لمدة",
+   "beginners": "المبتدئين",
+   "at": "في / عند",
+   "first": "أول / أولًا",
+   "was": "كان / كانت",
+   "difficult": "صعب",
+   "and": "و",
+   "made": "صنعت / وضعت",
+   "many": "كثير",
+   "mistakes": "أخطاء",
+   "however": "ومع ذلك / لكن",
+   "did": "فعلت (فعل مساعد للماضي)",
+   "not": "لا / ليس",
+   "give": "تعطي / give up: تستسلم",
+   "up": "(مع wake: تستيقظ)",
+   "practiced": "تدربت",
+   "thirty": "ثلاثون",
+   "minutes": "دقائق",
+   "every": "كل",
+   "day": "يوم",
+   "after": "بعد",
+   "finishing": "إنهاء",
+   "her": "ها (لها / ملكها)",
+   "homework": "الواجب المنزلي",
+   "three": "ثلاثة",
+   "months": "أشهر",
+   "created": "صممت / أنشأت",
+   "simple": "بسيط",
+   "app": "تطبيق",
+   "that": "أن / الذي / ذلك",
+   "helps": "يساعد / تساعد",
+   "students": "طالبات / طلاب",
+   "learn": "تتعلم",
+   "new": "جديد",
+   "english": "اللغة الإنجليزية",
+   "words": "كلمات",
+   "teacher": "معلمة",
+   "impressed": "معجبة",
+   "shared": "شاركت",
+   "the": "أداة التعريف (الـ)",
+   "with": "مع / بـ",
+   "whole": "كامل / كله",
+   "class": "فصل / حصة",
+   "now": "الآن",
+   "wants": "تريد",
+   "to": "إلى / لـ",
+   "study": "تدرس / مذاكرة",
+   "computer": "حاسب / كمبيوتر",
+   "science": "العلوم",
+   "university": "الجامعة"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "In the first sentence, \"curious\" means:",
+    "opts": [
+     "wanting to know and learn things",
+     "very tired",
+     "afraid of new things"
+    ],
+    "a": "wanting to know and learn things",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Wafa is a curious girl who always asks how things work.\" عبارة always asks how things work توضح أن curious تعني محبة للمعرفة.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "\"She did not give up\" means:",
+    "opts": [
+     "She did not stop trying.",
+     "She did not start.",
+     "She did not like coding."
+    ],
+    "a": "She did not stop trying.",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"However, she did not give up.\" وما بعدها يؤكد أنها استمرت في التدرب يوميًا، فـ give up تعني تستسلم.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Coding was easy for Wafa at first.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"At first, coding was difficult, and she made many mistakes.\" كانت البرمجة صعبة في البداية.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What does Wafa's app do?",
+    "opts": [
+     "It helps students learn new English words.",
+     "It plays games.",
+     "It sends photos."
+    ],
+    "a": "It helps students learn new English words.",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"After three months, she created a simple app that helps students learn new English words.\" التطبيق يساعد الطالبات على تعلم كلمات إنجليزية جديدة.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Now Wafa wants to study computer ___ at university.",
+    "a": [
+     "science"
+    ],
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"Now Wafa wants to study computer science at university.\" تريد دراسة علوم (science) الحاسب.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   }
+  ]
+ },
+ {
+  "id": "R21",
+  "lvl": 4,
+  "title": "Sports Day",
+  "titleAr": "اليوم الرياضي",
+  "pic": "🏃‍♀️",
+  "strategy": "Supporting Details",
+  "strategyAr": "ابحثي عن التفاصيل الدقيقة: الألوان، والفائزات، ومن وزّع الجوائز، فهي تدعم فكرة اليوم الرياضي.",
+  "pre": "Which sport do you like best? (ما الرياضة التي تحبينها أكثر؟)",
+  "vocab": [
+   {
+    "w": "comfortable",
+    "ar": "مريحة"
+   },
+   {
+    "w": "races",
+    "ar": "سباقات"
+   },
+   {
+    "w": "relay race",
+    "ar": "سباق التتابع"
+   },
+   {
+    "w": "faster",
+    "ar": "أسرع"
+   },
+   {
+    "w": "medal",
+    "ar": "ميدالية"
+   },
+   {
+    "w": "principal",
+    "ar": "مديرة المدرسة"
+   }
+  ],
+  "text": [
+   "Last Tuesday was Sports Day at our school.",
+   "All the students wore comfortable clothes and blue caps.",
+   "The day started with a short walk around the school yard.",
+   "Then there were many races and games, such as running, jumping, and basketball.",
+   "My class won the relay race, and our team was faster than all the other teams.",
+   "My best friend, Abeer, won a gold medal in the long jump.",
+   "At the end of the day, the principal gave prizes to the winners.",
+   "We were tired but very happy."
+  ],
+  "ar": [
+   "كان يوم الثلاثاء الماضي هو اليوم الرياضي في مدرستنا.",
+   "لبست جميع الطالبات ملابس مريحة وقبعات زرقاء.",
+   "بدأ اليوم بمشي قصير حول ساحة المدرسة.",
+   "ثم أقيمت سباقات وألعاب كثيرة مثل الجري والقفز وكرة السلة.",
+   "فاز فصلي بسباق التتابع، وكان فريقنا أسرع من جميع الفرق الأخرى.",
+   "فازت صديقتي المقربة عبير بميدالية ذهبية في الوثب الطويل.",
+   "في نهاية اليوم وزعت المديرة الجوائز على الفائزات.",
+   "كنا متعبات لكن سعيدات جدًا."
+  ],
+  "gloss": {
+   "last": "الماضي / الأخير",
+   "tuesday": "الثلاثاء",
+   "was": "كان / كانت",
+   "sports": "رياضي / رياضة",
+   "day": "يوم",
+   "at": "في / عند",
+   "our": "ـنا (ملكنا)",
+   "school": "مدرسة",
+   "all": "كل / جميع",
+   "the": "أداة التعريف (الـ)",
+   "students": "طالبات / طلاب",
+   "wore": "لبسن",
+   "comfortable": "مريح",
+   "clothes": "ملابس",
+   "and": "و",
+   "blue": "أزرق",
+   "caps": "قبعات",
+   "started": "بدأ",
+   "with": "مع / بـ",
+   "a": "أداة نكرة (واحد)",
+   "short": "قصير",
+   "walk": "مشي",
+   "around": "حول",
+   "yard": "ساحة",
+   "then": "ثم",
+   "there": "هناك",
+   "were": "كانوا / كان (للجمع)",
+   "many": "كثير",
+   "races": "سباقات",
+   "games": "ألعاب",
+   "such": "مثل (such as)",
+   "as": "مثل / كـ",
+   "running": "الجري / يجري",
+   "jumping": "القفز",
+   "basketball": "كرة السلة",
+   "my": "ـي (ملكي)",
+   "class": "فصل / حصة",
+   "won": "فاز",
+   "relay": "التتابع",
+   "race": "سباق",
+   "team": "فريق",
+   "faster": "أسرع",
+   "than": "من (للمقارنة)",
+   "other": "آخر / أخرى",
+   "teams": "فرق",
+   "best": "الأفضل",
+   "friend": "صديقة",
+   "abeer": "عبير (اسم)",
+   "gold": "ذهبي",
+   "medal": "ميدالية",
+   "in": "في",
+   "long": "طويل",
+   "jump": "قفز / وثب",
+   "end": "نهاية",
+   "of": "من",
+   "principal": "مديرة المدرسة",
+   "gave": "أعطت",
+   "prizes": "جوائز",
+   "to": "إلى / لـ",
+   "winners": "الفائزات",
+   "we": "نحن",
+   "tired": "متعب",
+   "but": "لكن",
+   "very": "جدًا",
+   "happy": "سعيد"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What color were the caps?",
+    "opts": [
+     "blue",
+     "red",
+     "white"
+    ],
+    "a": "blue",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"All the students wore comfortable clothes and blue caps.\" لبسن قبعات زرقاء.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What did Abeer win?",
+    "opts": [
+     "a gold medal in the long jump",
+     "a book",
+     "the relay race alone"
+    ],
+    "a": "a gold medal in the long jump",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"My best friend, Abeer, won a gold medal in the long jump.\" فازت بميدالية ذهبية في الوثب الطويل.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The writer's class lost the relay race.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"My class won the relay race, and our team was faster than all the other teams.\" فصلها فاز بسباق التتابع.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Who gave prizes to the winners?",
+    "opts": [
+     "the principal",
+     "the students",
+     "a doctor"
+    ],
+    "a": "the principal",
+    "ev": 6,
+    "why": "الدليل في الجملة السابعة: \"At the end of the day, the principal gave prizes to the winners.\" المديرة هي من وزعت الجوائز.",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "We were tired but very ___.",
+    "a": [
+     "happy"
+    ],
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"We were tired but very happy.\" كن متعبات لكن سعيدات (happy).",
+    "rule": "استراتيجية التفاصيل الداعمة"
+   }
+  ]
+ },
+ {
+  "id": "R22",
+  "lvl": 4,
+  "title": "A Rainy Day in the North",
+  "titleAr": "يوم ماطر في الشمال",
+  "pic": "🌧️",
+  "strategy": "Predicting",
+  "strategyAr": "من العنوان توقعي كيف سيكون الجو وماذا ستفعل العائلة، ثم اقرئي لتتحققي من توقعاتكِ.",
+  "pre": "Look at the title. What do people do on a rainy day? (ماذا يفعل الناس في يوم ماطر؟)",
+  "vocab": [
+   {
+    "w": "dry",
+    "ar": "جاف"
+   },
+   {
+    "w": "cloudy",
+    "ar": "غائم"
+   },
+   {
+    "w": "heavily",
+    "ar": "بغزارة"
+   },
+   {
+    "w": "stayed",
+    "ar": "بقيت"
+   },
+   {
+    "w": "fresh",
+    "ar": "منعش"
+   },
+   {
+    "w": "smelled",
+    "ar": "فاحت رائحته"
+   }
+  ],
+  "text": [
+   "Arar is usually dry, but last week the sky became dark and cloudy.",
+   "In the afternoon, it started to rain heavily.",
+   "Hessa looked out of the window and saw water running in the streets.",
+   "Her little brother wanted to play outside, but her mother said it was too cold.",
+   "So the family stayed at home, drank hot tea, and ate warm bread.",
+   "The next morning, the air was fresh and the desert smelled wonderful.",
+   "Hessa thinks rainy days are the best days of winter."
+  ],
+  "ar": [
+   "عرعر جافة عادةً، لكن السماء أصبحت مظلمة وغائمة الأسبوع الماضي.",
+   "بعد الظهر بدأ المطر يهطل بغزارة.",
+   "نظرت حصة من النافذة ورأت الماء يجري في الشوارع.",
+   "أراد أخوها الصغير أن يلعب في الخارج، لكن أمها قالت إن الجو بارد جدًا.",
+   "لذلك بقيت العائلة في البيت، وشربت الشاي الساخن، وأكلت الخبز الدافئ.",
+   "في الصباح التالي كان الهواء منعشًا ورائحة البر رائعة.",
+   "ترى حصة أن الأيام الماطرة هي أجمل أيام الشتاء."
+  ],
+  "gloss": {
+   "arar": "عرعر",
+   "is": "يكون / تكون (للمفرد)",
+   "usually": "عادةً",
+   "dry": "جاف",
+   "but": "لكن",
+   "last": "الماضي / الأخير",
+   "week": "أسبوع",
+   "the": "أداة التعريف (الـ)",
+   "sky": "السماء",
+   "became": "أصبح",
+   "dark": "مظلم",
+   "and": "و",
+   "cloudy": "غائم",
+   "in": "في",
+   "afternoon": "بعد الظهر",
+   "it": "هو / هي (لغير العاقل)",
+   "started": "بدأ",
+   "to": "إلى / لـ",
+   "rain": "مطر / تمطر",
+   "heavily": "بغزارة",
+   "hessa": "حصة (اسم)",
+   "looked": "نظرت",
+   "out": "خارج / مدّ (holds out)",
+   "of": "من",
+   "window": "النافذة",
+   "saw": "رأت",
+   "water": "ماء / تسقي",
+   "running": "الجري / يجري",
+   "streets": "شوارع",
+   "her": "ها (لها / ملكها)",
+   "little": "صغير / قليل",
+   "brother": "أخ",
+   "wanted": "أراد",
+   "play": "يلعب",
+   "outside": "في الخارج",
+   "mother": "أم",
+   "said": "قالت",
+   "was": "كان / كانت",
+   "too": "جدًا (أكثر من اللازم)",
+   "cold": "بارد",
+   "so": "لذلك / جدًا",
+   "family": "عائلة",
+   "stayed": "بقيت",
+   "at": "في / عند",
+   "home": "البيت",
+   "drank": "شربت",
+   "hot": "حار / ساخن",
+   "tea": "شاي",
+   "ate": "أكلت",
+   "warm": "دافئ",
+   "bread": "خبز",
+   "next": "القادم / بعد ذلك / التالي",
+   "morning": "الصباح",
+   "air": "هواء",
+   "fresh": "منعش",
+   "desert": "صحراء / بر",
+   "smelled": "فاحت رائحته",
+   "wonderful": "رائع",
+   "thinks": "تعتقد",
+   "rainy": "ماطر",
+   "days": "أيام",
+   "are": "يكون / تكون (للجمع)",
+   "best": "الأفضل",
+   "winter": "الشتاء"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What was the sky like before the rain?",
+    "opts": [
+     "dark and cloudy",
+     "clear and blue",
+     "red and hot"
+    ],
+    "a": "dark and cloudy",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Arar is usually dry, but last week the sky became dark and cloudy.\" أصبحت السماء مظلمة وغائمة.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Her little brother played outside in the rain.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"Her little brother wanted to play outside, but her mother said it was too cold.\" أمه قالت إن الجو بارد جدًا، فبقيت العائلة في البيت.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What did the family drink?",
+    "opts": [
+     "hot tea",
+     "cold juice",
+     "milk"
+    ],
+    "a": "hot tea",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"So the family stayed at home, drank hot tea, and ate warm bread.\" شربوا الشاي الساخن.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How was the air the next morning?",
+    "opts": [
+     "fresh",
+     "dusty",
+     "hot"
+    ],
+    "a": "fresh",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"The next morning, the air was fresh and the desert smelled wonderful.\" كان الهواء منعشًا (fresh).",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Arar is usually ___.",
+    "a": [
+     "dry"
+    ],
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Arar is usually dry, but last week the sky became dark and cloudy.\" عرعر عادة جافة (dry).",
+    "rule": "استراتيجية التوقع"
+   }
+  ]
+ },
+ {
+  "id": "R23",
+  "lvl": 4,
+  "title": "Recipe: Date Balls",
+  "titleAr": "وصفة: كرات التمر",
+  "pic": "🍡",
+  "strategy": "Sequencing",
+  "strategyAr": "الوصفة خطوات متتابعة؛ استخدمي First وNext وThen وAfter that وFinally لترتيبها.",
+  "pre": "Can you make a snack with dates? (هل تستطيعين صنع وجبة خفيفة من التمر؟)",
+  "vocab": [
+   {
+    "w": "snack",
+    "ar": "وجبة خفيفة"
+   },
+   {
+    "w": "cup",
+    "ar": "كوب"
+   },
+   {
+    "w": "seeds",
+    "ar": "نوى"
+   },
+   {
+    "w": "mix",
+    "ar": "اخلطي"
+   },
+   {
+    "w": "bowl",
+    "ar": "وعاء"
+   },
+   {
+    "w": "roll",
+    "ar": "دحرجي"
+   }
+  ],
+  "text": [
+   "Date balls are a healthy and easy snack.",
+   "You will need one cup of soft dates, half a cup of oats, two spoons of tahini, and some coconut.",
+   "First, remove the seeds from the dates.",
+   "Next, mix the dates, oats, and tahini in a bowl.",
+   "Then, make small balls with your hands.",
+   "After that, roll each ball in the coconut.",
+   "Finally, put them in the fridge for one hour.",
+   "They are sweeter than candy and much better for you.",
+   "You can share them with your family at coffee time."
+  ],
+  "ar": [
+   "كرات التمر وجبة خفيفة صحية وسهلة.",
+   "ستحتاجين إلى كوب من التمر الطري، ونصف كوب من الشوفان، وملعقتين من الطحينة، وقليل من جوز الهند.",
+   "أولًا، أزيلي النوى من التمر.",
+   "بعد ذلك، اخلطي التمر والشوفان والطحينة في وعاء.",
+   "ثم شكّلي كرات صغيرة بيديكِ.",
+   "بعد ذلك، دحرجي كل كرة في جوز الهند.",
+   "أخيرًا، ضعيها في الثلاجة لمدة ساعة.",
+   "إنها أحلى من الحلوى وأفضل لكِ بكثير.",
+   "يمكنكِ مشاركتها مع عائلتكِ في وقت القهوة."
+  ],
+  "gloss": {
+   "date": "تمر",
+   "balls": "كرات",
+   "are": "يكون / تكون (للجمع)",
+   "a": "أداة نكرة (واحد)",
+   "healthy": "صحي",
+   "and": "و",
+   "easy": "سهل",
+   "snack": "وجبة خفيفة",
+   "you": "أنتِ",
+   "will": "سوف",
+   "need": "تحتاج / حاجة",
+   "one": "واحد",
+   "cup": "كوب / فنجان",
+   "of": "من",
+   "soft": "طري",
+   "dates": "تمر",
+   "half": "نصف",
+   "oats": "شوفان",
+   "two": "اثنان",
+   "spoons": "ملاعق",
+   "tahini": "طحينة",
+   "some": "بعض",
+   "coconut": "جوز الهند",
+   "first": "أول / أولًا",
+   "remove": "أزيلي",
+   "the": "أداة التعريف (الـ)",
+   "seeds": "نوى / بذور",
+   "from": "من",
+   "next": "القادم / بعد ذلك / التالي",
+   "mix": "اخلطي",
+   "in": "في",
+   "bowl": "وعاء",
+   "then": "ثم",
+   "make": "تصنع",
+   "small": "صغير",
+   "with": "مع / بـ",
+   "your": "ـكِ (ملككِ)",
+   "hands": "أيدي",
+   "after": "بعد",
+   "that": "أن / الذي / ذلك",
+   "roll": "دحرجي",
+   "each": "كل",
+   "ball": "كرة",
+   "finally": "أخيرًا",
+   "put": "ضعي / وضعنا",
+   "them": "هم / ها (ضمير مفعول)",
+   "fridge": "ثلاجة",
+   "for": "لـ / من أجل / لمدة",
+   "hour": "ساعة",
+   "they": "هم / هن",
+   "sweeter": "أحلى",
+   "than": "من (للمقارنة)",
+   "candy": "حلوى",
+   "much": "بكثير",
+   "better": "أفضل",
+   "can": "يستطيع",
+   "share": "تشاركين",
+   "family": "عائلة",
+   "at": "في / عند",
+   "coffee": "قهوة",
+   "time": "وقت / مرة"
+  },
+  "qs": [
+   {
+    "type": "order",
+    "skill": "reading",
+    "q": "Put the words in order to make the first step. (رتّبي الكلمات لتكوين الخطوة الأولى)",
+    "a": [
+     "First,",
+     "remove",
+     "the",
+     "seeds",
+     "from",
+     "the",
+     "dates."
+    ],
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"First, remove the seeds from the dates.\" الخطوة الأولى في الوصفة هي إزالة النوى.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What do you do after mixing?",
+    "opts": [
+     "Make small balls.",
+     "Remove the seeds.",
+     "Eat them."
+    ],
+    "a": "Make small balls.",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"Then, make small balls with your hands.\" بعد الخلط تأتي Then وتشكيل الكرات.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How long do you put them in the fridge?",
+    "opts": [
+     "one hour",
+     "ten minutes",
+     "one day"
+    ],
+    "a": "one hour",
+    "ev": 6,
+    "why": "الدليل في الجملة السابعة: \"Finally, put them in the fridge for one hour.\" توضع في الثلاجة لمدة ساعة.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Date balls are sweeter than candy.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"They are sweeter than candy and much better for you.\" إنها أحلى من الحلوى.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Roll each ball in the ___.",
+    "a": [
+     "coconut"
+    ],
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"After that, roll each ball in the coconut.\" تُدحرج الكرات في جوز الهند (coconut).",
+    "rule": "استراتيجية ترتيب الأحداث"
+   }
+  ]
+ },
+ {
+  "id": "R24",
+  "lvl": 4,
+  "title": "The Saudi Coffee Tradition",
+  "titleAr": "تقاليد القهوة السعودية",
+  "pic": "🫖",
+  "strategy": "Making Inferences",
+  "strategyAr": "فكّري في معنى العادات المذكورة (تقديم القهوة للضيوف) واستنتجي ماذا تعني للسعوديين.",
+  "pre": "How does your family welcome guests? (كيف ترحب عائلتكِ بالضيوف؟)",
+  "vocab": [
+   {
+    "w": "symbol",
+    "ar": "رمز"
+   },
+   {
+    "w": "guests",
+    "ar": "ضيوف"
+   },
+   {
+    "w": "host",
+    "ar": "المضيف"
+   },
+   {
+    "w": "serves",
+    "ar": "يقدّم"
+   },
+   {
+    "w": "pours",
+    "ar": "يصب"
+   },
+   {
+    "w": "customs",
+    "ar": "عادات"
+   }
+  ],
+  "text": [
+   "In Saudi Arabia, coffee is more than a drink; it is a symbol of welcome.",
+   "When guests arrive, the host serves Saudi coffee in small cups called finjan.",
+   "The coffee is usually served with dates.",
+   "My grandfather always holds the coffee pot, the dallah, in his left hand and the cups in his right hand.",
+   "He pours a little coffee in each cup.",
+   "If a guest wants more, she holds out her cup again.",
+   "When she has had enough, she shakes the cup.",
+   "My grandfather taught me these customs, and next Eid I will serve coffee to our guests."
+  ],
+  "ar": [
+   "في المملكة العربية السعودية القهوة أكثر من مشروب؛ إنها رمز للترحيب.",
+   "عندما يصل الضيوف يقدم المضيف القهوة السعودية في فناجين صغيرة.",
+   "تُقدَّم القهوة عادة مع التمر.",
+   "يمسك جدي دائمًا الدلة بيده اليسرى والفناجين بيده اليمنى.",
+   "يصب قليلًا من القهوة في كل فنجان.",
+   "إذا أرادت الضيفة المزيد مدّت فنجانها مرة أخرى.",
+   "وعندما تكتفي تهز الفنجان.",
+   "علمني جدي هذه العادات، وفي العيد القادم سأقدم القهوة لضيوفنا."
+  ],
+  "gloss": {
+   "in": "في",
+   "saudi": "سعودي",
+   "arabia": "العربية (المملكة العربية السعودية)",
+   "coffee": "قهوة",
+   "is": "يكون / تكون (للمفرد)",
+   "more": "أكثر / المزيد",
+   "than": "من (للمقارنة)",
+   "a": "أداة نكرة (واحد)",
+   "drink": "مشروب / يشرب",
+   "it": "هو / هي (لغير العاقل)",
+   "symbol": "رمز",
+   "of": "من",
+   "welcome": "ترحيب / استقبال",
+   "when": "عندما",
+   "guests": "ضيوف",
+   "arrive": "يصل",
+   "the": "أداة التعريف (الـ)",
+   "host": "المضيف",
+   "serves": "يقدّم",
+   "small": "صغير",
+   "cups": "فناجين",
+   "called": "يُسمى",
+   "finjan": "فنجان",
+   "usually": "عادةً",
+   "served": "تُقدَّم",
+   "with": "مع / بـ",
+   "dates": "تمر",
+   "my": "ـي (ملكي)",
+   "grandfather": "جد",
+   "always": "دائمًا",
+   "holds": "يمسك / تمدّ",
+   "pot": "إبريق / دلة",
+   "dallah": "الدلة",
+   "his": "ـه (ملكه)",
+   "left": "اليسرى",
+   "hand": "يد",
+   "and": "و",
+   "right": "اليمنى",
+   "he": "هو",
+   "pours": "يصب",
+   "little": "صغير / قليل",
+   "each": "كل",
+   "cup": "كوب / فنجان",
+   "if": "إذا",
+   "guest": "ضيفة",
+   "wants": "تريد",
+   "she": "هي",
+   "out": "خارج / مدّ (holds out)",
+   "her": "ها (لها / ملكها)",
+   "again": "مرة أخرى",
+   "has": "لديه / لديها",
+   "had": "كان لديه / فعل مساعد",
+   "enough": "كافٍ / كفاية",
+   "shakes": "تهز",
+   "taught": "علّم",
+   "me": "لي / ني",
+   "these": "هذه",
+   "customs": "عادات",
+   "next": "القادم / بعد ذلك / التالي",
+   "eid": "العيد",
+   "i": "أنا",
+   "will": "سوف",
+   "serve": "أقدّم",
+   "to": "إلى / لـ",
+   "our": "ـنا (ملكنا)"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What can we understand about Saudi coffee?",
+    "opts": [
+     "It shows welcome and respect to guests.",
+     "People drink it only alone.",
+     "It is a new drink."
+    ],
+    "a": "It shows welcome and respect to guests.",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"In Saudi Arabia, coffee is more than a drink; it is a symbol of welcome.\" القهوة رمز للترحيب، فنستنتج أنها تعبّر عن إكرام الضيف.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is a finjan?",
+    "opts": [
+     "a small coffee cup",
+     "a coffee pot",
+     "a plate of dates"
+    ],
+    "a": "a small coffee cup",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"When guests arrive, the host serves Saudi coffee in small cups called finjan.\" الفنجان هو الكوب الصغير للقهوة.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The grandfather fills each cup to the top.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"He pours a little coffee in each cup.\" يصب قليلًا من القهوة فقط في كل فنجان.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How does a guest show she does not want more coffee?",
+    "opts": [
+     "She shakes the cup.",
+     "She holds out her cup.",
+     "She leaves the room."
+    ],
+    "a": "She shakes the cup.",
+    "ev": 6,
+    "why": "الدليل في الجملة السابعة: \"When she has had enough, she shakes the cup.\" هز الفنجان يعني الاكتفاء.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Next Eid I will ___ coffee to our guests.",
+    "a": [
+     "serve"
+    ],
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"My grandfather taught me these customs, and next Eid I will serve coffee to our guests.\" ستقدّم (serve) القهوة للضيوف.",
+    "rule": "استراتيجية الاستنتاج"
+   }
+  ]
+ },
+ {
+  "id": "R25",
+  "lvl": 5,
+  "title": "A Visit to the National Museum",
+  "titleAr": "زيارة إلى المتحف الوطني",
+  "pic": "🏛️",
+  "strategy": "Scanning",
+  "strategyAr": "حين يُطرح سؤال عن رقم أو سعر أو مدة، ابحثي مباشرة عن الأرقام في النص.",
+  "pre": "Have you ever visited a museum? What did you see? (هل زرتِ متحفًا من قبل؟)",
+  "vocab": [
+   {
+    "w": "organized",
+    "ar": "نظّمت"
+   },
+   {
+    "w": "museum",
+    "ar": "متحف"
+   },
+   {
+    "w": "halls",
+    "ar": "قاعات"
+   },
+   {
+    "w": "ancient",
+    "ar": "قديمة"
+   },
+   {
+    "w": "guide",
+    "ar": "مرشدة"
+   },
+   {
+    "w": "journey",
+    "ar": "رحلة"
+   }
+  ],
+  "text": [
+   "Last month, our school organized a trip to the National Museum in Riyadh.",
+   "We flew from Arar to Riyadh early in the morning, and the flight took less than two hours.",
+   "The museum is very large, and it has eight main halls.",
+   "Each hall tells a part of the story of the Arabian Peninsula, from ancient times to the present.",
+   "My favorite hall showed old tools, coins, and clothes from different regions.",
+   "Our guide explained everything in simple Arabic and English, so we understood a lot.",
+   "I also bought a small notebook from the museum shop for twenty riyals.",
+   "On the way back, my friends and I talked about what we had seen.",
+   "It was one of the best days of the year, and I hope to visit again soon."
+  ],
+  "ar": [
+   "في الشهر الماضي نظمت مدرستنا رحلة إلى المتحف الوطني في الرياض.",
+   "سافرنا بالطائرة من عرعر إلى الرياض في الصباح الباكر، واستغرقت الرحلة أقل من ساعتين.",
+   "المتحف كبير جدًا، وفيه ثماني قاعات رئيسة.",
+   "كل قاعة تروي جزءًا من قصة الجزيرة العربية من العصور القديمة حتى الحاضر.",
+   "قاعتي المفضلة عرضت أدوات وعملات وملابس قديمة من مناطق مختلفة.",
+   "شرحت لنا المرشدة كل شيء بالعربية والإنجليزية البسيطة، ففهمنا الكثير.",
+   "واشتريت أيضًا دفترًا صغيرًا من متجر المتحف بعشرين ريالًا.",
+   "في طريق العودة تحدثت أنا وصديقاتي عما رأيناه.",
+   "كان من أجمل أيام السنة، وأتمنى أن أزوره مرة أخرى قريبًا."
+  ],
+  "gloss": {
+   "last": "الماضي / الأخير",
+   "month": "شهر",
+   "our": "ـنا (ملكنا)",
+   "school": "مدرسة",
+   "organized": "نظمت",
+   "a": "أداة نكرة (واحد)",
+   "trip": "رحلة",
+   "to": "إلى / لـ",
+   "the": "أداة التعريف (الـ)",
+   "national": "الوطني",
+   "museum": "متحف",
+   "in": "في",
+   "riyadh": "الرياض",
+   "we": "نحن",
+   "flew": "سافرنا بالطائرة",
+   "from": "من",
+   "arar": "عرعر",
+   "early": "مبكرًا",
+   "morning": "الصباح",
+   "and": "و",
+   "flight": "رحلة جوية",
+   "took": "استغرقت / التقطت",
+   "less": "أقل",
+   "than": "من (للمقارنة)",
+   "two": "اثنان",
+   "hours": "ساعات",
+   "is": "يكون / تكون (للمفرد)",
+   "very": "جدًا",
+   "large": "كبير",
+   "it": "هو / هي (لغير العاقل)",
+   "has": "لديه / لديها",
+   "eight": "ثمانية",
+   "main": "رئيس",
+   "halls": "قاعات",
+   "each": "كل",
+   "hall": "قاعة",
+   "tells": "تحكي / تروي",
+   "part": "جزء",
+   "of": "من",
+   "story": "قصة",
+   "arabian": "العربية",
+   "peninsula": "شبه الجزيرة",
+   "ancient": "قديم جدًا",
+   "times": "عصور / أوقات",
+   "present": "الحاضر",
+   "my": "ـي (ملكي)",
+   "favorite": "مفضل",
+   "showed": "عرضت",
+   "old": "قديم / عمر",
+   "tools": "أدوات",
+   "coins": "عملات معدنية",
+   "clothes": "ملابس",
+   "different": "مختلف",
+   "regions": "مناطق",
+   "guide": "مرشدة",
+   "explained": "شرحت",
+   "everything": "كل شيء",
+   "simple": "بسيط",
+   "arabic": "اللغة العربية",
+   "english": "اللغة الإنجليزية",
+   "so": "لذلك / جدًا",
+   "understood": "فهمت",
+   "lot": "الكثير (a lot)",
+   "i": "أنا",
+   "also": "أيضًا",
+   "bought": "اشتريت",
+   "small": "صغير",
+   "notebook": "دفتر",
+   "shop": "متجر",
+   "for": "لـ / من أجل / لمدة",
+   "twenty": "عشرون",
+   "riyals": "ريالات",
+   "on": "في / على",
+   "way": "طريق",
+   "back": "العودة / الخلف",
+   "friends": "صديقات",
+   "talked": "تحدثنا",
+   "about": "عن / حوالي",
+   "what": "ما / ماذا",
+   "had": "كان لديه / فعل مساعد",
+   "seen": "رأينا",
+   "was": "كان / كانت",
+   "one": "واحد",
+   "best": "الأفضل",
+   "days": "أيام",
+   "year": "سنة",
+   "hope": "أتمنى",
+   "visit": "يزور",
+   "again": "مرة أخرى",
+   "soon": "قريبًا"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How many main halls does the museum have?",
+    "opts": [
+     "eight",
+     "six",
+     "ten"
+    ],
+    "a": "eight",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"The museum is very large, and it has eight main halls.\" في المتحف ثماني قاعات رئيسة.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How long was the flight?",
+    "opts": [
+     "less than two hours",
+     "about five hours",
+     "eleven hours"
+    ],
+    "a": "less than two hours",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"We flew from Arar to Riyadh early in the morning, and the flight took less than two hours.\" استغرقت الرحلة أقل من ساعتين.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How much was the notebook?",
+    "opts": [
+     "twenty riyals",
+     "ten riyals",
+     "fifty riyals"
+    ],
+    "a": "twenty riyals",
+    "ev": 6,
+    "why": "الدليل في الجملة السابعة: \"I also bought a small notebook from the museum shop for twenty riyals.\" اشترت الدفتر بعشرين ريالًا.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The guide explained everything only in Arabic.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"Our guide explained everything in simple Arabic and English, so we understood a lot.\" شرحت بالعربية والإنجليزية معًا.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "My favorite hall showed old tools, coins, and ___ from different regions.",
+    "a": [
+     "clothes"
+    ],
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"My favorite hall showed old tools, coins, and clothes from different regions.\" عرضت القاعة ملابس (clothes) قديمة.",
+    "rule": "استراتيجية البحث عن معلومة محددة"
+   }
+  ]
+ },
+ {
+  "id": "R26",
+  "lvl": 5,
+  "title": "Planting Trees for the Future",
+  "titleAr": "نزرع الأشجار من أجل المستقبل",
+  "pic": "🌳",
+  "strategy": "Main Idea",
+  "strategyAr": "اقرئي الفقرة كاملة ثم لخصيها في جملة واحدة؛ هذه الجملة هي الفكرة الرئيسة.",
+  "pre": "Why are trees important for our country? (لماذا الأشجار مهمة لبلدنا؟)",
+  "vocab": [
+   {
+    "w": "plant",
+    "ar": "يزرع"
+   },
+   {
+    "w": "billion",
+    "ar": "مليار"
+   },
+   {
+    "w": "initiative",
+    "ar": "مبادرة"
+   },
+   {
+    "w": "shade",
+    "ar": "ظل"
+   },
+   {
+    "w": "local",
+    "ar": "محلية"
+   },
+   {
+    "w": "greener",
+    "ar": "أكثر اخضرارًا"
+   }
+  ],
+  "text": [
+   "Saudi Arabia has a big plan to plant ten billion trees in the coming years.",
+   "This plan is called the Saudi Green Initiative.",
+   "Trees are important because they give us shade, clean the air, and stop the sand from moving.",
+   "They also make cities cooler in the hot summer.",
+   "Last week, the students at our school joined the plan.",
+   "Each class planted three small trees in the school garden.",
+   "We chose local trees, such as the sidr tree, because they need little water.",
+   "Every morning, a different group of girls will water the trees and check them.",
+   "In a few years, our school will be greener and more beautiful."
+  ],
+  "ar": [
+   "لدى المملكة العربية السعودية خطة كبيرة لزراعة عشرة مليارات شجرة في السنوات القادمة.",
+   "تُسمى هذه الخطة مبادرة السعودية الخضراء.",
+   "الأشجار مهمة لأنها تمنحنا الظل وتنظف الهواء وتمنع الرمال من الزحف.",
+   "كما أنها تجعل المدن أبرد في الصيف الحار.",
+   "في الأسبوع الماضي شاركت طالبات مدرستنا في الخطة.",
+   "زرع كل فصل ثلاث شجيرات صغيرة في حديقة المدرسة.",
+   "اخترنا أشجارًا محلية مثل شجرة السدر لأنها تحتاج إلى قليل من الماء.",
+   "كل صباح ستسقي مجموعة مختلفة من الطالبات الأشجار وتتفقدها.",
+   "بعد سنوات قليلة ستصبح مدرستنا أكثر اخضرارًا وجمالًا."
+  ],
+  "gloss": {
+   "saudi": "سعودي",
+   "arabia": "العربية (المملكة العربية السعودية)",
+   "has": "لديه / لديها",
+   "a": "أداة نكرة (واحد)",
+   "big": "كبير",
+   "plan": "خطة",
+   "to": "إلى / لـ",
+   "plant": "يزرع",
+   "ten": "عشرة",
+   "billion": "مليار",
+   "trees": "أشجار",
+   "in": "في",
+   "the": "أداة التعريف (الـ)",
+   "coming": "القادمة",
+   "years": "سنوات",
+   "this": "هذا / هذه",
+   "is": "يكون / تكون (للمفرد)",
+   "called": "يُسمى",
+   "green": "أخضر",
+   "initiative": "مبادرة",
+   "are": "يكون / تكون (للجمع)",
+   "important": "مهم",
+   "because": "لأن",
+   "they": "هم / هن",
+   "give": "تعطي / give up: تستسلم",
+   "us": "نا (لنا)",
+   "shade": "ظل",
+   "clean": "نظيف / ينظف",
+   "air": "هواء",
+   "and": "و",
+   "stop": "تمنع / توقف",
+   "sand": "الرمل",
+   "from": "من",
+   "moving": "التحرك / الزحف",
+   "also": "أيضًا",
+   "make": "تصنع",
+   "cities": "مدن",
+   "cooler": "أبرد",
+   "hot": "حار / ساخن",
+   "summer": "الصيف",
+   "last": "الماضي / الأخير",
+   "week": "أسبوع",
+   "students": "طالبات / طلاب",
+   "at": "في / عند",
+   "our": "ـنا (ملكنا)",
+   "school": "مدرسة",
+   "joined": "انضمت / شاركت",
+   "each": "كل",
+   "class": "فصل / حصة",
+   "planted": "زرع",
+   "three": "ثلاثة",
+   "small": "صغير",
+   "garden": "حديقة",
+   "we": "نحن",
+   "chose": "اخترنا",
+   "local": "محلي",
+   "such": "مثل (such as)",
+   "as": "مثل / كـ",
+   "sidr": "السدر",
+   "tree": "شجرة",
+   "need": "تحتاج / حاجة",
+   "little": "صغير / قليل",
+   "water": "ماء / تسقي",
+   "every": "كل",
+   "morning": "الصباح",
+   "different": "مختلف",
+   "group": "مجموعة",
+   "of": "من",
+   "girls": "فتيات",
+   "will": "سوف",
+   "check": "تتفقد / تصحح",
+   "them": "هم / ها (ضمير مفعول)",
+   "few": "قليل / بضعة",
+   "be": "يكون",
+   "greener": "أكثر اخضرارًا",
+   "more": "أكثر / المزيد",
+   "beautiful": "جميل"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What is the main idea of the text?",
+    "opts": [
+     "Planting trees helps our country and our school.",
+     "Trees need a lot of water.",
+     "Summer in Saudi Arabia is hot."
+    ],
+    "a": "Planting trees helps our country and our school.",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Saudi Arabia has a big plan to plant ten billion trees in the coming years.\" النص يبدأ بخطة زراعة الأشجار ثم يشرح فوائدها ومشاركة المدرسة فيها.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How many trees does the plan want to plant?",
+    "opts": [
+     "ten billion",
+     "ten million",
+     "one thousand"
+    ],
+    "a": "ten billion",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Saudi Arabia has a big plan to plant ten billion trees in the coming years.\" الخطة لزراعة عشرة مليارات شجرة.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Why did they choose the sidr tree?",
+    "opts": [
+     "It needs little water.",
+     "It is very tall.",
+     "It has red flowers."
+    ],
+    "a": "It needs little water.",
+    "ev": 6,
+    "why": "الدليل في الجملة السابعة: \"We chose local trees, such as the sidr tree, because they need little water.\" اخترنها لأنها تحتاج إلى قليل من الماء.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Each class planted five trees.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"Each class planted three small trees in the school garden.\" كل فصل زرع ثلاث أشجار وليس خمسًا.",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Trees make cities ___ in the hot summer.",
+    "a": [
+     "cooler"
+    ],
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"They also make cities cooler in the hot summer.\" الأشجار تجعل المدن أبرد (cooler).",
+    "rule": "استراتيجية الفكرة الرئيسة"
+   }
+  ]
+ },
+ {
+  "id": "R27",
+  "lvl": 5,
+  "title": "Shahad's Story",
+  "titleAr": "قصة شهد",
+  "pic": "🗣️",
+  "strategy": "Making Inferences",
+  "strategyAr": "قارني حال شهد في بداية القصة ونهايتها، واستنتجي كيف تغيرت مشاعرها وثقتها بنفسها.",
+  "pre": "Do you feel shy when you speak English? (هل تشعرين بالخجل عند التحدث بالإنجليزية؟)",
+  "vocab": [
+   {
+    "w": "shy",
+    "ar": "خجولة"
+   },
+   {
+    "w": "afraid",
+    "ar": "خائفة"
+   },
+   {
+    "w": "repeat",
+    "ar": "تكرر"
+   },
+   {
+    "w": "aloud",
+    "ar": "بصوت عالٍ"
+   },
+   {
+    "w": "raised",
+    "ar": "رفعت"
+   },
+   {
+    "w": "difference",
+    "ar": "فرق"
+   }
+  ],
+  "text": [
+   "When Shahad started secondary school, she was shy in English class.",
+   "She understood some words, but she was afraid to speak because she did not want to make mistakes.",
+   "One day, her teacher gave her a small notebook and said, \"Write five new words every day.\"",
+   "Shahad began to listen to short English videos and repeat the sentences aloud in her room.",
+   "Every week, she read a short story and wrote the new words in her notebook.",
+   "After a few months, she raised her hand in class for the first time and answered a question correctly.",
+   "Her classmates clapped, and her teacher smiled.",
+   "Now Shahad helps her younger sister with English homework.",
+   "She says that small steps every day make a big difference."
+  ],
+  "ar": [
+   "عندما بدأت شهد المرحلة الثانوية كانت خجولة في حصة الإنجليزية.",
+   "كانت تفهم بعض الكلمات، لكنها كانت تخاف من التحدث لأنها لم ترغب في الوقوع في الأخطاء.",
+   "في أحد الأيام أعطتها معلمتها دفترًا صغيرًا وقالت: \"اكتبي خمس كلمات جديدة كل يوم.\"",
+   "بدأت شهد تستمع إلى مقاطع إنجليزية قصيرة وتكرر الجمل بصوت عالٍ في غرفتها.",
+   "كل أسبوع كانت تقرأ قصة قصيرة وتكتب الكلمات الجديدة في دفترها.",
+   "بعد بضعة أشهر رفعت يدها في الحصة لأول مرة وأجابت عن سؤال إجابة صحيحة.",
+   "صفقت زميلاتها، وابتسمت معلمتها.",
+   "الآن تساعد شهد أختها الصغرى في واجب الإنجليزية.",
+   "تقول إن الخطوات الصغيرة كل يوم تصنع فرقًا كبيرًا."
+  ],
+  "gloss": {
+   "when": "عندما",
+   "shahad": "شهد (اسم)",
+   "started": "بدأ",
+   "secondary": "ثانوية",
+   "school": "مدرسة",
+   "she": "هي",
+   "was": "كان / كانت",
+   "shy": "خجولة",
+   "in": "في",
+   "english": "اللغة الإنجليزية",
+   "class": "فصل / حصة",
+   "understood": "فهمت",
+   "some": "بعض",
+   "words": "كلمات",
+   "but": "لكن",
+   "afraid": "خائفة",
+   "to": "إلى / لـ",
+   "speak": "تتحدث",
+   "because": "لأن",
+   "did": "فعلت (فعل مساعد للماضي)",
+   "not": "لا / ليس",
+   "want": "ترغب",
+   "make": "تصنع",
+   "mistakes": "أخطاء",
+   "one": "واحد",
+   "day": "يوم",
+   "her": "ها (لها / ملكها)",
+   "teacher": "معلمة",
+   "gave": "أعطت",
+   "a": "أداة نكرة (واحد)",
+   "small": "صغير",
+   "notebook": "دفتر",
+   "and": "و",
+   "said": "قالت",
+   "write": "تكتب",
+   "five": "خمسة",
+   "new": "جديد",
+   "every": "كل",
+   "began": "بدأت",
+   "listen": "تستمع",
+   "short": "قصير",
+   "videos": "مقاطع فيديو",
+   "repeat": "تكرر",
+   "the": "أداة التعريف (الـ)",
+   "sentences": "جمل",
+   "aloud": "بصوت عالٍ",
+   "room": "غرفة",
+   "week": "أسبوع",
+   "read": "يقرأ / قرأت",
+   "story": "قصة",
+   "wrote": "كتبت",
+   "after": "بعد",
+   "few": "قليل / بضعة",
+   "months": "أشهر",
+   "raised": "رفعت",
+   "hand": "يد",
+   "for": "لـ / من أجل / لمدة",
+   "first": "أول / أولًا",
+   "time": "وقت / مرة",
+   "answered": "أجابت",
+   "question": "سؤال",
+   "correctly": "بشكل صحيح",
+   "classmates": "زميلات الفصل",
+   "clapped": "صفقت",
+   "smiled": "ابتسمت",
+   "now": "الآن",
+   "helps": "يساعد / تساعد",
+   "younger": "الأصغر",
+   "sister": "أخت",
+   "with": "مع / بـ",
+   "homework": "الواجب المنزلي",
+   "says": "تقول",
+   "that": "أن / الذي / ذلك",
+   "steps": "خطوات",
+   "big": "كبير",
+   "difference": "فرق"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How did Shahad feel at the beginning?",
+    "opts": [
+     "nervous about speaking",
+     "very confident",
+     "angry with her teacher"
+    ],
+    "a": "nervous about speaking",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"She understood some words, but she was afraid to speak because she did not want to make mistakes.\" كانت تخاف من التحدث خوفًا من الأخطاء، فنستنتج أنها كانت متوترة.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What can we guess about Shahad now?",
+    "opts": [
+     "She is more confident in English.",
+     "She stopped studying English.",
+     "She is still afraid to speak."
+    ],
+    "a": "She is more confident in English.",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"After a few months, she raised her hand in class for the first time and answered a question correctly.\" رفعها يدها وإجابتها الصحيحة لأول مرة يدلان على زيادة ثقتها.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What did the teacher give Shahad?",
+    "opts": [
+     "a small notebook",
+     "a phone",
+     "a storybook"
+    ],
+    "a": "a small notebook",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"One day, her teacher gave her a small notebook and said, \"Write five new words every day.\"\" أعطتها المعلمة دفترًا صغيرًا.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Shahad helps her older brother with homework.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"Now Shahad helps her younger sister with English homework.\" هي تساعد أختها الصغرى وليس أخاها الأكبر.",
+    "rule": "استراتيجية الاستنتاج"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "Small steps every day make a big ___.",
+    "a": [
+     "difference"
+    ],
+    "ev": 8,
+    "why": "الدليل في الجملة التاسعة: \"She says that small steps every day make a big difference.\" الخطوات الصغيرة تصنع فرقًا (difference) كبيرًا.",
+    "rule": "استراتيجية الاستنتاج"
+   }
+  ]
+ },
+ {
+  "id": "R28",
+  "lvl": 5,
+  "title": "Healthy Sleep for Students",
+  "titleAr": "النوم الصحي للطالبات",
+  "pic": "😴",
+  "strategy": "Context Clues",
+  "strategyAr": "إذا قابلتِ كلمة صعبة مثل essential أو drowsy فابحثي في الجملة نفسها عن سبب أو نتيجة توضح معناها.",
+  "pre": "How many hours do you sleep every night? (كم ساعة تنامين كل ليلة؟)",
+  "vocab": [
+   {
+    "w": "teenagers",
+    "ar": "المراهقون"
+   },
+   {
+    "w": "brain",
+    "ar": "الدماغ"
+   },
+   {
+    "w": "essential",
+    "ar": "ضروري"
+   },
+   {
+    "w": "drowsy",
+    "ar": "نعسانة"
+   },
+   {
+    "w": "focus",
+    "ar": "تركز"
+   },
+   {
+    "w": "relax",
+    "ar": "تسترخي"
+   }
+  ],
+  "text": [
+   "Many teenagers stay up late at night using their phones.",
+   "However, doctors say that students need eight to ten hours of sleep every night.",
+   "Sleep helps the brain store new information, so it is essential for learning.",
+   "When students do not get enough sleep, they feel drowsy in class and cannot focus on their lessons.",
+   "They may also feel angry or sad more easily.",
+   "To sleep better, put your phone away one hour before bed.",
+   "Try to go to bed and wake up at the same time every day, even at the weekend.",
+   "A warm drink, like milk, can also help you relax.",
+   "If you follow these tips, you will feel more active and get better grades."
+  ],
+  "ar": [
+   "يسهر كثير من المراهقين ليلًا وهم يستخدمون هواتفهم.",
+   "لكن الأطباء يقولون إن الطلاب يحتاجون من ثماني إلى عشر ساعات نوم كل ليلة.",
+   "النوم يساعد الدماغ على حفظ المعلومات الجديدة، لذا فهو ضروري للتعلم.",
+   "عندما لا ينال الطلاب قسطًا كافيًا من النوم يشعرون بالنعاس في الحصة ولا يستطيعون التركيز في دروسهم.",
+   "وقد يشعرون أيضًا بالغضب أو الحزن بسهولة أكبر.",
+   "لتنامي أفضل، أبعدي هاتفكِ قبل النوم بساعة.",
+   "حاولي أن تنامي وتستيقظي في الوقت نفسه كل يوم، حتى في عطلة نهاية الأسبوع.",
+   "المشروب الدافئ مثل الحليب يساعدكِ أيضًا على الاسترخاء.",
+   "إذا اتبعتِ هذه النصائح فستشعرين بنشاط أكبر وتحصلين على درجات أفضل."
+  ],
+  "gloss": {
+   "many": "كثير",
+   "teenagers": "المراهقون",
+   "stay": "يبقى / stay up: يسهر",
+   "up": "(مع wake: تستيقظ)",
+   "late": "متأخرًا",
+   "at": "في / عند",
+   "night": "الليل / ليلة",
+   "using": "يستخدمون",
+   "their": "ـهم (ملكهم)",
+   "phones": "هواتف",
+   "however": "ومع ذلك / لكن",
+   "doctors": "الأطباء",
+   "say": "يقول",
+   "that": "أن / الذي / ذلك",
+   "students": "طالبات / طلاب",
+   "need": "تحتاج / حاجة",
+   "eight": "ثمانية",
+   "to": "إلى / لـ",
+   "ten": "عشرة",
+   "hours": "ساعات",
+   "of": "من",
+   "sleep": "النوم / تنام",
+   "every": "كل",
+   "helps": "يساعد / تساعد",
+   "the": "أداة التعريف (الـ)",
+   "brain": "الدماغ",
+   "store": "يخزن / يحفظ",
+   "new": "جديد",
+   "information": "معلومات",
+   "so": "لذلك / جدًا",
+   "it": "هو / هي (لغير العاقل)",
+   "is": "يكون / تكون (للمفرد)",
+   "essential": "ضروري",
+   "for": "لـ / من أجل / لمدة",
+   "learning": "التعلم",
+   "when": "عندما",
+   "do": "تفعل (فعل مساعد)",
+   "not": "لا / ليس",
+   "get": "يحصل على",
+   "enough": "كافٍ / كفاية",
+   "they": "هم / هن",
+   "feel": "يشعر",
+   "drowsy": "نعسان",
+   "in": "في",
+   "class": "فصل / حصة",
+   "and": "و",
+   "cannot": "لا يستطيع",
+   "focus": "يركز",
+   "on": "في / على",
+   "lessons": "دروس",
+   "may": "قد / ربما",
+   "also": "أيضًا",
+   "angry": "غاضب",
+   "or": "أو",
+   "sad": "حزين",
+   "more": "أكثر / المزيد",
+   "easily": "بسهولة",
+   "better": "أفضل",
+   "put": "ضعي / وضعنا",
+   "your": "ـكِ (ملككِ)",
+   "phone": "هاتف",
+   "away": "بعيدًا",
+   "one": "واحد",
+   "hour": "ساعة",
+   "before": "قبل",
+   "bed": "سرير / النوم",
+   "try": "حاولي",
+   "go": "نذهب",
+   "wake": "يستيقظ",
+   "same": "نفس",
+   "time": "وقت / مرة",
+   "day": "يوم",
+   "even": "حتى",
+   "weekend": "عطلة نهاية الأسبوع",
+   "a": "أداة نكرة (واحد)",
+   "warm": "دافئ",
+   "drink": "مشروب / يشرب",
+   "like": "أحب / مثل",
+   "milk": "حليب",
+   "can": "يستطيع",
+   "help": "يساعد",
+   "you": "أنتِ",
+   "relax": "تسترخي",
+   "if": "إذا",
+   "follow": "تتبعين",
+   "these": "هذه",
+   "tips": "نصائح",
+   "will": "سوف",
+   "active": "نشيط",
+   "grades": "درجات"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "In sentence 3, \"essential\" means:",
+    "opts": [
+     "very important",
+     "not useful",
+     "very easy"
+    ],
+    "a": "very important",
+    "ev": 2,
+    "why": "الدليل في الجملة الثالثة: \"Sleep helps the brain store new information, so it is essential for learning.\" النوم يساعد الدماغ على حفظ المعلومات، فهو مهم جدًا للتعلم.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "\"Drowsy\" means:",
+    "opts": [
+     "sleepy",
+     "hungry",
+     "excited"
+    ],
+    "a": "sleepy",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"When students do not get enough sleep, they feel drowsy in class and cannot focus on their lessons.\" من لا ينام جيدًا لا يستطيع التركيز، فـ drowsy تعني نعسان.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "How many hours of sleep do students need?",
+    "opts": [
+     "eight to ten hours",
+     "five to six hours",
+     "twelve hours"
+    ],
+    "a": "eight to ten hours",
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"However, doctors say that students need eight to ten hours of sleep every night.\" يحتاج الطلاب من 8 إلى 10 ساعات.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "You should put your phone away one hour before bed.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "True",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"To sleep better, put your phone away one hour before bed.\" النص ينصح بإبعاد الهاتف قبل النوم بساعة.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "A warm drink, like ___, can also help you relax.",
+    "a": [
+     "milk"
+    ],
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"A warm drink, like milk, can also help you relax.\" الحليب (milk) مثال على المشروب الدافئ.",
+    "rule": "استراتيجية معاني الكلمات من السياق"
+   }
+  ]
+ },
+ {
+  "id": "R29",
+  "lvl": 5,
+  "title": "Welcome Home, Grandma!",
+  "titleAr": "أهلًا بعودتكِ يا جدتي!",
+  "pic": "🕋",
+  "strategy": "Predicting",
+  "strategyAr": "اقرئي العنوان والجملة الأولى وتوقعي ماذا ستفعل الأسرة لاستقبال الجدة، ثم تابعي القراءة لتتأكدي.",
+  "pre": "Read the title. Who is coming home? What will the family do? (من العائدة إلى البيت؟ وماذا ستفعل العائلة؟)",
+  "vocab": [
+   {
+    "w": "perform",
+    "ar": "تؤدي"
+   },
+   {
+    "w": "missed",
+    "ar": "افتقدنا"
+   },
+   {
+    "w": "prepare",
+    "ar": "نجهّز"
+   },
+   {
+    "w": "decorations",
+    "ar": "الزينة"
+   },
+   {
+    "w": "surprised",
+    "ar": "متفاجئة"
+   },
+   {
+    "w": "hugged",
+    "ar": "عانقت"
+   }
+  ],
+  "text": [
+   "Last year, my grandmother traveled to Makkah to perform Hajj.",
+   "We missed her a lot, so my sisters and I decided to prepare a special welcome for her.",
+   "Two days before she returned, we cleaned the house and put new cushions in the sitting room.",
+   "My older sister baked a date cake, and I made a big card with the words \"Hajj Mabrour\" on it.",
+   "On the day she arrived, the whole family waited for her at the door.",
+   "When she saw the decorations, she was so surprised that she started to cry with happiness.",
+   "She hugged each of us and gave us small gifts from Makkah, such as prayer beads and bottles of Zamzam water.",
+   "That evening, she told us about her journey.",
+   "I will never forget the smile on her face."
+  ],
+  "ar": [
+   "في العام الماضي سافرت جدتي إلى مكة لأداء الحج.",
+   "افتقدناها كثيرًا، فقررت أنا وأخواتي أن نجهز لها استقبالًا مميزًا.",
+   "قبل عودتها بيومين نظفنا البيت ووضعنا وسائد جديدة في غرفة الجلوس.",
+   "خبزت أختي الكبرى كعكة بالتمر، وصنعتُ بطاقة كبيرة كتبت عليها \"حج مبرور\".",
+   "في يوم وصولها انتظرتها العائلة كلها عند الباب.",
+   "عندما رأت الزينة تفاجأت كثيرًا حتى بكت من الفرح.",
+   "عانقت كل واحد منا وأعطتنا هدايا صغيرة من مكة، مثل المسابح وقوارير ماء زمزم.",
+   "في ذلك المساء حدثتنا عن رحلتها.",
+   "لن أنسى أبدًا الابتسامة على وجهها."
+  ],
+  "gloss": {
+   "last": "الماضي / الأخير",
+   "year": "سنة",
+   "my": "ـي (ملكي)",
+   "grandmother": "جدة",
+   "traveled": "سافرت",
+   "to": "إلى / لـ",
+   "makkah": "مكة المكرمة",
+   "perform": "تؤدي",
+   "hajj": "الحج",
+   "we": "نحن",
+   "missed": "افتقدنا",
+   "her": "ها (لها / ملكها)",
+   "a": "أداة نكرة (واحد)",
+   "lot": "الكثير (a lot)",
+   "so": "لذلك / جدًا",
+   "sisters": "أخوات",
+   "and": "و",
+   "i": "أنا",
+   "decided": "قررنا",
+   "prepare": "نجهز",
+   "special": "مميز",
+   "welcome": "ترحيب / استقبال",
+   "for": "لـ / من أجل / لمدة",
+   "two": "اثنان",
+   "days": "أيام",
+   "before": "قبل",
+   "she": "هي",
+   "returned": "عادت",
+   "cleaned": "نظفنا",
+   "the": "أداة التعريف (الـ)",
+   "house": "بيت",
+   "put": "ضعي / وضعنا",
+   "new": "جديد",
+   "cushions": "وسائد",
+   "in": "في",
+   "sitting": "الجلوس",
+   "room": "غرفة",
+   "older": "الأكبر",
+   "sister": "أخت",
+   "baked": "خبزت",
+   "date": "تمر",
+   "cake": "كعكة",
+   "made": "صنعت / وضعت",
+   "big": "كبير",
+   "card": "بطاقة",
+   "with": "مع / بـ",
+   "words": "كلمات",
+   "mabrour": "مبرور",
+   "on": "في / على",
+   "it": "هو / هي (لغير العاقل)",
+   "day": "يوم",
+   "arrived": "وصلت",
+   "whole": "كامل / كله",
+   "family": "عائلة",
+   "waited": "انتظرت",
+   "at": "في / عند",
+   "door": "باب",
+   "when": "عندما",
+   "saw": "رأت",
+   "decorations": "الزينة",
+   "was": "كان / كانت",
+   "surprised": "متفاجئة",
+   "that": "أن / الذي / ذلك",
+   "started": "بدأ",
+   "cry": "تبكي",
+   "happiness": "الفرح",
+   "hugged": "عانقت",
+   "each": "كل",
+   "of": "من",
+   "us": "نا (لنا)",
+   "gave": "أعطت",
+   "small": "صغير",
+   "gifts": "هدايا",
+   "from": "من",
+   "such": "مثل (such as)",
+   "as": "مثل / كـ",
+   "prayer": "صلاة",
+   "beads": "خرز (مسبحة)",
+   "bottles": "قوارير",
+   "zamzam": "زمزم",
+   "water": "ماء / تسقي",
+   "evening": "المساء",
+   "told": "أخبرت / حدثت",
+   "about": "عن / حوالي",
+   "journey": "رحلة",
+   "will": "سوف",
+   "never": "أبدًا / لن",
+   "forget": "أنسى",
+   "smile": "ابتسامة",
+   "face": "وجه"
+  },
+  "qs": [
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "Where did the grandmother travel?",
+    "opts": [
+     "to Makkah",
+     "to Riyadh",
+     "to AlUla"
+    ],
+    "a": "to Makkah",
+    "ev": 0,
+    "why": "الدليل في الجملة الأولى: \"Last year, my grandmother traveled to Makkah to perform Hajj.\" سافرت إلى مكة لأداء الحج.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What did the older sister bake?",
+    "opts": [
+     "a date cake",
+     "bread",
+     "cookies"
+    ],
+    "a": "a date cake",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"My older sister baked a date cake, and I made a big card with the words \"Hajj Mabrour\" on it.\" خبزت كعكة بالتمر.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "The grandmother was angry when she saw the decorations.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"When she saw the decorations, she was so surprised that she started to cry with happiness.\" تفاجأت وبكت من الفرح وليس من الغضب.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What gifts did the grandmother bring?",
+    "opts": [
+     "prayer beads and Zamzam water",
+     "phones and books",
+     "clothes and shoes"
+    ],
+    "a": "prayer beads and Zamzam water",
+    "ev": 6,
+    "why": "الدليل في الجملة السابعة: \"She hugged each of us and gave us small gifts from Makkah, such as prayer beads and bottles of Zamzam water.\" أحضرت المسابح وماء زمزم.",
+    "rule": "استراتيجية التوقع"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "That evening, she told us about her ___.",
+    "a": [
+     "journey",
+     "trip"
+    ],
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"That evening, she told us about her journey.\" حدثتهم عن رحلتها (journey).",
+    "rule": "استراتيجية التوقع"
+   }
+  ]
+ },
+ {
+  "id": "R30",
+  "lvl": 5,
+  "title": "My Exam Plan",
+  "titleAr": "خطتي للاختبار",
+  "pic": "📝",
+  "strategy": "Sequencing",
+  "strategyAr": "رتّبي خطوات خطة أمل باستخدام الكلمات First وNext وAfter that وThen وFinally.",
+  "pre": "How do you prepare for exams? (كيف تستعدين للاختبارات؟)",
+  "vocab": [
+   {
+    "w": "final exam",
+    "ar": "الاختبار النهائي"
+   },
+   {
+    "w": "review",
+    "ar": "تراجع"
+   },
+   {
+    "w": "vocabulary",
+    "ar": "المفردات"
+   },
+   {
+    "w": "flashcards",
+    "ar": "بطاقات تعليمية"
+   },
+   {
+    "w": "paragraphs",
+    "ar": "فقرات"
+   },
+   {
+    "w": "calmer",
+    "ar": "أكثر هدوءًا"
+   }
+  ],
+  "text": [
+   "Next month, Amal will take her final English exam, so she has made a study plan.",
+   "First, she will review the vocabulary from all the units and make flashcards.",
+   "Next, she will practice grammar by doing two short exercises every evening.",
+   "After that, she will read one English text each day and answer the questions.",
+   "Then, in the last week, she will write short paragraphs and ask her teacher to check them.",
+   "Finally, on the night before the exam, she will sleep early instead of studying late.",
+   "Amal believes that a clear plan is better than studying everything at the last minute.",
+   "She feels calmer now because she knows exactly what to do each day."
+  ],
+  "ar": [
+   "في الشهر القادم ستؤدي أمل اختبار الإنجليزية النهائي، لذلك وضعت خطة للمذاكرة.",
+   "أولًا، ستراجع مفردات جميع الوحدات وتصنع بطاقات تعليمية.",
+   "بعد ذلك، ستتدرب على القواعد بحل تمرينين قصيرين كل مساء.",
+   "ثم ستقرأ نصًا إنجليزيًا واحدًا كل يوم وتجيب عن الأسئلة.",
+   "ثم في الأسبوع الأخير ستكتب فقرات قصيرة وتطلب من معلمتها تصحيحها.",
+   "أخيرًا، في الليلة السابقة للاختبار ستنام مبكرًا بدلًا من السهر في المذاكرة.",
+   "تؤمن أمل أن الخطة الواضحة أفضل من مذاكرة كل شيء في اللحظة الأخيرة.",
+   "تشعر الآن بهدوء أكبر لأنها تعرف تمامًا ما ستفعله كل يوم."
+  ],
+  "gloss": {
+   "next": "القادم / بعد ذلك / التالي",
+   "month": "شهر",
+   "amal": "أمل (اسم)",
+   "will": "سوف",
+   "take": "تأخذ / تؤدي",
+   "her": "ها (لها / ملكها)",
+   "final": "نهائي",
+   "english": "اللغة الإنجليزية",
+   "exam": "اختبار",
+   "so": "لذلك / جدًا",
+   "she": "هي",
+   "has": "لديه / لديها",
+   "made": "صنعت / وضعت",
+   "a": "أداة نكرة (واحد)",
+   "study": "تدرس / مذاكرة",
+   "plan": "خطة",
+   "first": "أول / أولًا",
+   "review": "تراجع",
+   "the": "أداة التعريف (الـ)",
+   "vocabulary": "المفردات",
+   "from": "من",
+   "all": "كل / جميع",
+   "units": "وحدات",
+   "and": "و",
+   "make": "تصنع",
+   "flashcards": "بطاقات تعليمية",
+   "practice": "تتدرب",
+   "grammar": "القواعد",
+   "by": "بواسطة / عن طريق",
+   "doing": "حل / عمل",
+   "two": "اثنان",
+   "short": "قصير",
+   "exercises": "تمارين",
+   "every": "كل",
+   "evening": "المساء",
+   "after": "بعد",
+   "that": "أن / الذي / ذلك",
+   "read": "يقرأ / قرأت",
+   "one": "واحد",
+   "text": "نص",
+   "each": "كل",
+   "day": "يوم",
+   "answer": "تجيب",
+   "questions": "أسئلة",
+   "then": "ثم",
+   "in": "في",
+   "last": "الماضي / الأخير",
+   "week": "أسبوع",
+   "write": "تكتب",
+   "paragraphs": "فقرات",
+   "ask": "تطلب / تسأل",
+   "teacher": "معلمة",
+   "to": "إلى / لـ",
+   "check": "تتفقد / تصحح",
+   "them": "هم / ها (ضمير مفعول)",
+   "finally": "أخيرًا",
+   "on": "في / على",
+   "night": "الليل / ليلة",
+   "before": "قبل",
+   "sleep": "النوم / تنام",
+   "early": "مبكرًا",
+   "instead": "بدلًا",
+   "of": "من",
+   "studying": "المذاكرة",
+   "late": "متأخرًا",
+   "believes": "تؤمن / تعتقد",
+   "clear": "واضح",
+   "is": "يكون / تكون (للمفرد)",
+   "better": "أفضل",
+   "than": "من (للمقارنة)",
+   "everything": "كل شيء",
+   "at": "في / عند",
+   "minute": "دقيقة / لحظة",
+   "feels": "تشعر",
+   "calmer": "أكثر هدوءًا",
+   "now": "الآن",
+   "because": "لأن",
+   "knows": "تعرف",
+   "exactly": "تمامًا",
+   "what": "ما / ماذا",
+   "do": "تفعل (فعل مساعد)"
+  },
+  "qs": [
+   {
+    "type": "order",
+    "skill": "reading",
+    "q": "Put the words in order to make Amal's first step. (رتّبي الكلمات لتكوين الخطوة الأولى)",
+    "a": [
+     "First,",
+     "she",
+     "will",
+     "review",
+     "the",
+     "vocabulary."
+    ],
+    "ev": 1,
+    "why": "الدليل في الجملة الثانية: \"First, she will review the vocabulary from all the units and make flashcards.\" الخطوة الأولى هي مراجعة المفردات.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What will Amal do in the last week?",
+    "opts": [
+     "write short paragraphs",
+     "make flashcards",
+     "sleep all day"
+    ],
+    "a": "write short paragraphs",
+    "ev": 4,
+    "why": "الدليل في الجملة الخامسة: \"Then, in the last week, she will write short paragraphs and ask her teacher to check them.\" في الأسبوع الأخير ستكتب فقرات قصيرة.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "mc",
+    "skill": "reading",
+    "q": "What will Amal do on the night before the exam?",
+    "opts": [
+     "sleep early",
+     "study late",
+     "read three texts"
+    ],
+    "a": "sleep early",
+    "ev": 5,
+    "why": "الدليل في الجملة السادسة: \"Finally, on the night before the exam, she will sleep early instead of studying late.\" ستنام مبكرًا بدلًا من السهر.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "tf",
+    "skill": "reading",
+    "q": "Amal will read two texts every day.",
+    "opts": [
+     "True",
+     "False"
+    ],
+    "a": "False",
+    "ev": 3,
+    "why": "الدليل في الجملة الرابعة: \"After that, she will read one English text each day and answer the questions.\" ستقرأ نصًا واحدًا فقط كل يوم.",
+    "rule": "استراتيجية ترتيب الأحداث"
+   },
+   {
+    "type": "fill",
+    "skill": "reading",
+    "q": "She feels ___ now because she knows exactly what to do each day.",
+    "a": [
+     "calmer"
+    ],
+    "ev": 7,
+    "why": "الدليل في الجملة الثامنة: \"She feels calmer now because she knows exactly what to do each day.\" تشعر بهدوء أكبر (calmer).",
+    "rule": "استراتيجية ترتيب الأحداث"
+   }
+  ]
+ }
+]
