@@ -309,7 +309,7 @@ $('#setBtn').onclick=()=>go(S?'settings':'login');
 /* ---------- login ---------- */
 VIEWS.login=m=>{
  m.innerHTML=`<div style="max-width:520px;margin:20px auto">
- <div class="card pop"><h1 style="font-size:1.9rem">مرحبًا بكِ 👋</h1><p class="mute">اكتبي اسمكِ الثلاثي وصفكِ وشعبتكِ. لا نطلب رقم الهوية أو الجوال أو البريد أو أي معلومات شخصية.</p>
+ <div class="card pop"><div style="text-align:center;border-bottom:2px solid var(--gold);padding-bottom:12px;margin-bottom:14px"><div class="en" style="font-weight:700;color:var(--navy-t,var(--ink));font-size:1.15rem">English Starts Here</div><div style="font-size:.95rem;margin-top:4px">إعداد وتنفيذ معلمة اللغة الإنجليزية</div><div style="font-weight:800;font-size:1.2rem;color:var(--gold-d,#9A7A3F)">أ. تغريد هادي المفلح</div><div class="mute" style="font-size:.85rem">الثانوية العاشرة للبنات بعرعر</div></div><h1 style="font-size:1.9rem">مرحبًا بكِ 👋</h1><p class="mute">اكتبي اسمكِ الثلاثي وصفكِ وشعبتكِ. لا نطلب رقم الهوية أو الجوال أو البريد أو أي معلومات شخصية.</p>
  <form id="lf" style="display:grid;gap:12px">
   <label>اسمكِ الثلاثي<input class="inp" id="lc" required placeholder="مثال: نورة محمد العنزي" maxlength="40" autocomplete="off"></label><small class="mute" style="margin-top:-6px">اكتبيه بالطريقة نفسها في كل مرة ليرتبط تقدمكِ ونتائجكِ.</small>
   <label>الصف الدراسي<select class="inp" id="lg" required><option value="">اختاري</option><option>أول ثانوي</option><option>ثاني ثانوي</option><option>ثالث ثانوي</option></select></label>
